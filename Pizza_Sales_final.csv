@@ -1,0 +1,1005 @@
+Order ID,Restaurant Name,Location,Order Time,Delivery Time,Delivery Duration (min),Pizza Size,Pizza Type,Toppings Count,Distance (km),Traffic Level,Payment Method,Is Peak Hour,Is Weekend,Delivery Efficiency (min/km),Payment Category,Estimated Duration (min),Actual Duration (min),Is Delayed,Pizza Complexity,Traffic Impact,Order Hour,Restaurant Avg Time,Month,Delivery Day,Delay
+ORD001,Domino's,"New York, NY",2024-01-05 18:30:00,2024-01-05 18:45:00,15,M,Veg,3,2.5,Medium,Card,True,FALSE,6.0,Online,6.0,9.0,True,6,2,18,30.25943396,January,Friday,3.0
+ORD818,Domino's,"Albuquerque, NM",2026-01-01 19:30:00,2026-01-01 20:00:00,30,L,Sicilian,4,5.5,Medium,UPI,True,FALSE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,January,Thursday,3.6000000000000014
+ORD819,Pizza Hut,"Atlanta, GA",2026-01-02 20:45:00,2026-01-02 21:15:00,30,M,Veg,2,4.0,Low,Wallet,True,FALSE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,January,Friday,10.799999999999999
+ORD820,Papa John's,"Omaha, NE",2026-01-03 18:00:00,2026-01-03 18:30:00,30,M,BBQ Chicken,3,5.0,Medium,Card,True,TRUE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,January,Saturday,6.0
+ORD821,Little Caesars,"Louisville, KY",2026-01-04 19:15:00,2026-01-04 19:45:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,TRUE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,January,Sunday,1.1999999999999993
+ORD822,Marco's Pizza,"Milwaukee, WI",2026-01-05 20:30:00,2026-01-05 21:00:00,30,M,Margarita,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,January,Monday,8.399999999999999
+ORD823,Domino's,"Albuquerque, NM",2026-01-06 19:00:00,2026-01-06 19:30:00,30,L,Sicilian,4,5.5,Medium,UPI,True,FALSE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,January,Tuesday,3.6000000000000014
+ORD824,Pizza Hut,"Atlanta, GA",2026-01-07 20:15:00,2026-01-07 20:45:00,30,M,Veg,2,4.0,Low,Wallet,True,FALSE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,January,Wednesday,10.799999999999999
+ORD825,Papa John's,"Omaha, NE",2026-01-08 18:30:00,2026-01-08 19:00:00,30,M,BBQ Chicken,3,5.0,Medium,Card,True,FALSE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,January,Thursday,6.0
+ORD826,Little Caesars,"Louisville, KY",2026-01-09 19:45:00,2026-01-09 20:15:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,January,Friday,1.1999999999999993
+ORD827,Marco's Pizza,"Milwaukee, WI",2026-01-10 20:00:00,2026-01-10 20:30:00,30,M,Margarita,3,4.5,Medium,Cash,True,TRUE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,January,Saturday,8.399999999999999
+ORD828,Domino's,"Albuquerque, NM",2026-01-11 19:15:00,2026-01-11 19:45:00,30,L,Sicilian,4,5.5,Medium,UPI,True,TRUE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,January,Sunday,3.6000000000000014
+ORD829,Pizza Hut,"Atlanta, GA",2026-01-12 20:30:00,2026-01-12 21:00:00,30,M,Veg,2,4.0,Low,Wallet,True,FALSE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,January,Monday,10.799999999999999
+ORD830,Papa John's,"Omaha, NE",2026-01-13 18:45:00,2026-01-13 19:15:00,30,M,BBQ Chicken,3,5.0,Medium,Card,True,FALSE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,January,Tuesday,6.0
+ORD446,Papa John's,"El Paso, TX",2025-01-02 19:15:00,2025-01-02 19:45:00,30,L,Non-Veg,4,6.0,Medium,Wallet,True,FALSE,5.0,Online,14.4,15.6,True,12,2,19,28.18627451,January,Thursday,1.1999999999999993
+ORD832,Marco's Pizza,"Milwaukee, WI",2026-01-15 20:15:00,2026-01-15 20:45:00,30,M,Margarita,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,January,Thursday,8.399999999999999
+ORD833,Domino's,"Albuquerque, NM",2026-01-16 19:30:00,2026-01-16 20:00:00,30,L,Sicilian,4,5.5,Medium,UPI,True,FALSE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,January,Friday,3.6000000000000014
+ORD834,Pizza Hut,"Atlanta, GA",2026-01-17 20:45:00,2026-01-17 21:15:00,30,M,Veg,2,4.0,Low,Wallet,True,TRUE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,January,Saturday,10.799999999999999
+ORD835,Papa John's,"Omaha, NE",2026-01-18 18:00:00,2026-01-18 18:30:00,30,M,BBQ Chicken,3,5.0,Medium,Card,True,TRUE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,January,Sunday,6.0
+ORD836,Little Caesars,"Louisville, KY",2026-01-19 19:15:00,2026-01-19 19:45:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,January,Monday,1.1999999999999993
+ORD837,Marco's Pizza,"Milwaukee, WI",2026-01-20 20:30:00,2026-01-20 21:00:00,30,M,Margarita,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,January,Tuesday,8.399999999999999
+ORD838,Papa John's,"Omaha, NE",2026-01-21 18:00:00,2026-01-21 18:30:00,30,M,BBQ Chicken,3,5.0,Medium,UPI,True,FALSE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,January,Wednesday,6.0
+ORD839,Little Caesars,"Louisville, KY",2026-01-22 19:15:00,2026-01-22 19:45:00,30,XL,Cheese Burst,5,6.0,High,Card,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,January,Thursday,1.1999999999999993
+ORD840,Marco's Pizza,"Milwaukee, WI",2026-01-23 20:30:00,2026-01-23 21:00:00,30,M,Margarita,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,January,Friday,8.399999999999999
+ORD841,Domino's,"Albuquerque, NM",2026-01-24 19:00:00,2026-01-24 19:30:00,30,L,Sicilian,4,5.5,Medium,UPI,True,TRUE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,January,Saturday,3.6000000000000014
+ORD842,Pizza Hut,"Atlanta, GA",2026-01-25 20:15:00,2026-01-25 20:45:00,30,M,Veg,2,4.0,Low,Wallet,True,TRUE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,January,Sunday,10.799999999999999
+ORD475,Domino's,"Charlotte, NC",2025-01-31 19:00:00,2025-01-31 19:50:00,50,L,Non-Veg,4,10.0,High,Card,True,FALSE,5.0,Online,24.0,26.0,True,12,3,19,30.25943396,January,Friday,2.0
+ORD843,Papa John's,"Omaha, NE",2026-01-26 18:30:00,2026-01-26 19:00:00,30,M,BBQ Chicken,3,5.0,Medium,Card,True,FALSE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,January,Monday,6.0
+ORD474,Marco's Pizza,"Columbus, OH",2025-01-30 18:45:00,2025-01-30 19:05:00,20,S,Vegan,1,2.5,Low,Cash,True,FALSE,8.0,Offline,6.0,14.0,True,1,1,18,30.28645833,January,Thursday,8.0
+ORD472,Pizza Hut,"Jacksonville, FL",2025-01-28 19:15:00,2025-01-28 19:45:00,30,L,Non-Veg,4,6.0,Medium,Wallet,True,FALSE,5.0,Online,14.4,15.6,True,12,2,19,29.94845361,January,Tuesday,1.1999999999999993
+ORD447,Pizza Hut,"Memphis, TN",2025-01-03 20:30:00,2025-01-03 21:10:00,40,XL,Cheese Burst,5,8.0,High,Card,True,FALSE,5.0,Online,19.2,20.8,True,20,3,20,29.94845361,January,Friday,1.6000000000000014
+ORD448,Little Caesars,"Baltimore, MD",2025-01-04 18:45:00,2025-01-04 19:05:00,20,S,Vegan,1,2.5,Low,Cash,True,TRUE,8.0,Offline,6.0,14.0,True,1,1,18,28.84422111,January,Saturday,8.0
+ORD449,Marco's Pizza,"Boston, MA",2025-01-05 19:00:00,2025-01-05 19:50:00,50,L,Non-Veg,4,10.0,High,Card,True,TRUE,5.0,Online,24.0,26.0,True,12,3,19,30.28645833,January,Sunday,2.0
+ORD450,Domino's,"New York, NY",2025-01-06 18:00:00,2025-01-06 18:20:00,20,M,Veg,2,3.0,Low,Domino's Cash,True,FALSE,6.67,Offline,7.2,12.8,True,4,1,18,30.25943396,January,Monday,5.6000000000000005
+ORD451,Papa John's,"Chicago, IL",2025-01-07 19:15:00,2025-01-07 19:45:00,30,L,Deep Dish,4,6.0,Medium,UPI,True,FALSE,5.0,Online,14.4,15.6,True,12,2,19,28.18627451,January,Tuesday,1.1999999999999993
+ORD452,Pizza Hut,"Los Angeles, CA",2025-01-08 20:30:00,2025-01-08 21:10:00,40,XL,Cheese Burst,5,8.0,High,Card,True,FALSE,5.0,Online,19.2,20.8,True,20,3,20,29.94845361,January,Wednesday,1.6000000000000014
+ORD453,Little Caesars,"Houston, TX",2025-01-09 18:00:00,2025-01-09 18:30:00,30,M,Thai Chicken,3,5.0,Medium,Card,True,FALSE,6.0,Online,12.0,18.0,True,6,2,18,28.84422111,January,Thursday,6.0
+ORD454,Marco's Pizza,"Atlanta, GA",2025-01-10 19:15:00,2025-01-10 19:50:00,35,L,Sicilian,4,6.5,High,UPI,True,FALSE,5.38,Online,15.6,19.4,True,12,3,19,30.28645833,January,Friday,3.799999999999999
+ORD455,Domino's,"Orlando, FL",2025-01-11 20:30:00,2025-01-11 21:10:00,40,XL,Cheese Burst,5,8.0,High,Wallet,True,TRUE,5.0,Online,19.2,20.8,True,20,3,20,30.25943396,January,Saturday,1.6000000000000014
+ORD456,Papa John's,"Austin, TX",2025-01-12 18:45:00,2025-01-12 19:05:00,20,S,Vegan,1,2.5,Low,Cash,True,TRUE,8.0,Offline,6.0,14.0,True,1,1,18,28.18627451,January,Sunday,8.0
+ORD457,Pizza Hut,"Seattle, WA",2025-01-13 19:00:00,2025-01-13 19:50:00,50,L,Non-Veg,4,10.0,High,Card,True,FALSE,5.0,Online,24.0,26.0,True,12,3,19,29.94845361,January,Monday,2.0
+ORD458,Domino's,"Miami, FL",2025-01-14 20:00:00,2025-01-14 20:35:00,35,M,Gluten-Free,3,5.5,Medium,Domino's Cash,True,FALSE,6.36,Offline,13.2,21.8,True,6,2,20,30.25943396,January,Tuesday,8.600000000000001
+ORD459,Papa John's,"Denver, CO",2025-01-15 18:30:00,2025-01-15 18:50:00,20,S,Vegan,2,2.0,Low,UPI,True,FALSE,10.0,Online,4.8,15.2,True,2,1,18,28.18627451,January,Wednesday,10.399999999999999
+ORD460,Pizza Hut,"Boston, MA",2025-01-16 19:45:00,2025-01-16 20:25:00,40,XL,Stuffed Crust,5,7.5,High,Card,True,FALSE,5.33,Online,18.0,22.0,True,20,3,19,29.94845361,January,Thursday,4.0
+ORD461,Domino's,"New York, NY",2025-01-17 18:00:00,2025-01-17 18:20:00,20,M,Veg,2,3.0,Low,Card,True,FALSE,6.67,Online,7.2,12.8,True,4,1,18,30.25943396,January,Friday,5.6000000000000005
+ORD462,Papa John's,"Chicago, IL",2025-01-18 19:15:00,2025-01-18 19:45:00,30,L,Deep Dish,4,6.0,Medium,UPI,True,TRUE,5.0,Online,14.4,15.6,True,12,2,19,28.18627451,January,Saturday,1.1999999999999993
+ORD463,Little Caesars,"Los Angeles, CA",2025-01-19 20:30:00,2025-01-19 21:10:00,40,XL,Cheese Burst,5,8.0,High,Wallet,True,TRUE,5.0,Online,19.2,20.8,True,20,3,20,28.84422111,January,Sunday,1.6000000000000014
+ORD464,Marco's Pizza,"Houston, TX",2025-01-20 18:45:00,2025-01-20 19:05:00,20,S,Vegan,1,2.5,Low,Cash,True,FALSE,8.0,Offline,6.0,14.0,True,1,1,18,30.28645833,January,Monday,8.0
+ORD465,Domino's,"Phoenix, AZ",2025-01-21 19:00:00,2025-01-21 19:50:00,50,L,Non-Veg,4,10.0,High,Card,True,FALSE,5.0,Online,24.0,26.0,True,12,3,19,30.25943396,January,Tuesday,2.0
+ORD466,Papa John's,"Philadelphia, PA",2025-01-22 20:00:00,2025-01-22 20:35:00,35,M,Gluten-Free,3,5.5,Medium,Wallet,True,FALSE,6.36,Online,13.2,21.8,True,6,2,20,28.18627451,January,Wednesday,8.600000000000001
+ORD467,Pizza Hut,"San Antonio, TX",2025-01-23 18:30:00,2025-01-23 18:50:00,20,S,Vegan,2,2.0,Low,UPI,True,FALSE,10.0,Online,4.8,15.2,True,2,1,18,29.94845361,January,Thursday,10.399999999999999
+ORD468,Little Caesars,"San Diego, CA",2025-01-24 19:45:00,2025-01-24 20:25:00,40,XL,Stuffed Crust,5,7.5,High,Card,True,FALSE,5.33,Online,18.0,22.0,True,20,3,19,28.84422111,January,Friday,4.0
+ORD469,Marco's Pizza,"Dallas, TX",2025-01-25 18:00:00,2025-01-25 18:30:00,30,M,Non-Veg,3,4.0,Medium,UPI,True,TRUE,7.5,Online,9.6,20.4,True,6,2,18,30.28645833,January,Saturday,10.799999999999999
+ORD470,Domino's,"San Jose, CA",2025-01-26 20:15:00,2025-01-26 21:00:00,45,L,Veg,4,9.0,High,Cash,True,TRUE,5.0,Offline,21.6,23.4,True,12,3,20,30.25943396,January,Sunday,1.7999999999999972
+ORD471,Papa John's,"Austin, TX",2025-01-27 18:00:00,2025-01-27 18:20:00,20,M,Veg,2,3.0,Low,Card,True,FALSE,6.67,Online,7.2,12.8,True,4,1,18,28.18627451,January,Monday,5.6000000000000005
+ORD473,Little Caesars,"Fort Worth, TX",2025-01-29 20:30:00,2025-01-29 21:10:00,40,XL,Cheese Burst,5,8.0,High,Card,True,FALSE,5.0,Online,19.2,20.8,True,20,3,20,28.84422111,January,Wednesday,1.6000000000000014
+ORD844,Little Caesars,"Louisville, KY",2026-01-27 19:45:00,2026-01-27 20:15:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,January,Tuesday,1.1999999999999993
+ORD831,Little Caesars,"Louisville, KY",2026-01-14 19:00:00,2026-01-14 19:30:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,January,Wednesday,1.1999999999999993
+ORD846,Domino's,"Albuquerque, NM",2026-01-29 19:15:00,2026-01-29 19:45:00,30,L,Sicilian,4,5.5,Medium,UPI,True,FALSE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,January,Thursday,3.6000000000000014
+ORD029,Pizza Hut,"Chicago, IL",2024-01-29 20:00:00,2024-01-29 20:25:00,25,XL,Cheese Burst,5,4.0,Low,Wallet,True,FALSE,6.25,Online,9.6,15.4,True,20,1,20,29.94845361,January,Monday,5.800000000000001
+ORD028,Little Caesars,"Boston, MA",2024-01-28 18:30:00,2024-01-28 18:50:00,20,M,Non-Veg,3,3.5,High,Cash,True,TRUE,5.71,Offline,8.4,11.6,True,6,3,18,28.84422111,January,Sunday,3.1999999999999993
+ORD027,Papa John's,"Denver, CO",2024-01-27 19:15:00,2024-01-27 19:40:00,25,S,Vegan,2,2.0,Medium,UPI,True,TRUE,12.5,Online,4.8,20.2,True,2,2,19,28.18627451,January,Saturday,15.399999999999999
+ORD026,Domino's,"Seattle, WA",2024-01-26 20:00:00,2024-01-26 20:25:00,25,L,Veg,4,4.5,Low,Card,True,FALSE,5.56,Online,10.8,14.2,True,12,1,20,30.25943396,January,Friday,3.3999999999999986
+ORD025,Marco's Pizza,"Atlanta, GA",2024-01-25 14:30:00,2024-01-25 14:50:00,20,M,Non-Veg,3,3.0,High,Wallet,False,FALSE,6.67,Online,7.2,12.8,True,6,3,14,30.28645833,January,Thursday,5.6000000000000005
+ORD024,Pizza Hut,"Phoenix, AZ",2024-01-24 18:15:00,2024-01-24 18:40:00,25,XL,Cheese Burst,5,4.0,Medium,Cash,True,FALSE,6.25,Offline,9.6,15.4,True,20,2,18,29.94845361,January,Wednesday,5.800000000000001
+ORD023,Little Caesars,"Houston, TX",2024-01-23 19:30:00,2024-01-23 19:50:00,20,M,Non-Veg,3,3.5,Low,UPI,True,FALSE,5.71,Online,8.4,11.6,True,6,1,19,28.84422111,January,Tuesday,3.1999999999999993
+ORD022,Papa John's,"Dallas, TX",2024-01-22 20:00:00,2024-01-22 20:25:00,25,S,Vegan,2,2.0,High,Card,True,FALSE,12.5,Online,4.8,20.2,True,2,3,20,28.18627451,January,Monday,15.399999999999999
+ORD021,Domino's,"Miami, FL",2024-01-21 18:45:00,2024-01-21 19:10:00,25,L,Veg,4,4.5,Medium,Wallet,True,TRUE,5.56,Online,10.8,14.2,True,12,2,18,30.25943396,January,Sunday,3.3999999999999986
+ORD020,Marco's Pizza,"Chicago, IL",2024-01-20 13:30:00,2024-01-20 13:50:00,20,M,Non-Veg,3,3.0,Low,Cash,False,TRUE,6.67,Offline,7.2,12.8,True,6,1,13,30.28645833,January,Saturday,5.6000000000000005
+ORD019,Pizza Hut,"Los Angeles, CA",2024-01-19 19:15:00,2024-01-19 19:40:00,25,XL,Cheese Burst,5,4.0,High,UPI,True,FALSE,6.25,Online,9.6,15.4,True,20,3,19,29.94845361,January,Friday,5.800000000000001
+ORD030,Marco's Pizza,"Miami, FL",2024-01-30 13:15:00,2024-01-30 13:35:00,20,M,Non-Veg,3,3.0,Medium,Card,False,FALSE,6.67,Online,7.2,12.8,True,6,2,13,30.28645833,January,Tuesday,5.6000000000000005
+ORD018,Little Caesars,"Dallas, TX",2024-01-18 20:00:00,2024-01-18 20:20:00,20,M,Non-Veg,3,3.5,Medium,Card,True,FALSE,5.71,Online,8.4,11.6,True,6,2,20,28.84422111,January,Thursday,3.1999999999999993
+ORD016,Domino's,"Denver, CO",2024-01-16 19:45:00,2024-01-16 20:10:00,25,L,Veg,4,4.5,High,Cash,True,FALSE,5.56,Offline,10.8,14.2,True,12,3,19,30.25943396,January,Tuesday,3.3999999999999986
+ORD015,Marco's Pizza,"Seattle, WA",2024-01-15 14:00:00,2024-01-15 14:20:00,20,M,Non-Veg,3,3.0,Medium,UPI,False,FALSE,6.67,Online,7.2,12.8,True,6,2,14,30.28645833,January,Monday,5.6000000000000005
+ORD014,Pizza Hut,"Atlanta, GA",2024-01-14 20:30:00,2024-01-14 20:55:00,25,XL,Cheese Burst,5,4.0,Low,Card,True,TRUE,6.25,Online,9.6,15.4,True,20,1,20,29.94845361,January,Sunday,5.800000000000001
+ORD013,Little Caesars,"Phoenix, AZ",2024-01-13 18:15:00,2024-01-13 18:35:00,20,S,Vegan,2,2.5,High,Wallet,True,TRUE,8.0,Online,6.0,14.0,True,2,3,18,28.84422111,January,Saturday,8.0
+ORD012,Papa John's,"Houston, TX",2024-01-12 19:00:00,2024-01-12 19:25:00,25,M,Non-Veg,3,3.0,Medium,Cash,True,FALSE,8.33,Offline,7.2,17.8,True,6,2,19,28.18627451,January,Friday,10.600000000000001
+ORD011,Domino's,"San Francisco, CA",2024-01-11 17:30:00,2024-01-11 17:50:00,20,L,Veg,4,4.0,Low,UPI,False,FALSE,5.0,Online,9.6,10.4,True,12,1,17,30.25943396,January,Thursday,0.8000000000000007
+ORD010,Marco's Pizza,"Dallas, TX",2024-01-10 13:00:00,2024-01-10 13:20:00,20,M,Non-Veg,3,3.5,Medium,Card,False,FALSE,5.71,Online,8.4,11.6,True,6,2,13,30.28645833,January,Wednesday,3.1999999999999993
+ORD009,Pizza Hut,"Miami, FL",2024-01-09 19:45:00,2024-01-09 20:10:00,25,XL,Cheese Burst,5,5.0,High,Wallet,True,FALSE,5.0,Online,12.0,13.0,True,20,3,19,29.94845361,January,Tuesday,1.0
+ORD008,Little Caesars,"Chicago, IL",2024-01-08 18:30:00,2024-01-08 18:50:00,20,S,Vegan,2,2.0,Low,Cash,True,FALSE,10.0,Offline,4.8,15.2,True,2,1,18,28.84422111,January,Monday,10.399999999999999
+ORD007,Papa John's,"Los Angeles, CA",2024-01-07 20:15:00,2024-01-07 20:40:00,25,L,Veg,4,4.5,Medium,UPI,True,TRUE,5.56,Online,10.8,14.2,True,12,2,20,28.18627451,January,Sunday,3.3999999999999986
+ORD006,Domino's,"New York, NY",2024-01-06 19:00:00,2024-01-06 19:20:00,20,M,Non-Veg,3,3.0,High,Card,True,TRUE,6.67,Online,7.2,12.8,True,6,3,19,30.25943396,January,Saturday,5.6000000000000005
+ORD017,Papa John's,"Boston, MA",2024-01-17 18:30:00,2024-01-17 18:55:00,25,S,Vegan,2,2.0,Low,Wallet,True,FALSE,12.5,Online,4.8,20.2,True,2,1,18,28.18627451,January,Wednesday,15.399999999999999
+ORD845,Marco's Pizza,"Milwaukee, WI",2026-01-28 20:00:00,2026-01-28 20:30:00,30,M,Margarita,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,January,Wednesday,8.399999999999999
+ORD445,Domino's,"Detroit, MI",2025-01-01 18:00:00,2025-01-01 18:20:00,20,M,Veg,2,3.0,Low,Card,True,FALSE,6.67,Online,7.2,12.8,True,4,1,18,30.25943396,January,Wednesday,5.6000000000000005
+ORD847,Pizza Hut,"Atlanta, GA",2026-01-30 20:30:00,2026-01-30 21:00:00,30,M,Veg,2,4.0,Low,Wallet,True,FALSE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,January,Friday,10.799999999999999
+ORD848,Papa John's,"Omaha, NE",2026-01-31 18:45:00,2026-01-31 19:15:00,30,M,BBQ Chicken,3,5.0,Medium,Card,True,TRUE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,January,Saturday,6.0
+ORD501,Little Caesars,"Wichita, KS",2025-02-26 20:30:00,2025-02-26 21:10:00,40,XL,Cheese Burst,5,8.0,High,Card,True,FALSE,5.0,Online,19.2,20.8,True,20,3,20,28.84422111,February,Wednesday,1.6000000000000014
+ORD867,Little Caesars,"Louisville, KY",2026-02-19 19:45:00,2026-02-19 20:15:00,30,XL,Cheese Burst,5,6.0,High,Card,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,February,Thursday,1.1999999999999993
+ORD866,Papa John's,"Omaha, NE",2026-02-18 18:30:00,2026-02-18 19:00:00,30,M,BBQ Chicken,3,5.0,Medium,UPI,True,FALSE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,February,Wednesday,6.0
+ORD865,Marco's Pizza,"Milwaukee, WI",2026-02-17 20:15:00,2026-02-17 20:45:00,30,M,Margarita,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,February,Tuesday,8.399999999999999
+ORD864,Little Caesars,"Louisville, KY",2026-02-16 19:00:00,2026-02-16 19:30:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,February,Monday,1.1999999999999993
+ORD863,Papa John's,"Omaha, NE",2026-02-15 18:45:00,2026-02-15 19:15:00,30,M,BBQ Chicken,3,5.0,Medium,Card,True,TRUE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,February,Sunday,6.0
+ORD862,Pizza Hut,"Atlanta, GA",2026-02-14 20:30:00,2026-02-14 21:00:00,30,M,Veg,2,4.0,Low,Wallet,True,TRUE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,February,Saturday,10.799999999999999
+ORD861,Domino's,"Albuquerque, NM",2026-02-13 19:15:00,2026-02-13 19:45:00,30,L,Sicilian,4,5.5,Medium,UPI,True,FALSE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,February,Friday,3.6000000000000014
+ORD860,Marco's Pizza,"Milwaukee, WI",2026-02-12 20:00:00,2026-02-12 20:30:00,30,M,Margarita,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,February,Thursday,8.399999999999999
+ORD859,Little Caesars,"Louisville, KY",2026-02-11 19:45:00,2026-02-11 20:15:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,February,Wednesday,1.1999999999999993
+ORD858,Papa John's,"Omaha, NE",2026-02-10 18:30:00,2026-02-10 19:00:00,30,M,BBQ Chicken,3,5.0,Medium,Card,True,FALSE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,February,Tuesday,6.0
+ORD857,Pizza Hut,"Atlanta, GA",2026-02-09 20:15:00,2026-02-09 20:45:00,30,M,Veg,2,4.0,Low,Wallet,True,FALSE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,February,Monday,10.799999999999999
+ORD855,Marco's Pizza,"Milwaukee, WI",2026-02-07 20:30:00,2026-02-07 21:00:00,30,M,Margarita,3,4.5,Medium,Cash,True,TRUE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,February,Saturday,8.399999999999999
+ORD868,Marco's Pizza,"Milwaukee, WI",2026-02-20 20:00:00,2026-02-20 20:30:00,30,M,Margarita,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,February,Friday,8.399999999999999
+ORD854,Little Caesars,"Louisville, KY",2026-02-06 19:15:00,2026-02-06 19:45:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,February,Friday,1.1999999999999993
+ORD853,Papa John's,"Omaha, NE",2026-02-05 18:00:00,2026-02-05 18:30:00,30,M,BBQ Chicken,3,5.0,Medium,Card,True,FALSE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,February,Thursday,6.0
+ORD852,Pizza Hut,"Atlanta, GA",2026-02-04 20:45:00,2026-02-04 21:15:00,30,M,Veg,2,4.0,Low,Wallet,True,FALSE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,February,Wednesday,10.799999999999999
+ORD851,Domino's,"Albuquerque, NM",2026-02-03 19:30:00,2026-02-03 20:00:00,30,L,Sicilian,4,5.5,Medium,UPI,True,FALSE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,February,Tuesday,3.6000000000000014
+ORD850,Marco's Pizza,"Milwaukee, WI",2026-02-02 20:15:00,2026-02-02 20:45:00,30,M,Margarita,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,February,Monday,8.399999999999999
+ORD849,Little Caesars,"Louisville, KY",2026-02-01 19:00:00,2026-02-01 19:30:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,TRUE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,February,Sunday,1.1999999999999993
+ORD873,Marco's Pizza,"Milwaukee, WI",2026-02-25 20:30:00,2026-02-25 21:00:00,30,M,Margarita,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,February,Wednesday,8.399999999999999
+ORD874,Domino's,"Albuquerque, NM",2026-02-26 19:00:00,2026-02-26 19:30:00,30,L,Sicilian,4,5.5,Medium,UPI,True,FALSE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,February,Thursday,3.6000000000000014
+ORD875,Pizza Hut,"Atlanta, GA",2026-02-27 20:15:00,2026-02-27 20:45:00,30,M,Veg,2,4.0,Low,Wallet,True,FALSE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,February,Friday,10.799999999999999
+ORD876,Papa John's,"Omaha, NE",2026-02-28 18:30:00,2026-02-28 19:00:00,30,M,BBQ Chicken,3,5.0,Medium,Card,True,TRUE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,February,Saturday,6.0
+ORD856,Domino's,"Albuquerque, NM",2026-02-08 19:00:00,2026-02-08 19:30:00,30,L,Sicilian,4,5.5,Medium,UPI,True,TRUE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,February,Sunday,3.6000000000000014
+ORD502,Marco's Pizza,"Cleveland, OH",2025-02-27 18:45:00,2025-02-27 19:05:00,20,S,Vegan,1,2.5,Low,Cash,True,FALSE,8.0,Offline,6.0,14.0,True,1,1,18,30.28645833,February,Thursday,8.0
+ORD869,Domino's,"Albuquerque, NM",2026-02-21 19:15:00,2026-02-21 19:45:00,30,L,Sicilian,4,5.5,Medium,UPI,True,TRUE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,February,Saturday,3.6000000000000014
+ORD871,Papa John's,"Omaha, NE",2026-02-23 18:00:00,2026-02-23 18:30:00,30,M,BBQ Chicken,3,5.0,Medium,Card,True,FALSE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,February,Monday,6.0
+ORD500,Pizza Hut,"New Orleans, LA",2025-02-25 19:15:00,2025-02-25 19:45:00,30,L,Non-Veg,4,6.0,Medium,Wallet,True,FALSE,5.0,Online,14.4,15.6,True,12,2,19,29.94845361,February,Tuesday,1.1999999999999993
+ORD499,Papa John's,"Arlington, TX",2025-02-24 18:00:00,2025-02-24 18:20:00,20,M,Veg,2,3.0,Low,Card,True,FALSE,6.67,Online,7.2,12.8,True,4,1,18,28.18627451,February,Monday,5.6000000000000005
+ORD498,Domino's,"Minneapolis, MN",2025-02-23 20:15:00,2025-02-23 21:00:00,45,L,Veg,4,9.0,High,Cash,True,TRUE,5.0,Offline,21.6,23.4,True,12,3,20,30.25943396,February,Sunday,1.7999999999999972
+ORD497,Marco's Pizza,"Tulsa, OK",2025-02-22 18:00:00,2025-02-22 18:30:00,30,M,Non-Veg,3,4.0,Medium,UPI,True,TRUE,7.5,Online,9.6,20.4,True,6,2,18,30.28645833,February,Saturday,10.799999999999999
+ORD496,Little Caesars,"Miami, FL",2025-02-21 19:45:00,2025-02-21 20:25:00,40,XL,Stuffed Crust,5,7.5,High,Card,True,FALSE,5.33,Online,18.0,22.0,True,20,3,19,28.84422111,February,Friday,4.0
+ORD495,Pizza Hut,"Raleigh, NC",2025-02-20 18:30:00,2025-02-20 18:50:00,20,S,Vegan,2,2.0,Low,UPI,True,FALSE,10.0,Online,4.8,15.2,True,2,1,18,29.94845361,February,Thursday,10.399999999999999
+ORD494,Papa John's,"Omaha, NE",2025-02-19 20:00:00,2025-02-19 20:35:00,35,M,Gluten-Free,3,5.5,Medium,Wallet,True,FALSE,6.36,Online,13.2,21.8,True,6,2,20,28.18627451,February,Wednesday,8.600000000000001
+ORD493,Domino's,"Atlanta, GA",2025-02-18 19:00:00,2025-02-18 19:50:00,50,L,Non-Veg,4,10.0,High,Card,True,FALSE,5.0,Online,24.0,26.0,True,12,3,19,30.25943396,February,Tuesday,2.0
+ORD492,Pizza Hut,"Mesa, AZ",2025-02-17 18:45:00,2025-02-17 19:05:00,20,S,Vegan,1,2.5,Low,Cash,True,FALSE,8.0,Offline,6.0,14.0,True,1,1,18,29.94845361,February,Monday,8.0
+ORD491,Papa John's,"Long Beach, CA",2025-02-16 20:30:00,2025-02-16 21:10:00,40,XL,Cheese Burst,5,8.0,High,Wallet,True,TRUE,5.0,Online,19.2,20.8,True,20,3,20,28.18627451,February,Sunday,1.6000000000000014
+ORD490,Domino's,"Kansas City, MO",2025-02-15 19:15:00,2025-02-15 19:45:00,30,L,Deep Dish,4,6.0,Medium,UPI,True,TRUE,5.0,Online,14.4,15.6,True,12,2,19,30.25943396,February,Saturday,1.1999999999999993
+ORD489,Marco's Pizza,"Sacramento, CA",2025-02-14 18:00:00,2025-02-14 18:20:00,20,M,Veg,2,3.0,Low,Card,True,FALSE,6.67,Online,7.2,12.8,True,4,1,18,30.28645833,February,Friday,5.6000000000000005
+ORD488,Little Caesars,"Fresno, CA",2025-02-13 19:45:00,2025-02-13 20:25:00,40,XL,Cheese Burst,5,7.5,High,Card,True,FALSE,5.33,Online,18.0,22.0,True,20,3,19,28.84422111,February,Thursday,4.0
+ORD872,Little Caesars,"Louisville, KY",2026-02-24 19:15:00,2026-02-24 19:45:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,February,Tuesday,1.1999999999999993
+ORD486,Papa John's,"Albuquerque, NM",2025-02-11 20:00:00,2025-02-11 20:35:00,35,M,Gluten-Free,3,5.5,Medium,Wallet,True,FALSE,6.36,Online,13.2,21.8,True,6,2,20,28.18627451,February,Tuesday,8.600000000000001
+ORD485,Domino's,"Milwaukee, WI",2025-02-10 19:00:00,2025-02-10 19:50:00,50,L,Non-Veg,4,10.0,High,Card,True,FALSE,5.0,Online,24.0,26.0,True,12,3,19,30.25943396,February,Monday,2.0
+ORD484,Marco's Pizza,"Louisville, KY",2025-02-09 18:45:00,2025-02-09 19:05:00,20,S,Vegan,1,2.5,Low,Cash,True,TRUE,8.0,Offline,6.0,14.0,True,1,1,18,30.28645833,February,Sunday,8.0
+ORD483,Little Caesars,"Baltimore, MD",2025-02-08 20:30:00,2025-02-08 21:10:00,40,XL,Cheese Burst,5,8.0,High,Card,True,TRUE,5.0,Online,19.2,20.8,True,20,3,20,28.84422111,February,Saturday,1.6000000000000014
+ORD482,Pizza Hut,"Nashville, TN",2025-02-07 19:15:00,2025-02-07 19:45:00,30,L,Non-Veg,4,6.0,Medium,Wallet,True,FALSE,5.0,Online,14.4,15.6,True,12,2,19,29.94845361,February,Friday,1.1999999999999993
+ORD481,Papa John's,"Boston, MA",2025-02-06 18:00:00,2025-02-06 18:20:00,20,M,Veg,2,3.0,Low,Card,True,FALSE,6.67,Online,7.2,12.8,True,4,1,18,28.18627451,February,Thursday,5.6000000000000005
+ORD480,Domino's,"Washington, DC",2025-02-05 20:15:00,2025-02-05 21:00:00,45,L,Veg,4,9.0,High,Cash,True,FALSE,5.0,Offline,21.6,23.4,True,12,3,20,30.25943396,February,Wednesday,1.7999999999999972
+ORD479,Marco's Pizza,"Denver, CO",2025-02-04 18:00:00,2025-02-04 18:30:00,30,M,Non-Veg,3,4.0,Medium,UPI,True,FALSE,7.5,Online,9.6,20.4,True,6,2,18,30.28645833,February,Tuesday,10.799999999999999
+ORD478,Little Caesars,"Seattle, WA",2025-02-03 19:45:00,2025-02-03 20:25:00,40,XL,Stuffed Crust,5,7.5,High,Card,True,FALSE,5.33,Online,18.0,22.0,True,20,3,19,28.84422111,February,Monday,4.0
+ORD477,Pizza Hut,"Indianapolis, IN",2025-02-02 18:30:00,2025-02-02 18:50:00,20,S,Vegan,2,2.0,Low,UPI,True,TRUE,10.0,Online,4.8,15.2,True,2,1,18,29.94845361,February,Sunday,10.399999999999999
+ORD476,Papa John's,"San Francisco, CA",2025-02-01 20:00:00,2025-02-01 20:35:00,35,M,Gluten-Free,3,5.5,Medium,Wallet,True,TRUE,6.36,Online,13.2,21.8,True,6,2,20,28.18627451,February,Saturday,8.600000000000001
+ORD870,Pizza Hut,"Atlanta, GA",2026-02-22 20:30:00,2026-02-22 21:00:00,30,M,Veg,2,4.0,Low,Wallet,True,TRUE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,February,Sunday,10.799999999999999
+ORD487,Pizza Hut,"Tucson, AZ",2025-02-12 18:30:00,2025-02-12 18:50:00,20,S,Vegan,2,2.0,Low,Wallet,True,FALSE,10.0,Online,4.8,15.2,True,2,1,18,29.94845361,February,Wednesday,10.399999999999999
+ORD503,Domino's,"Tampa, FL",2025-02-28 19:00:00,2025-02-28 19:50:00,50,L,Non-Veg,4,10.0,High,Domino's Cash,True,FALSE,5.0,Offline,24.0,26.0,True,12,3,19,30.25943396,February,Friday,2.0
+ORD041,Domino's,"Denver, CO",2024-02-11 19:00:00,2024-02-11 19:20:00,20,L,Veg,4,4.0,Low,UPI,True,TRUE,5.0,Online,9.6,10.4,True,12,1,19,30.25943396,February,Sunday,0.8000000000000007
+ORD047,Papa John's,"Dallas, TX",2024-02-17 20:00:00,2024-02-17 20:25:00,25,M,Non-Veg,3,3.0,Low,Wallet,True,TRUE,8.33,Online,7.2,17.8,True,6,1,20,28.18627451,February,Saturday,10.600000000000001
+ORD046,Domino's,"Miami, FL",2024-02-16 18:30:00,2024-02-16 18:50:00,20,L,Veg,4,4.0,High,Cash,True,FALSE,5.0,Offline,9.6,10.4,True,12,3,18,30.25943396,February,Friday,0.8000000000000007
+ORD045,Marco's Pizza,"Chicago, IL",2024-02-15 13:00:00,2024-02-15 13:20:00,20,M,Non-Veg,3,3.5,Medium,UPI,False,FALSE,5.71,Online,8.4,11.6,True,6,2,13,30.28645833,February,Thursday,3.1999999999999993
+ORD044,Pizza Hut,"Los Angeles, CA",2024-02-14 19:45:00,2024-02-14 20:10:00,25,XL,Cheese Burst,5,5.0,Low,Card,True,FALSE,5.0,Online,12.0,13.0,True,20,1,19,29.94845361,February,Wednesday,1.0
+ORD043,Little Caesars,"Dallas, TX",2024-02-13 18:30:00,2024-02-13 18:50:00,20,M,Non-Veg,3,3.0,High,Wallet,True,FALSE,6.67,Online,7.2,12.8,True,6,3,18,28.84422111,February,Tuesday,5.6000000000000005
+ORD042,Papa John's,"Boston, MA",2024-02-12 20:15:00,2024-02-12 20:40:00,25,S,Vegan,2,2.0,Medium,Cash,True,FALSE,12.5,Offline,4.8,20.2,True,2,2,20,28.18627451,February,Monday,15.399999999999999
+ORD040,Marco's Pizza,"Seattle, WA",2024-02-10 14:30:00,2024-02-10 14:50:00,20,M,Non-Veg,3,3.5,High,Card,False,TRUE,5.71,Online,8.4,11.6,True,6,3,14,30.28645833,February,Saturday,3.1999999999999993
+ORD049,Pizza Hut,"Phoenix, AZ",2024-02-19 20:30:00,2024-02-19 20:55:00,25,XL,Cheese Burst,5,4.5,High,UPI,True,FALSE,5.56,Online,10.8,14.2,True,20,3,20,29.94845361,February,Monday,3.3999999999999986
+ORD039,Pizza Hut,"Dallas, TX",2024-02-09 18:15:00,2024-02-09 18:40:00,25,XL,Cheese Burst,5,4.0,Medium,Wallet,True,FALSE,6.25,Online,9.6,15.4,True,20,2,18,29.94845361,February,Friday,5.800000000000001
+ORD037,Papa John's,"Phoenix, AZ",2024-02-07 20:00:00,2024-02-07 20:25:00,25,M,Non-Veg,3,3.0,High,UPI,True,FALSE,8.33,Online,7.2,17.8,True,6,3,20,28.18627451,February,Wednesday,10.600000000000001
+ORD036,Domino's,"Houston, TX",2024-02-06 18:45:00,2024-02-06 19:10:00,25,L,Veg,4,4.5,Medium,Card,True,FALSE,5.56,Online,10.8,14.2,True,12,2,18,30.25943396,February,Tuesday,3.3999999999999986
+ORD035,Marco's Pizza,"Seattle, WA",2024-02-05 19:00:00,2024-02-05 19:25:00,25,M,Non-Veg,3,3.0,Low,UPI,True,FALSE,8.33,Online,7.2,17.8,True,6,1,19,30.28645833,February,Monday,10.600000000000001
+ORD034,Pizza Hut,"Dallas, TX",2024-02-04 14:15:00,2024-02-04 14:35:00,20,XL,Cheese Burst,5,4.0,High,Card,False,TRUE,5.0,Online,9.6,10.4,True,20,3,14,29.94845361,February,Sunday,0.8000000000000007
+ORD033,Little Caesars,"Atlanta, GA",2024-02-03 20:30:00,2024-02-03 20:55:00,25,M,Non-Veg,3,3.5,Medium,Wallet,True,TRUE,7.14,Online,8.4,16.6,True,6,2,20,28.84422111,February,Saturday,8.200000000000001
+ORD032,Papa John's,"Phoenix, AZ",2024-02-02 18:00:00,2024-02-02 18:25:00,25,S,Vegan,2,2.0,Low,Cash,True,FALSE,12.5,Offline,4.8,20.2,True,2,1,18,28.18627451,February,Friday,15.399999999999999
+ORD031,Domino's,"Los Angeles, CA",2024-02-01 19:45:00,2024-02-01 20:10:00,25,L,Veg,4,4.5,High,UPI,True,FALSE,5.56,Online,10.8,14.2,True,12,3,19,30.25943396,February,Thursday,3.3999999999999986
+ORD038,Little Caesars,"Atlanta, GA",2024-02-08 19:30:00,2024-02-08 19:50:00,20,S,Vegan,2,2.5,Low,Cash,True,FALSE,8.0,Offline,6.0,14.0,True,2,1,19,28.84422111,February,Thursday,8.0
+ORD050,Marco's Pizza,"Atlanta, GA",2024-02-20 14:45:00,2024-02-20 15:05:00,20,M,Non-Veg,3,3.0,Low,Cash,False,FALSE,6.67,Offline,7.2,12.8,True,6,1,14,30.28645833,February,Tuesday,5.6000000000000005
+ORD048,Little Caesars,"Houston, TX",2024-02-18 19:15:00,2024-02-18 19:35:00,20,S,Vegan,2,2.5,Medium,Card,True,TRUE,8.0,Online,6.0,14.0,True,2,2,19,28.84422111,February,Sunday,8.0
+ORD052,Papa John's,"Denver, CO",2024-02-22 20:15:00,2024-02-22 20:40:00,25,S,Vegan,2,2.0,High,Card,True,FALSE,12.5,Online,4.8,20.2,True,2,3,20,28.18627451,February,Thursday,15.399999999999999
+ORD051,Domino's,"Seattle, WA",2024-02-21 19:00:00,2024-02-21 19:20:00,20,L,Veg,4,4.0,Medium,Wallet,True,FALSE,5.0,Online,9.6,10.4,True,12,2,19,30.25943396,February,Wednesday,0.8000000000000007
+ORD059,Pizza Hut,"Dallas, TX",2024-02-29 20:30:00,2024-02-29 20:55:00,25,XL,Cheese Burst,5,4.0,Medium,Wallet,True,FALSE,6.25,Online,9.6,15.4,True,20,2,20,29.94845361,February,Thursday,5.800000000000001
+ORD058,Little Caesars,"Atlanta, GA",2024-02-28 19:15:00,2024-02-28 19:35:00,20,S,Vegan,2,2.5,Low,Cash,True,FALSE,8.0,Offline,6.0,14.0,True,2,1,19,28.84422111,February,Wednesday,8.0
+ORD057,Papa John's,"Phoenix, AZ",2024-02-27 20:00:00,2024-02-27 20:25:00,25,M,Non-Veg,3,3.0,High,UPI,True,FALSE,8.33,Online,7.2,17.8,True,6,3,20,28.18627451,February,Tuesday,10.600000000000001
+ORD002,Papa John's,"Los Angeles, CA",2024-02-14 20:00:00,2024-02-14 20:25:00,25,L,Non-Veg,4,5.0,High,Wallet,True,FALSE,5.0,Online,12.0,13.0,True,12,3,20,28.18627451,February,Wednesday,1.0
+ORD055,Marco's Pizza,"Miami, FL",2024-02-25 13:00:00,2024-02-25 13:20:00,20,M,Non-Veg,3,3.0,High,Wallet,False,TRUE,6.67,Online,7.2,12.8,True,6,3,13,30.28645833,February,Sunday,5.6000000000000005
+ORD054,Pizza Hut,"Chicago, IL",2024-02-24 19:45:00,2024-02-24 20:10:00,25,XL,Cheese Burst,5,4.0,Medium,Cash,True,TRUE,6.25,Offline,9.6,15.4,True,20,2,19,29.94845361,February,Saturday,5.800000000000001
+ORD053,Little Caesars,"Boston, MA",2024-02-23 18:30:00,2024-02-23 18:50:00,20,M,Non-Veg,3,3.5,Low,UPI,True,FALSE,5.71,Online,8.4,11.6,True,6,1,18,28.84422111,February,Friday,3.1999999999999993
+ORD056,Domino's,"Los Angeles, CA",2024-02-26 18:30:00,2024-02-26 18:50:00,20,L,Veg,4,4.5,Low,Card,True,FALSE,4.44,Online,10.8,9.2,False,12,1,18,30.25943396,February,Monday,-1.6000000000000014
+ORD906,Marco's Pizza,"Milwaukee, WI",2026-03-30 20:30:00,2026-03-30 21:00:00,30,M,Margarita,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,March,Monday,8.399999999999999
+ORD905,Little Caesars,"Louisville, KY",2026-03-29 19:15:00,2026-03-29 19:45:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,TRUE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,March,Sunday,1.1999999999999993
+ORD895,Little Caesars,"Louisville, KY",2026-03-19 19:15:00,2026-03-19 19:45:00,30,XL,Cheese Burst,5,6.0,High,Card,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,March,Thursday,1.1999999999999993
+ORD896,Marco's Pizza,"Milwaukee, WI",2026-03-20 20:30:00,2026-03-20 21:00:00,30,M,Margarita,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,March,Friday,8.399999999999999
+ORD897,Domino's,"Albuquerque, NM",2026-03-21 19:00:00,2026-03-21 19:30:00,30,L,Sicilian,4,5.5,Medium,UPI,True,TRUE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,March,Saturday,3.6000000000000014
+ORD899,Papa John's,"Omaha, NE",2026-03-23 18:30:00,2026-03-23 19:00:00,30,M,BBQ Chicken,3,5.0,Medium,Card,True,FALSE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,March,Monday,6.0
+ORD900,Little Caesars,"Louisville, KY",2026-03-24 19:45:00,2026-03-24 20:15:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,March,Tuesday,1.1999999999999993
+ORD901,Marco's Pizza,"Milwaukee, WI",2026-03-25 20:00:00,2026-03-25 20:30:00,30,M,Margarita,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,March,Wednesday,8.399999999999999
+ORD907,Domino's,"Albuquerque, NM",2026-03-31 19:00:00,2026-03-31 19:30:00,30,L,Sicilian,4,5.5,Medium,UPI,True,FALSE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,March,Tuesday,3.6000000000000014
+ORD903,Pizza Hut,"Atlanta, GA",2026-03-27 20:30:00,2026-03-27 21:00:00,30,M,Veg,2,4.0,Low,Wallet,True,FALSE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,March,Friday,10.799999999999999
+ORD904,Papa John's,"Omaha, NE",2026-03-28 18:00:00,2026-03-28 18:30:00,30,M,BBQ Chicken,3,5.0,Medium,Card,True,TRUE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,March,Saturday,6.0
+ORD898,Pizza Hut,"Atlanta, GA",2026-03-22 20:15:00,2026-03-22 20:45:00,30,M,Veg,2,4.0,Low,Wallet,True,TRUE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,March,Sunday,10.799999999999999
+ORD902,Domino's,"Albuquerque, NM",2026-03-26 19:15:00,2026-03-26 19:45:00,30,L,Sicilian,4,5.5,Medium,UPI,True,FALSE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,March,Thursday,3.6000000000000014
+ORD082,Papa John's,"Boston, MA",2024-03-23 20:15:00,2024-03-23 20:40:00,25,S,Vegan,2,2.0,High,Card,True,TRUE,12.5,Online,4.8,20.2,True,2,3,20,28.18627451,March,Saturday,15.399999999999999
+ORD074,Pizza Hut,"Chicago, IL",2024-03-15 19:45:00,2024-03-15 20:10:00,25,XL,Cheese Burst,5,4.0,Medium,Card,True,FALSE,6.25,Online,9.6,15.4,True,20,2,19,29.94845361,March,Friday,5.800000000000001
+ORD075,Marco's Pizza,"Miami, FL",2024-03-16 13:00:00,2024-03-16 13:20:00,20,M,Non-Veg,3,3.0,High,UPI,False,TRUE,6.67,Online,7.2,12.8,True,6,3,13,30.28645833,March,Saturday,5.6000000000000005
+ORD894,Papa John's,"Omaha, NE",2026-03-18 18:00:00,2026-03-18 18:30:00,30,M,BBQ Chicken,3,5.0,Medium,UPI,True,FALSE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,March,Wednesday,6.0
+ORD076,Domino's,"Los Angeles, CA",2024-03-17 18:30:00,2024-03-17 18:50:00,20,L,Veg,4,4.5,Low,Cash,True,TRUE,4.44,Offline,10.8,9.2,False,12,1,18,30.25943396,March,Sunday,-1.6000000000000014
+ORD077,Papa John's,"Phoenix, AZ",2024-03-18 20:00:00,2024-03-18 20:25:00,25,M,Non-Veg,3,3.0,High,Wallet,True,FALSE,8.33,Online,7.2,17.8,True,6,3,20,28.18627451,March,Monday,10.600000000000001
+ORD078,Little Caesars,"Atlanta, GA",2024-03-19 19:15:00,2024-03-19 19:35:00,20,S,Vegan,2,2.5,Low,Card,True,FALSE,8.0,Online,6.0,14.0,True,2,1,19,28.84422111,March,Tuesday,8.0
+ORD079,Pizza Hut,"Dallas, TX",2024-03-20 19:45:00,2024-03-20 20:10:00,25,XL,Cheese Burst,5,4.0,Medium,UPI,True,FALSE,6.25,Online,9.6,15.4,True,20,2,19,29.94845361,March,Wednesday,5.800000000000001
+ORD080,Marco's Pizza,"Seattle, WA",2024-03-21 13:00:00,2024-03-21 13:20:00,20,M,Non-Veg,3,3.5,High,Cash,False,FALSE,5.71,Offline,8.4,11.6,True,6,3,13,30.28645833,March,Thursday,3.1999999999999993
+ORD081,Domino's,"Denver, CO",2024-03-22 18:30:00,2024-03-22 18:50:00,20,L,Veg,4,4.0,Low,Wallet,True,FALSE,5.0,Online,9.6,10.4,True,12,1,18,30.25943396,March,Friday,0.8000000000000007
+ORD534,Little Caesars,"St. Louis, MO",2025-03-31 19:45:00,2025-03-31 20:25:00,40,XL,Stuffed Crust,5,7.5,High,Card,True,FALSE,5.33,Online,18.0,22.0,True,20,3,19,28.84422111,March,Monday,4.0
+ORD083,Little Caesars,"Dallas, TX",2024-03-24 18:30:00,2024-03-24 18:50:00,20,M,Non-Veg,3,3.0,High,UPI,True,TRUE,6.67,Online,7.2,12.8,True,6,3,18,28.84422111,March,Sunday,5.6000000000000005
+ORD084,Pizza Hut,"Los Angeles, CA",2024-03-25 19:45:00,2024-03-25 20:10:00,25,XL,Cheese Burst,5,4.5,Low,Cash,True,FALSE,5.56,Offline,10.8,14.2,True,20,1,19,29.94845361,March,Monday,3.3999999999999986
+ORD073,Little Caesars,"Boston, MA",2024-03-14 18:30:00,2024-03-14 18:50:00,20,M,Non-Veg,3,3.5,Low,Wallet,True,FALSE,5.71,Online,8.4,11.6,True,6,1,18,28.84422111,March,Thursday,3.1999999999999993
+ORD893,Marco's Pizza,"Milwaukee, WI",2026-03-17 20:30:00,2026-03-17 21:00:00,30,M,Margarita,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,March,Tuesday,8.399999999999999
+ORD877,Little Caesars,"Louisville, KY",2026-03-01 19:45:00,2026-03-01 20:15:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,TRUE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,March,Sunday,1.1999999999999993
+ORD891,Papa John's,"Omaha, NE",2026-03-15 18:00:00,2026-03-15 18:30:00,30,M,BBQ Chicken,3,5.0,Medium,Card,True,TRUE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,March,Sunday,6.0
+ORD068,Little Caesars,"Chicago, IL",2024-03-09 19:15:00,2024-03-09 19:35:00,20,S,Vegan,2,2.5,Low,Cash,True,TRUE,8.0,Offline,6.0,14.0,True,2,1,19,28.84422111,March,Saturday,8.0
+ORD067,Papa John's,"Dallas, TX",2024-03-08 20:00:00,2024-03-08 20:25:00,25,M,Non-Veg,3,3.5,Medium,UPI,True,FALSE,7.14,Online,8.4,16.6,True,6,2,20,28.18627451,March,Friday,8.200000000000001
+ORD066,Domino's,"Miami, FL",2024-03-07 18:30:00,2024-03-07 18:50:00,20,L,Veg,4,4.0,High,Card,True,FALSE,5.0,Online,9.6,10.4,True,12,3,18,30.25943396,March,Thursday,0.8000000000000007
+ORD065,Marco's Pizza,"Chicago, IL",2024-03-06 13:00:00,2024-03-06 13:20:00,20,M,Non-Veg,3,3.5,Low,Card,False,FALSE,5.71,Online,8.4,11.6,True,6,1,13,30.28645833,March,Wednesday,3.1999999999999993
+ORD064,Pizza Hut,"Los Angeles, CA",2024-03-05 19:45:00,2024-03-05 20:10:00,25,XL,Cheese Burst,5,4.5,Low,Card,True,FALSE,5.56,Online,10.8,14.2,True,20,1,19,29.94845361,March,Tuesday,3.3999999999999986
+ORD063,Little Caesars,"Dallas, TX",2024-03-04 18:30:00,2024-03-04 18:50:00,20,M,Non-Veg,3,3.0,High,Wallet,True,FALSE,6.67,Online,7.2,12.8,True,6,3,18,28.84422111,March,Monday,5.6000000000000005
+ORD062,Papa John's,"Boston, MA",2024-03-03 20:15:00,2024-03-03 20:40:00,25,S,Vegan,2,2.0,Medium,Cash,True,TRUE,12.5,Offline,4.8,20.2,True,2,2,20,28.18627451,March,Sunday,15.399999999999999
+ORD061,Domino's,"Denver, CO",2024-03-02 19:00:00,2024-03-02 19:20:00,20,L,Veg,4,4.0,Low,UPI,True,TRUE,5.0,Online,9.6,10.4,True,12,1,19,30.25943396,March,Saturday,0.8000000000000007
+ORD060,Marco's Pizza,"Seattle, WA",2024-03-01 14:45:00,2024-03-01 15:05:00,20,M,Non-Veg,3,3.5,High,Card,False,FALSE,5.71,Online,8.4,11.6,True,6,3,14,30.28645833,March,Friday,3.1999999999999993
+ORD071,Domino's,"Seattle, WA",2024-03-12 18:30:00,2024-03-12 18:50:00,20,L,Veg,4,4.0,Medium,UPI,True,FALSE,5.0,Online,9.6,10.4,True,12,2,18,30.25943396,March,Tuesday,0.8000000000000007
+ORD072,Papa John's,"Denver, CO",2024-03-13 20:15:00,2024-03-13 20:40:00,25,S,Vegan,2,2.0,High,Cash,True,FALSE,12.5,Offline,4.8,20.2,True,2,3,20,28.18627451,March,Wednesday,15.399999999999999
+ORD003,Little Caesars,"Chicago, IL",2024-03-21 12:15:00,2024-03-21 12:35:00,20,S,Vegan,2,3.0,Low,UPI,False,FALSE,6.67,Online,7.2,12.8,True,2,1,12,28.84422111,March,Thursday,5.6000000000000005
+ORD892,Little Caesars,"Louisville, KY",2026-03-16 19:15:00,2026-03-16 19:45:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,March,Monday,1.1999999999999993
+ORD085,Marco's Pizza,"Chicago, IL",2024-03-26 13:00:00,2024-03-26 13:20:00,20,M,Non-Veg,3,3.5,Medium,Wallet,False,FALSE,5.71,Online,8.4,11.6,True,6,2,13,30.28645833,March,Tuesday,3.1999999999999993
+ORD879,Domino's,"Albuquerque, NM",2026-03-03 19:15:00,2026-03-03 19:45:00,30,L,Sicilian,4,5.5,Medium,UPI,True,FALSE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,March,Tuesday,3.6000000000000014
+ORD880,Pizza Hut,"Atlanta, GA",2026-03-04 20:30:00,2026-03-04 21:00:00,30,M,Veg,2,4.0,Low,Wallet,True,FALSE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,March,Wednesday,10.799999999999999
+ORD881,Papa John's,"Omaha, NE",2026-03-05 18:00:00,2026-03-05 18:30:00,30,M,BBQ Chicken,3,5.0,Medium,Card,True,FALSE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,March,Thursday,6.0
+ORD882,Little Caesars,"Louisville, KY",2026-03-06 19:15:00,2026-03-06 19:45:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,March,Friday,1.1999999999999993
+ORD883,Marco's Pizza,"Milwaukee, WI",2026-03-07 20:30:00,2026-03-07 21:00:00,30,M,Margarita,3,4.5,Medium,Cash,True,TRUE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,March,Saturday,8.399999999999999
+ORD884,Domino's,"Albuquerque, NM",2026-03-08 19:00:00,2026-03-08 19:30:00,30,L,Sicilian,4,5.5,Medium,UPI,True,TRUE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,March,Sunday,3.6000000000000014
+ORD885,Pizza Hut,"Atlanta, GA",2026-03-09 20:15:00,2026-03-09 20:45:00,30,M,Veg,2,4.0,Low,Wallet,True,FALSE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,March,Monday,10.799999999999999
+ORD886,Papa John's,"Omaha, NE",2026-03-10 18:30:00,2026-03-10 19:00:00,30,M,BBQ Chicken,3,5.0,Medium,Card,True,FALSE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,March,Tuesday,6.0
+ORD887,Little Caesars,"Louisville, KY",2026-03-11 19:45:00,2026-03-11 20:15:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,March,Wednesday,1.1999999999999993
+ORD888,Marco's Pizza,"Milwaukee, WI",2026-03-12 20:00:00,2026-03-12 20:30:00,30,M,Margarita,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,March,Thursday,8.399999999999999
+ORD889,Domino's,"Albuquerque, NM",2026-03-13 19:15:00,2026-03-13 19:45:00,30,L,Sicilian,4,5.5,Medium,UPI,True,FALSE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,March,Friday,3.6000000000000014
+ORD890,Pizza Hut,"Atlanta, GA",2026-03-14 20:30:00,2026-03-14 21:00:00,30,M,Veg,2,4.0,Low,Wallet,True,TRUE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,March,Saturday,10.799999999999999
+ORD878,Marco's Pizza,"Milwaukee, WI",2026-03-02 20:00:00,2026-03-02 20:30:00,30,M,Margarita,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,March,Monday,8.399999999999999
+ORD069,Pizza Hut,"Phoenix, AZ",2024-03-10 19:45:00,2024-03-10 20:10:00,25,XL,Cheese Burst,5,4.5,High,Wallet,True,TRUE,5.56,Online,10.8,14.2,True,20,3,19,29.94845361,March,Sunday,3.3999999999999986
+ORD070,Marco's Pizza,"Atlanta, GA",2024-03-11 13:00:00,2024-03-11 13:20:00,20,M,Non-Veg,3,3.0,Low,Card,False,FALSE,6.67,Online,7.2,12.8,True,6,1,13,30.28645833,March,Monday,5.6000000000000005
+ORD512,Marco's Pizza,"Riverside, CA",2025-03-09 18:45:00,2025-03-09 19:05:00,20,S,Vegan,1,2.5,Low,Cash,True,TRUE,8.0,Offline,6.0,14.0,True,1,1,18,30.28645833,March,Sunday,8.0
+ORD513,Domino's,"Newark, NJ",2025-03-10 19:00:00,2025-03-10 19:50:00,50,L,Non-Veg,4,10.0,High,Card,True,FALSE,5.0,Online,24.0,26.0,True,12,3,19,30.25943396,March,Monday,2.0
+ORD511,Little Caesars,"Henderson, NV",2025-03-08 20:30:00,2025-03-08 21:10:00,40,XL,Cheese Burst,5,8.0,High,Card,True,TRUE,5.0,Online,19.2,20.8,True,20,3,20,28.84422111,March,Saturday,1.6000000000000014
+ORD510,Pizza Hut,"Corpus Christi, TX",2025-03-07 19:15:00,2025-03-07 19:45:00,30,L,Non-Veg,4,6.0,Medium,Wallet,True,FALSE,5.0,Online,14.4,15.6,True,12,2,19,29.94845361,March,Friday,1.1999999999999993
+ORD509,Papa John's,"Stockton, CA",2025-03-06 18:00:00,2025-03-06 18:20:00,20,M,Veg,2,3.0,Low,Card,True,FALSE,6.67,Online,7.2,12.8,True,4,1,18,28.18627451,March,Thursday,5.6000000000000005
+ORD508,Domino's,"Lexington, KY",2025-03-05 20:15:00,2025-03-05 21:00:00,45,L,Veg,4,9.0,High,Cash,True,FALSE,5.0,Offline,21.6,23.4,True,12,3,20,30.25943396,March,Wednesday,1.7999999999999972
+ORD507,Marco's Pizza,"Honolulu, HI",2025-03-04 18:00:00,2025-03-04 18:30:00,30,M,Non-Veg,3,4.0,Medium,UPI,True,FALSE,7.5,Online,9.6,20.4,True,6,2,18,30.28645833,March,Tuesday,10.799999999999999
+ORD514,Papa John's,"St. Paul, MN",2025-03-11 20:00:00,2025-03-11 20:35:00,35,M,Gluten-Free,3,5.5,Medium,Wallet,True,FALSE,6.36,Online,13.2,21.8,True,6,2,20,28.18627451,March,Tuesday,8.600000000000001
+ORD506,Little Caesars,"Anaheim, CA",2025-03-03 19:45:00,2025-03-03 20:25:00,40,XL,Stuffed Crust,5,7.5,High,Card,True,FALSE,5.33,Online,18.0,22.0,True,20,3,19,28.84422111,March,Monday,4.0
+ORD504,Papa John's,"Bakersfield, CA",2025-03-01 20:00:00,2025-03-01 20:35:00,35,M,Gluten-Free,3,5.5,Medium,Wallet,True,TRUE,6.36,Online,13.2,21.8,True,6,2,20,28.18627451,March,Saturday,8.600000000000001
+ORD086,Domino's,"Miami, FL",2024-03-27 18:30:00,2024-03-27 18:50:00,20,L,Veg,4,4.0,High,Card,True,FALSE,5.0,Online,9.6,10.4,True,12,3,18,30.25943396,March,Wednesday,0.8000000000000007
+ORD087,Papa John's,"Dallas, TX",2024-03-28 20:00:00,2024-03-28 20:25:00,25,M,Non-Veg,3,3.0,Low,UPI,True,FALSE,8.33,Online,7.2,17.8,True,6,1,20,28.18627451,March,Thursday,10.600000000000001
+ORD088,Little Caesars,"Houston, TX",2024-03-29 19:15:00,2024-03-29 19:35:00,20,S,Vegan,2,2.5,Low,Cash,True,FALSE,8.0,Offline,6.0,14.0,True,2,1,19,28.84422111,March,Friday,8.0
+ORD089,Pizza Hut,"Phoenix, AZ",2024-03-30 19:45:00,2024-03-30 20:10:00,25,XL,Cheese Burst,5,4.5,High,Wallet,True,TRUE,5.56,Online,10.8,14.2,True,20,3,19,29.94845361,March,Saturday,3.3999999999999986
+ORD090,Marco's Pizza,"Atlanta, GA",2024-03-31 13:00:00,2024-03-31 13:20:00,20,M,Non-Veg,3,3.0,Medium,Card,False,TRUE,6.67,Online,7.2,12.8,True,6,2,13,30.28645833,March,Sunday,5.6000000000000005
+ORD505,Pizza Hut,"Aurora, CO",2025-03-02 18:30:00,2025-03-02 18:50:00,20,S,Vegan,2,2.0,Low,UPI,True,TRUE,10.0,Online,4.8,15.2,True,2,1,18,29.94845361,March,Sunday,10.399999999999999
+ORD516,Little Caesars,"Lincoln, NE",2025-03-13 19:45:00,2025-03-13 20:25:00,40,XL,Cheese Burst,5,7.5,High,Card,True,FALSE,5.33,Online,18.0,22.0,True,20,3,19,28.84422111,March,Thursday,4.0
+ORD515,Pizza Hut,"Plano, TX",2025-03-12 18:30:00,2025-03-12 18:50:00,20,S,Vegan,2,2.0,Low,UPI,True,FALSE,10.0,Online,4.8,15.2,True,2,1,18,29.94845361,March,Wednesday,10.399999999999999
+ORD518,Domino's,"Reno, NV",2025-03-15 19:15:00,2025-03-15 19:45:00,30,L,Deep Dish,4,6.0,Medium,UPI,True,TRUE,5.0,Online,14.4,15.6,True,12,2,19,30.25943396,March,Saturday,1.1999999999999993
+ORD533,Pizza Hut,"Jersey City, NJ",2025-03-30 18:30:00,2025-03-30 18:50:00,20,S,Vegan,2,2.0,Low,UPI,True,TRUE,10.0,Online,4.8,15.2,True,2,1,18,29.94845361,March,Sunday,10.399999999999999
+ORD532,Papa John's,"St. Petersburg, FL",2025-03-29 20:00:00,2025-03-29 20:35:00,35,M,Gluten-Free,3,5.5,Medium,Wallet,True,TRUE,6.36,Online,13.2,21.8,True,6,2,20,28.18627451,March,Saturday,8.600000000000001
+ORD531,Domino's,"Fort Wayne, IN",2025-03-28 19:00:00,2025-03-28 19:50:00,50,L,Non-Veg,4,10.0,High,Domino's Cash,True,FALSE,5.0,Offline,24.0,26.0,True,12,3,19,30.25943396,March,Friday,2.0
+ORD530,Marco's Pizza,"Chula Vista, CA",2025-03-27 18:45:00,2025-03-27 19:05:00,20,S,Vegan,1,2.5,Low,Cash,True,FALSE,8.0,Offline,6.0,14.0,True,1,1,18,30.28645833,March,Thursday,8.0
+ORD529,Little Caesars,"Durham, NC",2025-03-26 20:30:00,2025-03-26 21:10:00,40,XL,Cheese Burst,5,8.0,High,Card,True,FALSE,5.0,Online,19.2,20.8,True,20,3,20,28.84422111,March,Wednesday,1.6000000000000014
+ORD528,Pizza Hut,"Baton Rouge, LA",2025-03-25 19:15:00,2025-03-25 19:45:00,30,L,Non-Veg,4,6.0,Medium,Wallet,True,FALSE,5.0,Online,14.4,15.6,True,12,2,19,29.94845361,March,Tuesday,1.1999999999999993
+ORD527,Papa John's,"Akron, OH",2025-03-24 18:00:00,2025-03-24 18:20:00,20,M,Veg,2,3.0,Low,Card,True,FALSE,6.67,Online,7.2,12.8,True,4,1,18,28.18627451,March,Monday,5.6000000000000005
+ORD517,Marco's Pizza,"Boise, ID",2025-03-14 18:00:00,2025-03-14 18:20:00,20,M,Veg,2,3.0,Low,Card,True,FALSE,6.67,Online,7.2,12.8,True,4,1,18,30.28645833,March,Friday,5.6000000000000005
+ORD526,Domino's,"Glendale, AZ",2025-03-23 20:15:00,2025-03-23 21:00:00,45,L,Veg,4,9.0,High,Cash,True,TRUE,5.0,Offline,21.6,23.4,True,12,3,20,30.25943396,March,Sunday,1.7999999999999972
+ORD524,Little Caesars,"Chandler, AZ",2025-03-21 19:45:00,2025-03-21 20:25:00,40,XL,Stuffed Crust,5,7.5,High,Card,True,FALSE,5.33,Online,18.0,22.0,True,20,3,19,28.84422111,March,Friday,4.0
+ORD523,Pizza Hut,"Lubbock, TX",2025-03-20 18:30:00,2025-03-20 18:50:00,20,S,Vegan,2,2.0,Low,UPI,True,FALSE,10.0,Online,4.8,15.2,True,2,1,18,29.94845361,March,Thursday,10.399999999999999
+ORD522,Papa John's,"Madison, WI",2025-03-19 20:00:00,2025-03-19 20:35:00,35,M,Gluten-Free,3,5.5,Medium,Wallet,True,FALSE,6.36,Online,13.2,21.8,True,6,2,20,28.18627451,March,Wednesday,8.600000000000001
+ORD521,Domino's,"Orlando, FL",2025-03-18 19:00:00,2025-03-18 19:50:00,50,L,Non-Veg,4,10.0,High,Card,True,FALSE,5.0,Online,24.0,26.0,True,12,3,19,30.25943396,March,Tuesday,2.0
+ORD520,Pizza Hut,"Irving, TX",2025-03-17 18:45:00,2025-03-17 19:05:00,20,S,Vegan,1,2.5,Low,Cash,True,FALSE,8.0,Offline,6.0,14.0,True,1,1,18,29.94845361,March,Monday,8.0
+ORD519,Papa John's,"Scottsdale, AZ",2025-03-16 20:30:00,2025-03-16 21:10:00,40,XL,Cheese Burst,5,8.0,High,Wallet,True,TRUE,5.0,Online,19.2,20.8,True,20,3,20,28.18627451,March,Sunday,1.6000000000000014
+ORD525,Marco's Pizza,"Garland, TX",2025-03-22 18:00:00,2025-03-22 18:30:00,30,M,Non-Veg,3,4.0,Medium,UPI,True,TRUE,7.5,Online,9.6,20.4,True,6,2,18,30.28645833,March,Saturday,10.799999999999999
+ORD096,Domino's,"Los Angeles, CA",2024-04-06 18:30:00,2024-04-06 18:50:00,20,L,Veg,4,4.5,High,Card,True,TRUE,4.44,Online,10.8,9.2,False,12,3,18,30.25943396,April,Saturday,-1.6000000000000014
+ORD097,Papa John's,"Dallas, TX",2024-04-07 20:00:00,2024-04-07 20:25:00,25,M,Non-Veg,3,3.0,Medium,UPI,True,TRUE,8.33,Online,7.2,17.8,True,6,2,20,28.18627451,April,Sunday,10.600000000000001
+ORD095,Marco's Pizza,"Miami, FL",2024-04-05 13:00:00,2024-04-05 13:20:00,20,M,Non-Veg,3,3.0,High,UPI,False,FALSE,6.67,Online,7.2,12.8,True,6,3,13,30.28645833,April,Friday,5.6000000000000005
+ORD094,Pizza Hut,"Chicago, IL",2024-04-04 19:45:00,2024-04-04 20:10:00,25,XL,Cheese Burst,5,4.0,Medium,Card,True,FALSE,6.25,Online,9.6,15.4,True,20,2,19,29.94845361,April,Thursday,5.800000000000001
+ORD559,Domino's,"Indianapolis, IN",2025-04-25 20:15:00,2025-04-25 21:00:00,45,L,Veg,4,9.0,High,Cash,True,FALSE,5.0,Offline,21.6,23.4,True,12,3,20,30.25943396,April,Friday,1.7999999999999972
+ORD092,Papa John's,"Denver, CO",2024-04-02 20:15:00,2024-04-02 20:40:00,25,S,Vegan,2,2.0,High,Cash,True,FALSE,12.5,Offline,4.8,20.2,True,2,3,20,28.18627451,April,Tuesday,15.399999999999999
+ORD091,Domino's,"Seattle, WA",2024-04-01 18:30:00,2024-04-01 18:50:00,20,L,Veg,4,4.0,Low,UPI,True,FALSE,5.0,Online,9.6,10.4,True,12,1,18,30.25943396,April,Monday,0.8000000000000007
+ORD536,Domino's,"Laredo, TX",2025-04-02 20:15:00,2025-04-02 21:00:00,45,L,Veg,4,9.0,High,Cash,True,FALSE,5.0,Offline,21.6,23.4,True,12,3,20,30.25943396,April,Wednesday,1.7999999999999972
+ORD098,Little Caesars,"Chicago, IL",2024-04-08 19:15:00,2024-04-08 19:35:00,20,S,Vegan,2,2.5,Low,Cash,True,FALSE,8.0,Offline,6.0,14.0,True,2,1,19,28.84422111,April,Monday,8.0
+ORD093,Little Caesars,"Boston, MA",2024-04-03 18:30:00,2024-04-03 18:50:00,20,M,Non-Veg,3,3.5,Low,Wallet,True,FALSE,5.71,Online,8.4,11.6,True,6,1,18,28.84422111,April,Wednesday,3.1999999999999993
+ORD099,Pizza Hut,"Phoenix, AZ",2024-04-09 19:45:00,2024-04-09 20:10:00,25,XL,Cheese Burst,5,4.0,High,Wallet,True,FALSE,6.25,Online,9.6,15.4,True,20,3,19,29.94845361,April,Tuesday,5.800000000000001
+ORD100,Marco's Pizza,"Atlanta, GA",2024-04-10 13:00:00,2024-04-10 13:20:00,20,M,Non-Veg,3,3.5,Low,Card,False,FALSE,5.71,Online,8.4,11.6,True,6,1,13,30.28645833,April,Wednesday,3.1999999999999993
+ORD101,Domino's,"Seattle, WA",2024-04-11 18:30:00,2024-04-11 18:50:00,20,L,Veg,4,4.5,Medium,UPI,True,FALSE,4.44,Online,10.8,9.2,False,12,2,18,30.25943396,April,Thursday,-1.6000000000000014
+ORD542,Papa John's,"Baton Rouge, LA",2025-04-08 20:00:00,2025-04-08 20:35:00,35,M,Gluten-Free,3,5.5,Medium,Wallet,True,FALSE,6.36,Online,13.2,21.8,True,6,2,20,28.18627451,April,Tuesday,8.600000000000001
+ORD543,Pizza Hut,"Durham, NC",2025-04-09 18:30:00,2025-04-09 18:50:00,20,S,Vegan,2,2.0,Low,UPI,True,FALSE,10.0,Online,4.8,15.2,True,2,1,18,29.94845361,April,Wednesday,10.399999999999999
+ORD544,Domino's,"Austin, TX",2025-04-10 19:00:00,2025-04-10 19:45:00,45,L,Thai Chicken,4,7.0,Medium,Card,True,FALSE,6.43,Online,16.8,28.2,True,12,2,19,30.25943396,April,Thursday,11.399999999999999
+ORD545,Papa John's,"Denver, CO",2025-04-11 20:15:00,2025-04-11 20:55:00,40,M,Sicilian,3,6.5,High,Wallet,True,FALSE,6.15,Online,15.6,24.4,True,6,3,20,28.18627451,April,Friday,8.799999999999999
+ORD546,Pizza Hut,"Miami, FL",2025-04-12 18:45:00,2025-04-12 19:05:00,20,S,Vegan,1,2.5,Low,Cash,True,TRUE,8.0,Offline,6.0,14.0,True,1,1,18,29.94845361,April,Saturday,8.0
+ORD547,Little Caesars,"Seattle, WA",2025-04-13 19:30:00,2025-04-13 20:10:00,40,XL,Cheese Burst,5,8.0,High,Card,True,TRUE,5.0,Online,19.2,20.8,True,20,3,19,28.84422111,April,Sunday,1.6000000000000014
+ORD548,Marco's Pizza,"Portland, OR",2025-04-14 18:00:00,2025-04-14 18:30:00,30,M,Non-Veg,3,4.0,Medium,UPI,True,FALSE,7.5,Online,9.6,20.4,True,6,2,18,30.28645833,April,Monday,10.799999999999999
+ORD549,Domino's,"Chicago, IL",2025-04-15 20:15:00,2025-04-15 21:00:00,45,L,Veg,4,9.0,High,Cash,True,FALSE,5.0,Offline,21.6,23.4,True,12,3,20,30.25943396,April,Tuesday,1.7999999999999972
+ORD550,Papa John's,"Boston, MA",2025-04-16 18:00:00,2025-04-16 18:20:00,20,M,Veg,2,3.0,Low,Card,True,FALSE,6.67,Online,7.2,12.8,True,4,1,18,28.18627451,April,Wednesday,5.6000000000000005
+ORD541,Domino's,"Akron, OH",2025-04-07 19:00:00,2025-04-07 19:50:00,50,L,Non-Veg,4,10.0,High,Card,True,FALSE,5.0,Online,24.0,26.0,True,12,3,19,30.25943396,April,Monday,2.0
+ORD551,Pizza Hut,"Atlanta, GA",2025-04-17 19:15:00,2025-04-17 19:45:00,30,L,Non-Veg,4,6.0,Medium,Wallet,True,FALSE,5.0,Online,14.4,15.6,True,12,2,19,29.94845361,April,Thursday,1.1999999999999993
+ORD553,Marco's Pizza,"San Diego, CA",2025-04-19 18:45:00,2025-04-19 19:05:00,20,S,Vegan,1,2.5,Low,Cash,True,TRUE,8.0,Offline,6.0,14.0,True,1,1,18,30.28645833,April,Saturday,8.0
+ORD554,Domino's,"Columbus, OH",2025-04-20 19:00:00,2025-04-20 19:50:00,50,L,Non-Veg,4,10.0,High,Domino's Cash,True,TRUE,5.0,Offline,24.0,26.0,True,12,3,19,30.25943396,April,Sunday,2.0
+ORD555,Papa John's,"Charlotte, NC",2025-04-21 20:00:00,2025-04-21 20:35:00,35,M,Gluten-Free,3,5.5,Medium,Wallet,True,FALSE,6.36,Online,13.2,21.8,True,6,2,20,28.18627451,April,Monday,8.600000000000001
+ORD556,Pizza Hut,"Nashville, TN",2025-04-22 18:30:00,2025-04-22 18:50:00,20,S,Vegan,2,2.0,Low,UPI,True,FALSE,10.0,Online,4.8,15.2,True,2,1,18,29.94845361,April,Tuesday,10.399999999999999
+ORD564,Domino's,"Baltimore, MD",2025-04-30 19:00:00,2025-04-30 19:50:00,50,L,Non-Veg,4,10.0,High,Card,True,FALSE,5.0,Online,24.0,26.0,True,12,3,19,30.25943396,April,Wednesday,2.0
+ORD563,Marco's Pizza,"Memphis, TN",2025-04-29 18:45:00,2025-04-29 19:05:00,20,S,Vegan,1,2.5,Low,Cash,True,FALSE,8.0,Offline,6.0,14.0,True,1,1,18,30.28645833,April,Tuesday,8.0
+ORD562,Little Caesars,"Fort Worth, TX",2025-04-28 20:30:00,2025-04-28 21:10:00,40,XL,Cheese Burst,5,8.0,High,Card,True,FALSE,5.0,Online,19.2,20.8,True,20,3,20,28.84422111,April,Monday,1.6000000000000014
+ORD557,Little Caesars,"Oklahoma City, OK",2025-04-23 19:45:00,2025-04-23 20:25:00,40,XL,Stuffed Crust,5,7.5,High,Card,True,FALSE,5.33,Online,18.0,22.0,True,20,3,19,28.84422111,April,Wednesday,4.0
+ORD560,Papa John's,"San Jose, CA",2025-04-26 18:00:00,2025-04-26 18:20:00,20,M,Veg,2,3.0,Low,Card,True,TRUE,6.67,Online,7.2,12.8,True,4,1,18,28.18627451,April,Saturday,5.6000000000000005
+ORD552,Little Caesars,"Phoenix, AZ",2025-04-18 20:30:00,2025-04-18 21:10:00,40,XL,Cheese Burst,5,8.0,High,Card,True,FALSE,5.0,Online,19.2,20.8,True,20,3,20,28.84422111,April,Friday,1.6000000000000014
+ORD558,Marco's Pizza,"Las Vegas, NV",2025-04-24 18:00:00,2025-04-24 18:30:00,30,M,Non-Veg,3,4.0,Medium,UPI,True,FALSE,7.5,Online,9.6,20.4,True,6,2,18,30.28645833,April,Thursday,10.799999999999999
+ORD540,Marco's Pizza,"Glendale, AZ",2025-04-06 18:45:00,2025-04-06 19:05:00,20,S,Vegan,1,2.5,Low,Cash,True,TRUE,8.0,Offline,6.0,14.0,True,1,1,18,30.28645833,April,Sunday,8.0
+ORD538,Pizza Hut,"Lubbock, TX",2025-04-04 19:15:00,2025-04-04 19:45:00,30,L,Non-Veg,4,6.0,Medium,Wallet,True,FALSE,5.0,Online,14.4,15.6,True,12,2,19,29.94845361,April,Friday,1.1999999999999993
+ORD102,Papa John's,"Denver, CO",2024-04-12 20:15:00,2024-04-12 20:40:00,25,S,Vegan,2,2.0,High,Cash,True,FALSE,12.5,Offline,4.8,20.2,True,2,3,20,28.18627451,April,Friday,15.399999999999999
+ORD103,Little Caesars,"Boston, MA",2024-04-13 18:30:00,2024-04-13 18:50:00,20,M,Non-Veg,3,3.5,Low,Wallet,True,TRUE,5.71,Online,8.4,11.6,True,6,1,18,28.84422111,April,Saturday,3.1999999999999993
+ORD104,Pizza Hut,"Chicago, IL",2024-04-14 19:45:00,2024-04-14 20:10:00,25,XL,Cheese Burst,5,4.0,Medium,Card,True,TRUE,6.25,Online,9.6,15.4,True,20,2,19,29.94845361,April,Sunday,5.800000000000001
+ORD105,Marco's Pizza,"Miami, FL",2024-04-15 13:00:00,2024-04-15 13:20:00,20,M,Non-Veg,3,3.0,High,UPI,False,FALSE,6.67,Online,7.2,12.8,True,6,3,13,30.28645833,April,Monday,5.6000000000000005
+ORD106,Domino's,"Los Angeles, CA",2024-04-16 18:30:00,2024-04-16 18:50:00,20,L,Veg,4,4.5,Low,Cash,True,FALSE,4.44,Offline,10.8,9.2,False,12,1,18,30.25943396,April,Tuesday,-1.6000000000000014
+ORD107,Papa John's,"Phoenix, AZ",2024-04-17 20:00:00,2024-04-17 20:25:00,25,M,Non-Veg,3,3.0,High,Wallet,True,FALSE,8.33,Online,7.2,17.8,True,6,3,20,28.18627451,April,Wednesday,10.600000000000001
+ORD108,Little Caesars,"Atlanta, GA",2024-04-18 19:15:00,2024-04-18 19:35:00,20,S,Vegan,2,2.5,Low,Card,True,FALSE,8.0,Online,6.0,14.0,True,2,1,19,28.84422111,April,Thursday,8.0
+ORD109,Pizza Hut,"Dallas, TX",2024-04-19 19:45:00,2024-04-19 20:10:00,25,XL,Cheese Burst,5,4.0,Medium,UPI,True,FALSE,6.25,Online,9.6,15.4,True,20,2,19,29.94845361,April,Friday,5.800000000000001
+ORD110,Marco's Pizza,"Seattle, WA",2024-04-20 13:00:00,2024-04-20 13:20:00,20,M,Non-Veg,3,3.5,High,Cash,False,TRUE,5.71,Offline,8.4,11.6,True,6,3,13,30.28645833,April,Saturday,3.1999999999999993
+ORD539,Little Caesars,"Garland, TX",2025-04-05 20:30:00,2025-04-05 21:10:00,40,XL,Cheese Burst,5,8.0,High,Card,True,TRUE,5.0,Online,19.2,20.8,True,20,3,20,28.84422111,April,Saturday,1.6000000000000014
+ORD111,Domino's,"Denver, CO",2024-04-21 18:30:00,2024-04-21 18:50:00,20,L,Veg,4,4.5,Low,Wallet,True,TRUE,4.44,Online,10.8,9.2,False,12,1,18,30.25943396,April,Sunday,-1.6000000000000014
+ORD113,Little Caesars,"Dallas, TX",2024-04-23 18:30:00,2024-04-23 18:50:00,20,M,Non-Veg,3,3.0,High,UPI,True,FALSE,6.67,Online,7.2,12.8,True,6,3,18,28.84422111,April,Tuesday,5.6000000000000005
+ORD114,Pizza Hut,"Los Angeles, CA",2024-04-24 19:45:00,2024-04-24 20:10:00,25,XL,Cheese Burst,5,4.5,Low,Cash,True,FALSE,5.56,Offline,10.8,14.2,True,20,1,19,29.94845361,April,Wednesday,3.3999999999999986
+ORD115,Marco's Pizza,"Chicago, IL",2024-04-25 13:00:00,2024-04-25 13:20:00,20,M,Non-Veg,3,3.5,Medium,Wallet,False,FALSE,5.71,Online,8.4,11.6,True,6,2,13,30.28645833,April,Thursday,3.1999999999999993
+ORD116,Domino's,"Miami, FL",2024-04-26 18:30:00,2024-04-26 18:50:00,20,L,Veg,4,4.0,High,Card,True,FALSE,5.0,Online,9.6,10.4,True,12,3,18,30.25943396,April,Friday,0.8000000000000007
+ORD117,Papa John's,"Dallas, TX",2024-04-27 20:00:00,2024-04-27 20:25:00,25,M,Non-Veg,3,3.0,Low,UPI,True,TRUE,8.33,Online,7.2,17.8,True,6,1,20,28.18627451,April,Saturday,10.600000000000001
+ORD118,Little Caesars,"Houston, TX",2024-04-28 19:15:00,2024-04-28 19:35:00,20,S,Vegan,2,2.5,Low,Cash,True,TRUE,8.0,Offline,6.0,14.0,True,2,1,19,28.84422111,April,Sunday,8.0
+ORD119,Pizza Hut,"Phoenix, AZ",2024-04-29 19:45:00,2024-04-29 20:10:00,25,XL,Cheese Burst,5,4.5,High,Wallet,True,FALSE,5.56,Online,10.8,14.2,True,20,3,19,29.94845361,April,Monday,3.3999999999999986
+ORD120,Marco's Pizza,"Atlanta, GA",2024-04-30 13:00:00,2024-04-30 13:20:00,20,M,Non-Veg,3,3.0,Medium,Card,False,FALSE,6.67,Online,7.2,12.8,True,6,2,13,30.28645833,April,Tuesday,5.6000000000000005
+ORD537,Papa John's,"Chandler, AZ",2025-04-03 18:00:00,2025-04-03 18:20:00,20,M,Veg,2,3.0,Low,Card,True,FALSE,6.67,Online,7.2,12.8,True,4,1,18,28.18627451,April,Thursday,5.6000000000000005
+ORD112,Papa John's,"Boston, MA",2024-04-22 20:15:00,2024-04-22 20:40:00,25,S,Vegan,2,2.0,High,Card,True,FALSE,12.5,Online,4.8,20.2,True,2,3,20,28.18627451,April,Monday,15.399999999999999
+ORD561,Pizza Hut,"Jacksonville, FL",2025-04-27 19:15:00,2025-04-27 19:45:00,30,L,Non-Veg,4,6.0,Medium,Wallet,True,TRUE,5.0,Online,14.4,15.6,True,12,2,19,29.94845361,April,Sunday,1.1999999999999993
+ORD535,Marco's Pizza,"Norfolk, VA",2025-04-01 18:00:00,2025-04-01 18:30:00,30,M,Non-Veg,3,4.0,Medium,UPI,True,FALSE,7.5,Online,9.6,20.4,True,6,2,18,30.28645833,April,Tuesday,10.799999999999999
+ORD004,Pizza Hut,"Miami, FL",2024-04-10 19:45:00,2024-04-10 20:10:00,25,XL,Cheese Burst,5,4.5,Medium,Cash,True,FALSE,5.56,Offline,10.8,14.2,True,20,2,19,29.94845361,April,Wednesday,3.3999999999999986
+ORD923,Little Caesars,"Louisville, KY",2026-04-16 19:15:00,2026-04-16 19:45:00,30,XL,Cheese Burst,5,6.0,High,Card,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,April,Thursday,1.1999999999999993
+ORD924,Marco's Pizza,"Milwaukee, WI",2026-04-17 20:30:00,2026-04-17 21:00:00,30,M,Margarita,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,April,Friday,8.399999999999999
+ORD925,Domino's,"Albuquerque, NM",2026-04-18 19:00:00,2026-04-18 19:30:00,30,L,Sicilian,4,5.5,Medium,UPI,True,TRUE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,April,Saturday,3.6000000000000014
+ORD926,Pizza Hut,"Atlanta, GA",2026-04-19 20:15:00,2026-04-19 20:45:00,30,M,Veg,2,4.0,Low,Wallet,True,TRUE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,April,Sunday,10.799999999999999
+ORD937,Papa John's,"Omaha, NE",2026-04-30 18:30:00,2026-04-30 19:00:00,30,M,BBQ Chicken,3,5.0,Medium,Card,True,FALSE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,April,Thursday,6.0
+ORD927,Papa John's,"Omaha, NE",2026-04-20 18:30:00,2026-04-20 19:00:00,30,M,BBQ Chicken,3,5.0,Medium,Card,True,FALSE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,April,Monday,6.0
+ORD928,Little Caesars,"Louisville, KY",2026-04-21 19:45:00,2026-04-21 20:15:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,April,Tuesday,1.1999999999999993
+ORD929,Marco's Pizza,"Milwaukee, WI",2026-04-22 20:00:00,2026-04-22 20:30:00,30,M,Margarita,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,April,Wednesday,8.399999999999999
+ORD930,Domino's,"Albuquerque, NM",2026-04-23 19:15:00,2026-04-23 19:45:00,30,L,Sicilian,4,5.5,Medium,UPI,True,FALSE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,April,Thursday,3.6000000000000014
+ORD931,Pizza Hut,"Atlanta, GA",2026-04-24 20:30:00,2026-04-24 21:00:00,30,M,Veg,2,4.0,Low,Wallet,True,FALSE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,April,Friday,10.799999999999999
+ORD932,Papa John's,"Omaha, NE",2026-04-25 18:00:00,2026-04-25 18:30:00,30,M,BBQ Chicken,3,5.0,Medium,Card,True,TRUE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,April,Saturday,6.0
+ORD933,Little Caesars,"Louisville, KY",2026-04-26 19:15:00,2026-04-26 19:45:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,TRUE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,April,Sunday,1.1999999999999993
+ORD934,Marco's Pizza,"Milwaukee, WI",2026-04-27 20:30:00,2026-04-27 21:00:00,30,M,Margarita,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,April,Monday,8.399999999999999
+ORD922,Papa John's,"Omaha, NE",2026-04-15 18:00:00,2026-04-15 18:30:00,30,M,BBQ Chicken,3,5.0,Medium,UPI,True,FALSE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,April,Wednesday,6.0
+ORD935,Domino's,"Albuquerque, NM",2026-04-28 19:00:00,2026-04-28 19:30:00,30,L,Sicilian,4,5.5,Medium,UPI,True,FALSE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,April,Tuesday,3.6000000000000014
+ORD920,Little Caesars,"Louisville, KY",2026-04-13 19:45:00,2026-04-13 20:15:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,April,Monday,1.1999999999999993
+ORD919,Papa John's,"Omaha, NE",2026-04-12 18:30:00,2026-04-12 19:00:00,30,M,BBQ Chicken,3,5.0,Medium,Card,True,TRUE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,April,Sunday,6.0
+ORD918,Pizza Hut,"Atlanta, GA",2026-04-11 20:15:00,2026-04-11 20:45:00,30,M,Veg,2,4.0,Low,Wallet,True,TRUE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,April,Saturday,10.799999999999999
+ORD917,Domino's,"Albuquerque, NM",2026-04-10 19:00:00,2026-04-10 19:30:00,30,L,Sicilian,4,5.5,Medium,UPI,True,FALSE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,April,Friday,3.6000000000000014
+ORD916,Marco's Pizza,"Milwaukee, WI",2026-04-09 20:30:00,2026-04-09 21:00:00,30,M,Margarita,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,April,Thursday,8.399999999999999
+ORD915,Little Caesars,"Louisville, KY",2026-04-08 19:15:00,2026-04-08 19:45:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,April,Wednesday,1.1999999999999993
+ORD914,Papa John's,"Omaha, NE",2026-04-07 18:00:00,2026-04-07 18:30:00,30,M,BBQ Chicken,3,5.0,Medium,Card,True,FALSE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,April,Tuesday,6.0
+ORD913,Pizza Hut,"Atlanta, GA",2026-04-06 20:30:00,2026-04-06 21:00:00,30,M,Veg,2,4.0,Low,Wallet,True,FALSE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,April,Monday,10.799999999999999
+ORD912,Domino's,"Albuquerque, NM",2026-04-05 19:15:00,2026-04-05 19:45:00,30,L,Sicilian,4,5.5,Medium,UPI,True,TRUE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,April,Sunday,3.6000000000000014
+ORD911,Marco's Pizza,"Milwaukee, WI",2026-04-04 20:00:00,2026-04-04 20:30:00,30,M,Margarita,3,4.5,Medium,Cash,True,TRUE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,April,Saturday,8.399999999999999
+ORD910,Little Caesars,"Louisville, KY",2026-04-03 19:45:00,2026-04-03 20:15:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,April,Friday,1.1999999999999993
+ORD909,Papa John's,"Omaha, NE",2026-04-02 18:30:00,2026-04-02 19:00:00,30,M,BBQ Chicken,3,5.0,Medium,Card,True,FALSE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,April,Thursday,6.0
+ORD908,Pizza Hut,"Atlanta, GA",2026-04-01 20:15:00,2026-04-01 20:45:00,30,M,Veg,2,4.0,Low,Wallet,True,FALSE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,April,Wednesday,10.799999999999999
+ORD936,Pizza Hut,"Atlanta, GA",2026-04-29 20:15:00,2026-04-29 20:45:00,30,M,Veg,2,4.0,Low,Wallet,True,FALSE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,April,Wednesday,10.799999999999999
+ORD921,Marco's Pizza,"Milwaukee, WI",2026-04-14 20:00:00,2026-04-14 20:30:00,30,M,Margarita,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,April,Tuesday,8.399999999999999
+ORD571,Domino's,"New York, NY",2025-05-07 19:00:00,2025-05-07 19:45:00,45,L,Thai Chicken,4,7.0,Medium,Card,True,FALSE,6.43,Online,16.8,28.2,True,12,2,19,30.25943396,May,Wednesday,11.399999999999999
+ORD566,Pizza Hut,"Albuquerque, NM",2025-05-02 18:30:00,2025-05-02 18:50:00,20,S,Vegan,2,2.0,Low,UPI,True,FALSE,10.0,Online,4.8,15.2,True,2,1,18,29.94845361,May,Friday,10.399999999999999
+ORD582,Papa John's,"Jacksonville, FL",2025-05-18 20:00:00,2025-05-18 20:35:00,35,M,Gluten-Free,3,5.5,Medium,Wallet,True,TRUE,6.36,Online,13.2,21.8,True,6,2,20,28.18627451,May,Sunday,8.600000000000001
+ORD581,Domino's,"Austin, TX",2025-05-17 19:00:00,2025-05-17 19:50:00,50,L,Non-Veg,4,10.0,High,Domino's Cash,True,TRUE,5.0,Offline,24.0,26.0,True,12,3,19,30.25943396,May,Saturday,2.0
+ORD580,Marco's Pizza,"San Jose, CA",2025-05-16 18:45:00,2025-05-16 19:05:00,20,S,Vegan,1,2.5,Low,Cash,True,FALSE,8.0,Offline,6.0,14.0,True,1,1,18,30.28645833,May,Friday,8.0
+ORD579,Little Caesars,"Dallas, TX",2025-05-15 20:30:00,2025-05-15 21:10:00,40,XL,Cheese Burst,5,8.0,High,Card,True,FALSE,5.0,Online,19.2,20.8,True,20,3,20,28.84422111,May,Thursday,1.6000000000000014
+ORD578,Pizza Hut,"San Diego, CA",2025-05-14 19:15:00,2025-05-14 19:45:00,30,L,Non-Veg,4,6.0,Medium,Wallet,True,FALSE,5.0,Online,14.4,15.6,True,12,2,19,29.94845361,May,Wednesday,1.1999999999999993
+ORD577,Papa John's,"San Antonio, TX",2025-05-13 18:00:00,2025-05-13 18:20:00,20,M,Veg,2,3.0,Low,Card,True,FALSE,6.67,Online,7.2,12.8,True,4,1,18,28.18627451,May,Tuesday,5.6000000000000005
+ORD565,Papa John's,"Milwaukee, WI",2025-05-01 20:00:00,2025-05-01 20:35:00,35,M,Gluten-Free,3,5.5,Medium,Wallet,True,FALSE,6.36,Online,13.2,21.8,True,6,2,20,28.18627451,May,Thursday,8.600000000000001
+ORD576,Domino's,"Philadelphia, PA",2025-05-12 20:15:00,2025-05-12 21:00:00,45,L,Veg,4,9.0,High,Cash,True,FALSE,5.0,Offline,21.6,23.4,True,12,3,20,30.25943396,May,Monday,1.7999999999999972
+ORD573,Pizza Hut,"Chicago, IL",2025-05-09 18:45:00,2025-05-09 19:05:00,20,S,Vegan,1,2.5,Low,Cash,True,FALSE,8.0,Offline,6.0,14.0,True,1,1,18,29.94845361,May,Friday,8.0
+ORD572,Papa John's,"Los Angeles, CA",2025-05-08 20:15:00,2025-05-08 20:55:00,40,M,Sicilian,3,6.5,High,Wallet,True,FALSE,6.15,Online,15.6,24.4,True,6,3,20,28.18627451,May,Thursday,8.799999999999999
+ORD570,Papa John's,"Milwaukee, WI",2025-05-01 20:00:00,2025-05-01 20:35:00,35,M,Gluten-Free,3,5.5,Medium,Wallet,True,FALSE,6.36,Online,13.2,21.8,True,6,2,20,28.18627451,May,Thursday,8.600000000000001
+ORD569,Domino's,"Sacramento, CA",2025-05-05 20:15:00,2025-05-05 21:00:00,45,L,Veg,4,9.0,High,Cash,True,FALSE,5.0,Offline,21.6,23.4,True,12,3,20,30.25943396,May,Monday,1.7999999999999972
+ORD568,Marco's Pizza,"Fresno, CA",2025-05-04 18:00:00,2025-05-04 18:30:00,30,M,Non-Veg,3,4.0,Medium,UPI,True,TRUE,7.5,Online,9.6,20.4,True,6,2,18,30.28645833,May,Sunday,10.799999999999999
+ORD005,Marco's Pizza,"Dallas, TX",2024-05-05 13:00:00,2024-05-05 13:20:00,20,M,Non-Veg,3,2.0,High,Card,False,TRUE,10.0,Online,4.8,15.2,True,6,3,13,30.28645833,May,Sunday,10.399999999999999
+ORD574,Little Caesars,"Houston, TX",2025-05-10 19:30:00,2025-05-10 20:10:00,40,XL,Cheese Burst,5,8.0,High,Card,True,TRUE,5.0,Online,19.2,20.8,True,20,3,19,28.84422111,May,Saturday,1.6000000000000014
+ORD938,Little Caesars,"Louisville, KY",2026-05-01 19:45:00,2026-05-01 20:15:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,May,Friday,1.1999999999999993
+ORD945,Domino's,"Albuquerque, NM",2026-05-08 19:00:00,2026-05-08 19:30:00,30,L,Sicilian,4,5.5,Medium,UPI,True,FALSE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,May,Friday,3.6000000000000014
+ORD940,Domino's,"Albuquerque, NM",2026-05-03 19:15:00,2026-05-03 19:45:00,30,L,Sicilian,4,5.5,Medium,UPI,True,TRUE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,May,Sunday,3.6000000000000014
+ORD955,Papa John's,"Omaha, NE",2026-05-18 18:30:00,2026-05-18 19:00:00,30,M,BBQ Chicken,3,5.0,Medium,Card,True,FALSE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,May,Monday,6.0
+ORD956,Little Caesars,"Louisville, KY",2026-05-19 19:45:00,2026-05-19 20:15:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,May,Tuesday,1.1999999999999993
+ORD957,Marco's Pizza,"Milwaukee, WI",2026-05-20 20:00:00,2026-05-20 20:30:00,30,M,Margarita,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,May,Wednesday,8.399999999999999
+ORD958,Domino's,"Albuquerque, NM",2026-05-21 19:15:00,2026-05-21 19:45:00,30,L,Sicilian,4,5.5,Medium,UPI,True,FALSE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,May,Thursday,3.6000000000000014
+ORD959,Pizza Hut,"Atlanta, GA",2026-05-22 20:30:00,2026-05-22 21:00:00,30,M,Veg,2,4.0,Low,Wallet,True,FALSE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,May,Friday,10.799999999999999
+ORD960,Papa John's,"Omaha, NE",2026-05-23 18:00:00,2026-05-23 18:30:00,30,M,BBQ Chicken,3,5.0,Medium,UPI,True,TRUE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,May,Saturday,6.0
+ORD954,Pizza Hut,"Atlanta, GA",2026-05-17 20:15:00,2026-05-17 20:45:00,30,M,Veg,2,4.0,Low,Wallet,True,TRUE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,May,Sunday,10.799999999999999
+ORD961,Little Caesars,"Louisville, KY",2026-05-24 19:15:00,2026-05-24 19:45:00,30,XL,Cheese Burst,5,6.0,High,Card,True,TRUE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,May,Sunday,1.1999999999999993
+ORD963,Domino's,"Albuquerque, NM",2026-05-26 19:00:00,2026-05-26 19:30:00,30,L,Sicilian,4,5.5,Medium,UPI,True,FALSE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,May,Tuesday,3.6000000000000014
+ORD964,Pizza Hut,"Atlanta, GA",2026-05-27 20:15:00,2026-05-27 20:45:00,30,M,Veg,2,4.0,Low,Wallet,True,FALSE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,May,Wednesday,10.799999999999999
+ORD965,Papa John's,"Omaha, NE",2026-05-28 18:30:00,2026-05-28 19:00:00,30,M,BBQ Chicken,3,5.0,Medium,Card,True,FALSE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,May,Thursday,6.0
+ORD966,Little Caesars,"Louisville, KY",2026-05-29 19:45:00,2026-05-29 20:15:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,May,Friday,1.1999999999999993
+ORD967,Marco's Pizza,"Milwaukee, WI",2026-05-30 20:00:00,2026-05-30 20:30:00,30,M,Margarita,3,4.5,Medium,Cash,True,TRUE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,May,Saturday,8.399999999999999
+ORD968,Domino's,"Albuquerque, NM",2026-05-31 19:15:00,2026-05-31 19:45:00,30,L,Sicilian,4,5.5,Medium,UPI,True,TRUE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,May,Sunday,3.6000000000000014
+ORD962,Marco's Pizza,"Milwaukee, WI",2026-05-25 20:30:00,2026-05-25 21:00:00,30,M,Margarita,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,May,Monday,8.399999999999999
+ORD953,Domino's,"Albuquerque, NM",2026-05-16 19:00:00,2026-05-16 19:30:00,30,L,Sicilian,4,5.5,Medium,UPI,True,TRUE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,May,Saturday,3.6000000000000014
+ORD952,Marco's Pizza,"Milwaukee, WI",2026-05-15 20:30:00,2026-05-15 21:00:00,30,M,Margarita,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,May,Friday,8.399999999999999
+ORD951,Little Caesars,"Louisville, KY",2026-05-14 19:15:00,2026-05-14 19:45:00,30,XL,Cheese Burst,5,6.0,High,Card,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,May,Thursday,1.1999999999999993
+ORD941,Pizza Hut,"Atlanta, GA",2026-05-04 20:30:00,2026-05-04 21:00:00,30,M,Veg,2,4.0,Low,Wallet,True,FALSE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,May,Monday,10.799999999999999
+ORD942,Papa John's,"Omaha, NE",2026-05-05 18:00:00,2026-05-05 18:30:00,30,M,BBQ Chicken,3,5.0,Medium,Card,True,FALSE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,May,Tuesday,6.0
+ORD943,Little Caesars,"Louisville, KY",2026-05-06 19:15:00,2026-05-06 19:45:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,May,Wednesday,1.1999999999999993
+ORD944,Marco's Pizza,"Milwaukee, WI",2026-05-07 20:30:00,2026-05-07 21:00:00,30,M,Margarita,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,May,Thursday,8.399999999999999
+ORD583,Pizza Hut,"Fort Worth, TX",2025-05-19 18:30:00,2025-05-19 18:50:00,20,S,Vegan,2,2.0,Low,UPI,True,FALSE,10.0,Online,4.8,15.2,True,2,1,18,29.94845361,May,Monday,10.399999999999999
+ORD946,Pizza Hut,"Atlanta, GA",2026-05-09 20:15:00,2026-05-09 20:45:00,30,M,Veg,2,4.0,Low,Wallet,True,TRUE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,May,Saturday,10.799999999999999
+ORD947,Papa John's,"Omaha, NE",2026-05-10 18:30:00,2026-05-10 19:00:00,30,M,BBQ Chicken,3,5.0,Medium,Card,True,TRUE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,May,Sunday,6.0
+ORD948,Little Caesars,"Louisville, KY",2026-05-11 19:45:00,2026-05-11 20:15:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,May,Monday,1.1999999999999993
+ORD125,Marco's Pizza,"Miami, FL",2024-05-05 13:00:00,2024-05-05 13:20:00,20,M,Non-Veg,3,3.0,High,UPI,False,TRUE,6.67,Online,7.2,12.8,True,6,3,13,30.28645833,May,Sunday,5.6000000000000005
+ORD124,Pizza Hut,"Chicago, IL",2024-05-04 19:45:00,2024-05-04 20:10:00,25,XL,Cheese Burst,5,4.0,Medium,Card,True,TRUE,6.25,Online,9.6,15.4,True,20,2,19,29.94845361,May,Saturday,5.800000000000001
+ORD123,Little Caesars,"Boston, MA",2024-05-03 18:30:00,2024-05-03 18:50:00,20,M,Non-Veg,3,3.5,Low,Wallet,True,FALSE,5.71,Online,8.4,11.6,True,6,1,18,28.84422111,May,Friday,3.1999999999999993
+ORD122,Papa John's,"Denver, CO",2024-05-02 20:15:00,2024-05-02 20:40:00,25,S,Vegan,2,2.0,High,Cash,True,FALSE,12.5,Offline,4.8,20.2,True,2,3,20,28.18627451,May,Thursday,15.399999999999999
+ORD121,Domino's,"Seattle, WA",2024-05-01 18:30:00,2024-05-01 18:50:00,20,L,Veg,4,4.5,Low,UPI,True,FALSE,4.44,Online,10.8,9.2,False,12,1,18,30.25943396,May,Wednesday,-1.6000000000000014
+ORD949,Marco's Pizza,"Milwaukee, WI",2026-05-12 20:00:00,2026-05-12 20:30:00,30,M,Margarita,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,May,Tuesday,8.399999999999999
+ORD950,Papa John's,"Omaha, NE",2026-05-13 18:00:00,2026-05-13 18:30:00,30,M,BBQ Chicken,3,5.0,Medium,UPI,True,FALSE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,May,Wednesday,6.0
+ORD939,Marco's Pizza,"Milwaukee, WI",2026-05-02 20:00:00,2026-05-02 20:30:00,30,M,Margarita,3,4.5,Medium,Cash,True,TRUE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,May,Saturday,8.399999999999999
+ORD584,Little Caesars,"Columbus, OH",2025-05-20 19:45:00,2025-05-20 20:25:00,40,XL,Stuffed Crust,5,7.5,High,Card,True,FALSE,5.33,Online,18.0,22.0,True,20,3,19,28.84422111,May,Tuesday,4.0
+ORD567,Little Caesars,"Tucson, AZ",2025-05-03 19:45:00,2025-05-03 20:25:00,40,XL,Stuffed Crust,5,7.5,High,Card,True,TRUE,5.33,Online,18.0,22.0,True,20,3,19,28.84422111,May,Saturday,4.0
+ORD586,Domino's,"San Francisco, CA",2025-05-22 20:15:00,2025-05-22 21:00:00,45,L,Veg,4,9.0,High,Cash,True,FALSE,5.0,Offline,21.6,23.4,True,12,3,20,30.25943396,May,Thursday,1.7999999999999972
+ORD585,Marco's Pizza,"Charlotte, NC",2025-05-21 18:00:00,2025-05-21 18:30:00,30,M,Non-Veg,3,4.0,Medium,UPI,True,FALSE,7.5,Online,9.6,20.4,True,6,2,18,30.28645833,May,Wednesday,10.799999999999999
+ORD595,Marco's Pizza,"Memphis, TN",2025-05-31 18:00:00,2025-05-31 18:30:00,30,M,Non-Veg,3,4.0,Medium,UPI,True,TRUE,7.5,Online,9.6,20.4,True,6,2,18,30.28645833,May,Saturday,10.799999999999999
+ORD594,Little Caesars,"Nashville, TN",2025-05-30 19:45:00,2025-05-30 20:25:00,40,XL,Stuffed Crust,5,7.5,High,Card,True,FALSE,5.33,Online,18.0,22.0,True,20,3,19,28.84422111,May,Friday,4.0
+ORD593,Pizza Hut,"Detroit, MI",2025-05-29 18:30:00,2025-05-29 18:50:00,20,S,Vegan,2,2.0,Low,UPI,True,FALSE,10.0,Online,4.8,15.2,True,2,1,18,29.94845361,May,Thursday,10.399999999999999
+ORD592,Papa John's,"El Paso, TX",2025-05-28 20:00:00,2025-05-28 20:35:00,35,M,Gluten-Free,3,5.5,Medium,Wallet,True,FALSE,6.36,Online,13.2,21.8,True,6,2,20,28.18627451,May,Wednesday,8.600000000000001
+ORD575,Marco's Pizza,"Phoenix, AZ",2025-05-11 18:00:00,2025-05-11 18:30:00,30,M,Non-Veg,3,4.0,Medium,UPI,True,TRUE,7.5,Online,9.6,20.4,True,6,2,18,30.28645833,May,Sunday,10.799999999999999
+ORD590,Marco's Pizza,"Washington, DC",2025-05-26 18:45:00,2025-05-26 19:05:00,20,S,Vegan,1,2.5,Low,Cash,True,FALSE,8.0,Offline,6.0,14.0,True,1,1,18,30.28645833,May,Monday,8.0
+ORD589,Little Caesars,"Denver, CO",2025-05-25 20:30:00,2025-05-25 21:10:00,40,XL,Cheese Burst,5,8.0,High,Card,True,TRUE,5.0,Online,19.2,20.8,True,20,3,20,28.84422111,May,Sunday,1.6000000000000014
+ORD588,Pizza Hut,"Seattle, WA",2025-05-24 19:15:00,2025-05-24 19:45:00,30,L,Non-Veg,4,6.0,Medium,Wallet,True,TRUE,5.0,Online,14.4,15.6,True,12,2,19,29.94845361,May,Saturday,1.1999999999999993
+ORD587,Papa John's,"Indianapolis, IN",2025-05-23 18:00:00,2025-05-23 18:20:00,20,M,Veg,2,3.0,Low,Card,True,FALSE,6.67,Online,7.2,12.8,True,4,1,18,28.18627451,May,Friday,5.6000000000000005
+ORD591,Domino's,"Boston, MA",2025-05-27 19:00:00,2025-05-27 19:50:00,50,L,Non-Veg,4,10.0,High,Card,True,FALSE,5.0,Online,24.0,26.0,True,12,3,19,30.25943396,May,Tuesday,2.0
+ORD175,Marco's Pizza,"Atlanta, GA",2024-06-20 13:00:00,2024-06-20 13:20:00,20,M,Non-Veg,3,3.0,Medium,Card,False,FALSE,6.67,Online,7.2,12.8,True,6,2,13,30.28645833,June,Thursday,5.6000000000000005
+ORD176,Domino's,"Denver, CO",2024-06-21 18:30:00,2024-06-21 18:50:00,20,L,Veg,4,4.5,Low,UPI,True,FALSE,4.44,Online,10.8,9.2,False,12,1,18,30.25943396,June,Friday,-1.6000000000000014
+ORD177,Papa John's,"Boston, MA",2024-06-22 20:15:00,2024-06-22 20:40:00,25,S,Vegan,2,2.0,High,Cash,True,TRUE,12.5,Offline,4.8,20.2,True,2,3,20,28.18627451,June,Saturday,15.399999999999999
+ORD178,Little Caesars,"Dallas, TX",2024-06-23 18:30:00,2024-06-23 18:50:00,20,M,Non-Veg,3,3.0,High,UPI,True,TRUE,6.67,Online,7.2,12.8,True,6,3,18,28.84422111,June,Sunday,5.6000000000000005
+ORD179,Pizza Hut,"Los Angeles, CA",2024-06-24 19:45:00,2024-06-24 20:10:00,25,XL,Cheese Burst,5,4.5,Low,Cash,True,FALSE,5.56,Offline,10.8,14.2,True,20,1,19,29.94845361,June,Monday,3.3999999999999986
+ORD180,Marco's Pizza,"Chicago, IL",2024-06-25 13:00:00,2024-06-25 13:20:00,20,M,Non-Veg,3,3.5,Medium,Wallet,False,FALSE,5.71,Online,8.4,11.6,True,6,2,13,30.28645833,June,Tuesday,3.1999999999999993
+ORD181,Domino's,"Miami, FL",2024-06-26 18:30:00,2024-06-26 18:55:00,25,L,Veg,4,4.5,High,Card,True,FALSE,5.56,Online,10.8,14.2,True,12,3,18,30.25943396,June,Wednesday,3.3999999999999986
+ORD182,Papa John's,"Phoenix, AZ",2024-06-27 20:00:00,2024-06-27 20:25:00,25,M,Non-Veg,3,3.0,Medium,UPI,True,FALSE,8.33,Online,7.2,17.8,True,6,2,20,28.18627451,June,Thursday,10.600000000000001
+ORD183,Little Caesars,"Atlanta, GA",2024-06-28 19:15:00,2024-06-28 19:35:00,20,S,Vegan,2,2.5,Low,Cash,True,FALSE,8.0,Offline,6.0,14.0,True,2,1,19,28.84422111,June,Friday,8.0
+ORD185,Marco's Pizza,"Miami, FL",2024-06-30 13:00:00,2024-06-30 13:20:00,20,M,Non-Veg,3,3.5,Low,Card,False,TRUE,5.71,Online,8.4,11.6,True,6,1,13,30.28645833,June,Sunday,3.1999999999999993
+ORD975,Papa John's,"Omaha, NE",2026-06-07 18:30:00,2026-06-07 19:00:00,30,M,BBQ Chicken,3,5.0,Medium,Card,True,TRUE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,June,Sunday,6.0
+ORD974,Pizza Hut,"Atlanta, GA",2026-06-06 20:15:00,2026-06-06 20:45:00,30,M,Veg,2,4.0,Low,Wallet,True,TRUE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,June,Saturday,10.799999999999999
+ORD973,Domino's,"Albuquerque, NM",2026-06-05 19:00:00,2026-06-05 19:30:00,30,L,Sicilian,4,5.5,Medium,UPI,True,FALSE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,June,Friday,3.6000000000000014
+ORD972,Marco's Pizza,"Milwaukee, WI",2026-06-04 20:30:00,2026-06-04 21:00:00,30,M,Margarita,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,June,Thursday,8.399999999999999
+ORD971,Little Caesars,"Louisville, KY",2026-06-03 19:15:00,2026-06-03 19:45:00,30,XL,Cheese Burst,5,6.0,High,Card,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,June,Wednesday,1.1999999999999993
+ORD970,Papa John's,"Omaha, NE",2026-06-02 18:00:00,2026-06-02 18:30:00,30,M,BBQ Chicken,3,5.0,Medium,UPI,True,FALSE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,June,Tuesday,6.0
+ORD969,Pizza Hut,"Atlanta, GA",2026-06-01 20:30:00,2026-06-01 21:00:00,30,M,Veg,2,4.0,Low,Wallet,True,FALSE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,June,Monday,10.799999999999999
+ORD644,Marco’s Pizza,"Tampa, FL",2025-06-20 18:10:00,2025-06-20 18:40:00,30,S,Thai Chicken,3,3.2,Medium,Cash,True,FALSE,9.38,Offline,7.68,22.32,True,3,2,18,26.66666667,June,Friday,14.64
+ORD184,Pizza Hut,"Chicago, IL",2024-06-29 19:45:00,2024-06-29 20:10:00,25,XL,Cheese Burst,5,4.0,High,Wallet,True,TRUE,6.25,Online,9.6,15.4,True,20,3,19,29.94845361,June,Saturday,5.800000000000001
+ORD976,Little Caesars,"Louisville, KY",2026-06-08 19:45:00,2026-06-08 20:15:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,June,Monday,1.1999999999999993
+ORD977,Marco's Pizza,"Milwaukee, WI",2026-06-09 20:00:00,2026-06-09 20:30:00,30,M,Margarita,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,June,Tuesday,8.399999999999999
+ORD978,Papa John's,"Omaha, NE",2026-06-10 18:00:00,2026-06-10 18:30:00,30,M,BBQ Chicken,3,5.0,Medium,UPI,True,FALSE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,June,Wednesday,6.0
+ORD998,Papa John's,"Omaha, NE",2026-06-30 18:00:00,2026-06-30 18:30:00,30,M,BBQ Chicken,3,5.0,Medium,UPI,True,FALSE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,June,Tuesday,6.0
+ORD997,Pizza Hut,"Atlanta, GA",2026-06-29 20:30:00,2026-06-29 21:00:00,30,M,Veg,2,4.0,Low,Wallet,True,FALSE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,June,Monday,10.799999999999999
+ORD996,Domino's,"Albuquerque, NM",2026-06-28 19:15:00,2026-06-28 19:45:00,30,L,Sicilian,4,5.5,Medium,UPI,True,TRUE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,June,Sunday,3.6000000000000014
+ORD995,Marco's Pizza,"Milwaukee, WI",2026-06-27 20:00:00,2026-06-27 20:30:00,30,M,Margarita,3,4.5,Medium,Cash,True,TRUE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,June,Saturday,8.399999999999999
+ORD994,Little Caesars,"Louisville, KY",2026-06-26 19:45:00,2026-06-26 20:15:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,June,Friday,1.1999999999999993
+ORD993,Papa John's,"Omaha, NE",2026-06-25 18:30:00,2026-06-25 19:00:00,30,M,BBQ Chicken,3,5.0,Medium,Card,True,FALSE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,June,Thursday,6.0
+ORD992,Pizza Hut,"Atlanta, GA",2026-06-24 20:15:00,2026-06-24 20:45:00,30,M,Veg,2,4.0,Low,Wallet,True,FALSE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,June,Wednesday,10.799999999999999
+ORD991,Domino's,"Albuquerque, NM",2026-06-23 19:00:00,2026-06-23 19:30:00,30,L,Sicilian,4,5.5,Medium,UPI,True,FALSE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,June,Tuesday,3.6000000000000014
+ORD990,Marco's Pizza,"Milwaukee, WI",2026-06-22 20:30:00,2026-06-22 21:00:00,30,M,Margarita,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,June,Monday,8.399999999999999
+ORD643,Domino's,"Austin, TX",2025-06-19 20:00:00,2025-06-19 20:30:00,30,L,Cheese Burst,4,5.4,Medium,Card,True,FALSE,5.56,Online,12.96,17.04,True,12,2,20,30.25943396,June,Thursday,4.079999999999998
+ORD989,Little Caesars,"Louisville, KY",2026-06-21 19:15:00,2026-06-21 19:45:00,30,XL,Cheese Burst,5,6.0,High,Card,True,TRUE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,June,Sunday,1.1999999999999993
+ORD987,Pizza Hut,"Atlanta, GA",2026-06-19 20:30:00,2026-06-19 21:00:00,30,M,Veg,2,4.0,Low,Wallet,True,FALSE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,June,Friday,10.799999999999999
+ORD986,Domino's,"Albuquerque, NM",2026-06-18 19:15:00,2026-06-18 19:45:00,30,L,Sicilian,4,5.5,Medium,UPI,True,FALSE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,June,Thursday,3.6000000000000014
+ORD985,Marco's Pizza,"Milwaukee, WI",2026-06-17 20:00:00,2026-06-17 20:30:00,30,M,Margarita,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,June,Wednesday,8.399999999999999
+ORD984,Little Caesars,"Louisville, KY",2026-06-16 19:45:00,2026-06-16 20:15:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,June,Tuesday,1.1999999999999993
+ORD983,Papa John's,"Omaha, NE",2026-06-15 18:30:00,2026-06-15 19:00:00,30,M,BBQ Chicken,3,5.0,Medium,Card,True,FALSE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,June,Monday,6.0
+ORD982,Pizza Hut,"Atlanta, GA",2026-06-14 20:15:00,2026-06-14 20:45:00,30,M,Veg,2,4.0,Low,Wallet,True,TRUE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,June,Sunday,10.799999999999999
+ORD981,Domino's,"Albuquerque, NM",2026-06-13 19:00:00,2026-06-13 19:30:00,30,L,Sicilian,4,5.5,Medium,UPI,True,TRUE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,June,Saturday,3.6000000000000014
+ORD980,Marco's Pizza,"Milwaukee, WI",2026-06-12 20:30:00,2026-06-12 21:00:00,30,M,Margarita,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,June,Friday,8.399999999999999
+ORD979,Little Caesars,"Louisville, KY",2026-06-11 19:15:00,2026-06-11 19:45:00,30,XL,Cheese Burst,5,6.0,High,Card,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,June,Thursday,1.1999999999999993
+ORD988,Papa John's,"Omaha, NE",2026-06-20 18:00:00,2026-06-20 18:30:00,30,M,BBQ Chicken,3,5.0,Medium,UPI,True,TRUE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,June,Saturday,6.0
+ORD642,Little Caesars,"Denver, CO",2025-06-19 19:10:00,2025-06-19 19:55:00,45,XL,Vegan,2,7.0,High,Wallet,True,FALSE,6.43,Online,16.8,28.2,True,8,3,19,28.84422111,June,Thursday,11.399999999999999
+ORD645,Pizza Hut,"Dallas, TX",2025-06-20 19:00:00,2025-06-20 19:30:00,30,M,Stuffed Crust,4,5.8,Medium,Card,True,FALSE,5.17,Online,13.92,16.08,True,8,2,19,29.94845361,June,Friday,2.1599999999999984
+ORD640,Pizza Hut,"Miami, FL",2025-06-18 21:00:00,2025-06-18 21:30:00,30,M,Veg,2,4.1,Low,Card,True,FALSE,7.32,Online,9.84,20.16,True,4,1,21,29.94845361,June,Wednesday,10.32
+ORD641,Domino's,"Los Angeles, CA",2025-06-19 18:15:00,2025-06-19 18:55:00,40,L,Cheese Burst,5,6.3,Medium,Cash,True,FALSE,6.35,Offline,15.12,24.88,True,15,2,18,30.25943396,June,Thursday,9.76
+ORD619,Little Caesars,"Denver, CO",2025-06-24 20:30:00,2025-06-24 21:10:00,40,XL,Cheese Burst,5,8.0,High,Card,True,FALSE,5.0,Online,19.2,20.8,True,20,3,20,28.84422111,June,Tuesday,1.6000000000000014
+ORD618,Pizza Hut,"Seattle, WA",2025-06-23 19:15:00,2025-06-23 19:45:00,30,L,Non-Veg,4,6.0,Medium,Wallet,True,FALSE,5.0,Online,14.4,15.6,True,12,2,19,29.94845361,June,Monday,1.1999999999999993
+ORD617,Papa John's,"Indianapolis, IN",2025-06-22 18:00:00,2025-06-22 18:20:00,20,M,Veg,2,3.0,Low,Card,True,TRUE,6.67,Online,7.2,12.8,True,4,1,18,28.18627451,June,Sunday,5.6000000000000005
+ORD616,Domino's,"San Francisco, CA",2025-06-21 20:15:00,2025-06-21 21:00:00,45,L,Veg,4,9.0,High,Cash,True,TRUE,5.0,Offline,21.6,23.4,True,12,3,20,30.25943396,June,Saturday,1.7999999999999972
+ORD615,Marco's Pizza,"Charlotte, NC",2025-06-20 18:00:00,2025-06-20 18:30:00,30,M,Non-Veg,3,4.0,Medium,UPI,True,FALSE,7.5,Online,9.6,20.4,True,6,2,18,30.28645833,June,Friday,10.799999999999999
+ORD614,Little Caesars,"Columbus, OH",2025-06-19 19:45:00,2025-06-19 20:25:00,40,XL,Stuffed Crust,5,7.5,High,Card,True,FALSE,5.33,Online,18.0,22.0,True,20,3,19,28.84422111,June,Thursday,4.0
+ORD613,Pizza Hut,"Fort Worth, TX",2025-06-18 18:30:00,2025-06-18 18:50:00,20,S,Vegan,2,2.0,Low,UPI,True,FALSE,10.0,Online,4.8,15.2,True,2,1,18,29.94845361,June,Wednesday,10.399999999999999
+ORD612,Papa John's,"Jacksonville, FL",2025-06-17 20:00:00,2025-06-17 20:35:00,35,M,Gluten-Free,3,5.5,Medium,Wallet,True,FALSE,6.36,Online,13.2,21.8,True,6,2,20,28.18627451,June,Tuesday,8.600000000000001
+ORD611,Domino's,"Austin, TX",2025-06-16 19:00:00,2025-06-16 19:50:00,50,L,Non-Veg,4,10.0,High,Domino's Cash,True,FALSE,5.0,Offline,24.0,26.0,True,12,3,19,30.25943396,June,Monday,2.0
+ORD610,Marco's Pizza,"San Jose, CA",2025-06-15 18:45:00,2025-06-15 19:05:00,20,S,Vegan,1,2.5,Low,Cash,True,TRUE,8.0,Offline,6.0,14.0,True,1,1,18,30.28645833,June,Sunday,8.0
+ORD609,Little Caesars,"Dallas, TX",2025-06-14 20:30:00,2025-06-14 21:10:00,40,XL,Cheese Burst,5,8.0,High,Card,True,TRUE,5.0,Online,19.2,20.8,True,20,3,20,28.84422111,June,Saturday,1.6000000000000014
+ORD608,Pizza Hut,"San Diego, CA",2025-06-13 19:15:00,2025-06-13 19:45:00,30,L,Non-Veg,4,6.0,Medium,Wallet,True,FALSE,5.0,Online,14.4,15.6,True,12,2,19,29.94845361,June,Friday,1.1999999999999993
+ORD607,Papa John's,"San Antonio, TX",2025-06-12 18:00:00,2025-06-12 18:20:00,20,M,Veg,2,3.0,Low,Card,True,FALSE,6.67,Online,7.2,12.8,True,4,1,18,28.18627451,June,Thursday,5.6000000000000005
+ORD606,Domino's,"Philadelphia, PA",2025-06-11 20:15:00,2025-06-11 21:00:00,45,L,Veg,4,9.0,High,Cash,True,FALSE,5.0,Offline,21.6,23.4,True,12,3,20,30.25943396,June,Wednesday,1.7999999999999972
+ORD605,Marco's Pizza,"Phoenix, AZ",2025-06-10 18:00:00,2025-06-10 18:30:00,30,M,Non-Veg,3,4.0,Medium,UPI,True,FALSE,7.5,Online,9.6,20.4,True,6,2,18,30.28645833,June,Tuesday,10.799999999999999
+ORD604,Little Caesars,"Houston, TX",2025-06-09 19:30:00,2025-06-09 20:10:00,40,XL,Cheese Burst,5,8.0,High,Card,True,FALSE,5.0,Online,19.2,20.8,True,20,3,19,28.84422111,June,Monday,1.6000000000000014
+ORD603,Pizza Hut,"Chicago, IL",2025-06-08 18:45:00,2025-06-08 19:05:00,20,S,Vegan,1,2.5,Low,Cash,True,TRUE,8.0,Offline,6.0,14.0,True,1,1,18,29.94845361,June,Sunday,8.0
+ORD602,Papa John's,"Los Angeles, CA",2025-06-07 20:15:00,2025-06-07 20:55:00,40,M,Sicilian,3,6.5,High,Wallet,True,TRUE,6.15,Online,15.6,24.4,True,6,3,20,28.18627451,June,Saturday,8.799999999999999
+ORD601,Domino's,"New York, NY",2025-06-06 19:00:00,2025-06-06 19:45:00,45,L,Thai Chicken,4,7.0,Medium,Card,True,FALSE,6.43,Online,16.8,28.2,True,12,2,19,30.25943396,June,Friday,11.399999999999999
+ORD600,Marco's Pizza,"Miami, FL",2025-06-05 18:45:00,2025-06-05 19:05:00,20,S,Vegan,1,2.5,Low,Cash,True,FALSE,8.0,Offline,6.0,14.0,True,1,1,18,30.28645833,June,Thursday,8.0
+ORD599,Little Caesars,"Atlanta, GA",2025-06-04 20:30:00,2025-06-04 21:10:00,40,XL,Cheese Burst,5,8.0,High,Card,True,FALSE,5.0,Online,19.2,20.8,True,20,3,20,28.84422111,June,Wednesday,1.6000000000000014
+ORD598,Pizza Hut,"Las Vegas, NV",2025-06-03 19:15:00,2025-06-03 19:45:00,30,L,Non-Veg,4,6.0,Medium,Wallet,True,FALSE,5.0,Online,14.4,15.6,True,12,2,19,29.94845361,June,Tuesday,1.1999999999999993
+ORD597,Papa John's,"Oklahoma City, OK",2025-06-02 18:00:00,2025-06-02 18:20:00,20,M,Veg,2,3.0,Low,Card,True,FALSE,6.67,Online,7.2,12.8,True,4,1,18,28.18627451,June,Monday,5.6000000000000005
+ORD596,Domino's,"Portland, OR",2025-06-01 20:15:00,2025-06-01 21:00:00,45,L,Veg,4,9.0,High,Cash,True,TRUE,5.0,Offline,21.6,23.4,True,12,3,20,30.25943396,June,Sunday,1.7999999999999972
+ORD621,Domino's,"Boston, MA",2025-06-26 19:00:00,2025-06-26 19:50:00,50,L,Non-Veg,4,10.0,High,Card,True,FALSE,5.0,Online,24.0,26.0,True,12,3,19,30.25943396,June,Thursday,2.0
+ORD622,Papa John's,"El Paso, TX",2025-06-27 20:00:00,2025-06-27 20:35:00,35,M,Gluten-Free,3,5.5,Medium,Wallet,True,FALSE,6.36,Online,13.2,21.8,True,6,2,20,28.18627451,June,Friday,8.600000000000001
+ORD620,Marco's Pizza,"Washington, DC",2025-06-25 18:45:00,2025-06-25 19:05:00,20,S,Vegan,1,2.5,Low,Cash,True,FALSE,8.0,Offline,6.0,14.0,True,1,1,18,30.28645833,June,Wednesday,8.0
+ORD624,Little Caesars,"Nashville, TN",2025-06-29 19:45:00,2025-06-29 20:25:00,40,XL,Stuffed Crust,5,7.5,High,Card,True,TRUE,5.33,Online,18.0,22.0,True,20,3,19,28.84422111,June,Sunday,4.0
+ORD638,Domino's,"Austin, TX",2025-06-18 19:05:00,2025-06-18 19:40:00,35,L,Cheese Burst,4,5.4,Medium,UPI,True,FALSE,6.48,Online,12.96,22.04,True,12,2,19,30.25943396,June,Wednesday,9.079999999999998
+ORD639,Marco’s Pizza,"Charlotte, NC",2025-06-18 20:00:00,2025-06-18 20:25:00,25,M,Non-Veg,3,4.0,Low,Wallet,True,FALSE,6.25,Online,9.6,15.4,True,6,1,20,26.66666667,June,Wednesday,5.800000000000001
+ORD623,Pizza Hut,"Detroit, MI",2025-06-28 18:30:00,2025-06-28 18:50:00,20,S,Vegan,2,2.0,Low,UPI,True,TRUE,10.0,Online,4.8,15.2,True,2,1,18,29.94845361,June,Saturday,10.399999999999999
+ORD636,Pizza Hut,"Miami, FL",2025-06-17 20:00:00,2025-06-17 20:30:00,30,M,Veg,2,4.1,Low,Wallet,True,FALSE,7.32,Online,9.84,20.16,True,4,1,20,29.94845361,June,Tuesday,10.32
+ORD637,Papa John's,"San Diego, CA",2025-06-18 17:45:00,2025-06-18 18:35:00,50,L,Non-Veg,4,8.3,High,Card,False,FALSE,6.02,Online,19.92,30.08,True,12,3,17,28.18627451,June,Wednesday,10.159999999999997
+ORD634,Little Caesars,"Chicago, IL",2025-06-17 18:10:00,2025-06-17 18:50:00,40,XL,Sicilian,5,7.8,High,UPI,True,FALSE,5.13,Online,18.72,21.28,True,20,3,18,28.84422111,June,Tuesday,2.5600000000000023
+ORD633,Domino's,"Austin, TX",2025-06-16 21:10:00,2025-06-16 21:40:00,30,L,Cheese Burst,4,5.4,Medium,Cash,True,FALSE,5.56,Offline,12.96,17.04,True,12,2,21,30.25943396,June,Monday,4.079999999999998
+ORD635,Marco’s Pizza,"Tampa, FL",2025-06-17 19:15:00,2025-06-17 19:40:00,25,S,Thai Chicken,3,3.2,Medium,Card,True,FALSE,7.81,Online,7.68,17.32,True,3,2,19,26.66666667,June,Tuesday,9.64
+ORD631,Domino's,"Phoenix, AZ",2025-06-16 19:00:00,2025-06-16 19:35:00,35,M,Veg,2,4.5,Medium,Hut Points,True,FALSE,7.78,Offline,10.8,24.2,True,4,2,19,30.25943396,June,Monday,13.399999999999999
+ORD630,Pizza Hut,"Miami, FL",2025-06-16 18:30:00,2025-06-16 19:10:00,40,L,Stuffed Crust,5,6.0,Medium,Wallet,True,FALSE,6.67,Online,14.4,25.6,True,15,2,18,29.94845361,June,Monday,11.200000000000001
+ORD629,Papa John's,"Seattle, WA",2025-06-16 17:45:00,2025-06-16 18:10:00,25,M,Gluten-Free,3,3.9,Low,UPI,False,FALSE,6.41,Online,9.36,15.64,True,6,1,17,28.18627451,June,Monday,6.280000000000001
+ORD628,Domino's,"Austin, TX",2025-06-15 21:00:00,2025-06-15 21:35:00,35,L,Cheese Burst,4,5.4,Medium,Card,True,TRUE,6.48,Online,12.96,22.04,True,12,2,21,30.25943396,June,Sunday,9.079999999999998
+ORD627,Little Caesars,"Atlanta, GA",2025-06-15 20:05:00,2025-06-15 20:55:00,50,XL,Non-Veg,5,8.7,High,Cash,True,TRUE,5.75,Offline,20.88,29.12,True,20,3,20,28.84422111,June,Sunday,8.240000000000002
+ORD626,Pizza Hut,"Miami, FL",2025-06-15 20:00:00,2025-06-15 20:30:00,30,M,Veg,2,4.1,Low,Wallet,True,TRUE,7.32,Online,9.84,20.16,True,4,1,20,29.94845361,June,Sunday,10.32
+ORD625,Domino's,"Austin, TX",2025-06-15 19:20:00,2025-06-15 19:55:00,35,L,Cheese Burst,4,5.4,Medium,Card,True,TRUE,6.48,Online,12.96,22.04,True,12,2,19,30.25943396,June,Sunday,9.079999999999998
+ORD632,Pizza Hut,"Dallas, TX",2025-06-16 20:15:00,2025-06-16 21:00:00,45,L,Cheese Burst,4,7.2,High,Card,True,FALSE,6.25,Online,17.28,27.72,True,12,3,20,29.94845361,June,Monday,10.439999999999998
+ORD1003,Papa John's,"Omaha, NE",2026-07-05 18:30:00,2026-07-05 19:00:00,30,M,BBQ Chicken,3,5.0,Medium,Card,True,TRUE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,July,Sunday,6.0
+ORD1002,Pizza Hut,"Atlanta, GA",2026-07-04 20:15:00,2026-07-04 20:45:00,30,M,Veg,2,4.0,Low,Wallet,True,TRUE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,July,Saturday,10.799999999999999
+ORD1001,Domino's,"Albuquerque, NM",2026-07-03 19:00:00,2026-07-03 19:30:00,30,L,Sicilian,4,5.5,Medium,UPI,True,FALSE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,July,Friday,3.6000000000000014
+ORD1000,Marco's Pizza,"Milwaukee, WI",2026-07-02 20:30:00,2026-07-02 21:00:00,30,M,Margarita,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,July,Thursday,8.399999999999999
+ORD999,Little Caesars,"Louisville, KY",2026-07-01 19:15:00,2026-07-01 19:45:00,30,XL,Cheese Burst,5,6.0,High,Card,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,July,Wednesday,1.1999999999999993
+ORD646,Domino's,"San Francisco, CA",2025-07-21 19:00:00,2025-07-21 19:50:00,50,L,Non-Veg,4,10.0,High,Card,True,FALSE,5.0,Online,24.0,26.0,True,12,3,19,30.25943396,July,Monday,2.0
+ORD653,Pizza Hut,"El Paso, TX",2025-07-28 18:00:00,2025-07-28 18:30:00,30,L,Non-Veg,4,5.0,Medium,Wallet,True,FALSE,6.0,Online,12.0,18.0,True,12,2,18,29.94845361,July,Monday,6.0
+ORD649,Little Caesars,"Denver, CO",2025-07-24 19:45:00,2025-07-24 20:25:00,40,XL,Cheese Burst,5,8.0,High,Card,True,FALSE,5.0,Online,19.2,20.8,True,20,3,19,28.84422111,July,Thursday,1.6000000000000014
+ORD650,Marco's Pizza,"Boston, MA",2025-07-25 18:15:00,2025-07-25 18:45:00,30,M,Thai Chicken,3,4.0,Medium,UPI,True,FALSE,7.5,Online,9.6,20.4,True,6,2,18,30.28645833,July,Friday,10.799999999999999
+ORD651,Domino's,"Nashville, TN",2025-07-26 19:30:00,2025-07-26 20:10:00,40,L,Sicilian,4,6.5,High,Cash,True,TRUE,6.15,Offline,15.6,24.4,True,12,3,19,30.25943396,July,Saturday,8.799999999999999
+ORD652,Papa John's,"Detroit, MI",2025-07-27 20:45:00,2025-07-27 21:15:00,30,M,Veg,2,3.5,Low,Card,True,TRUE,8.57,Online,8.4,21.6,True,4,1,20,28.18627451,July,Sunday,13.200000000000001
+ORD654,Little Caesars,"Washington, DC",2025-07-29 19:15:00,2025-07-29 19:55:00,40,XL,Cheese Burst,5,7.0,High,Card,True,FALSE,5.71,Online,16.8,23.2,True,20,3,19,28.84422111,July,Tuesday,6.399999999999999
+ORD655,Marco's Pizza,"Las Vegas, NV",2025-07-30 20:30:00,2025-07-30 21:00:00,30,M,Vegan,2,4.0,Medium,UPI,True,FALSE,7.5,Online,9.6,20.4,True,4,2,20,30.28645833,July,Wednesday,10.799999999999999
+ORD656,Domino's,"Louisville, KY",2025-07-31 18:45:00,2025-07-31 19:25:00,40,L,Non-Veg,4,6.0,High,Domino's Cash,True,FALSE,6.67,Offline,14.4,25.6,True,12,3,18,30.25943396,July,Thursday,11.200000000000001
+ORD647,Papa John's,"Indianapolis, IN",2025-07-22 20:00:00,2025-07-22 20:35:00,35,M,Gluten-Free,3,5.5,Medium,Wallet,True,FALSE,6.36,Online,13.2,21.8,True,6,2,20,28.18627451,July,Tuesday,8.600000000000001
+ORD648,Pizza Hut,"Seattle, WA",2025-07-23 18:30:00,2025-07-23 18:50:00,20,S,Vegan,2,2.0,Low,UPI,True,FALSE,10.0,Online,4.8,15.2,True,2,1,18,29.94845361,July,Wednesday,10.399999999999999
+ORD1005,Marco's Pizza,"Milwaukee, WI",2026-07-07 20:00:00,2026-07-07 20:30:00,30,M,Margarita,3,4.5,Medium,UPI,True,FALSE,6.67,Online,10.8,19.2,True,6,2,20,30.28645833,July,Tuesday,8.399999999999999
+ORD194,Pizza Hut,"Los Angeles, CA",2024-07-09 19:45:00,2024-07-09 20:10:00,25,XL,Cheese Burst,5,4.5,Low,Cash,True,FALSE,5.56,Offline,10.8,14.2,True,20,1,19,29.94845361,July,Tuesday,3.3999999999999986
+ORD1004,Little Caesars,"Louisville, KY",2026-07-06 19:45:00,2026-07-06 20:15:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,July,Monday,1.1999999999999993
+ORD206,Domino's,"Miami, FL",2024-07-21 18:30:00,2024-07-21 18:55:00,25,L,Veg,4,5.0,High,UPI,True,TRUE,5.0,Online,12.0,13.0,True,12,3,18,30.25943396,July,Sunday,1.0
+ORD205,Marco's Pizza,"Phoenix, AZ",2024-07-20 13:00:00,2024-07-20 13:25:00,25,M,Non-Veg,3,3.0,Low,Card,False,TRUE,8.33,Online,7.2,17.8,True,6,1,13,30.28645833,July,Saturday,10.600000000000001
+ORD204,Pizza Hut,"Houston, TX",2024-07-19 19:45:00,2024-07-19 20:10:00,25,XL,Cheese Burst,5,6.0,High,Wallet,True,FALSE,4.17,Online,14.4,10.6,False,20,3,19,29.94845361,July,Friday,-3.8000000000000007
+ORD203,Little Caesars,"Chicago, IL",2024-07-18 20:15:00,2024-07-18 20:40:00,25,S,Vegan,2,4.0,Low,Cash,True,FALSE,6.25,Offline,9.6,15.4,True,2,1,20,28.84422111,July,Thursday,5.800000000000001
+ORD186,Domino's,"Los Angeles, CA",2024-07-01 18:30:00,2024-07-01 18:50:00,20,L,Veg,4,4.5,Medium,UPI,True,FALSE,4.44,Online,10.8,9.2,False,12,2,18,30.25943396,July,Monday,-1.6000000000000014
+ORD187,Papa John's,"Denver, CO",2024-07-02 20:15:00,2024-07-02 20:40:00,25,S,Vegan,2,2.0,High,Cash,True,FALSE,12.5,Offline,4.8,20.2,True,2,3,20,28.18627451,July,Tuesday,15.399999999999999
+ORD188,Little Caesars,"Boston, MA",2024-07-03 18:30:00,2024-07-03 18:50:00,20,M,Non-Veg,3,3.5,Low,Wallet,True,FALSE,5.71,Online,8.4,11.6,True,6,1,18,28.84422111,July,Wednesday,3.1999999999999993
+ORD189,Pizza Hut,"Dallas, TX",2024-07-04 19:45:00,2024-07-04 20:10:00,25,XL,Cheese Burst,5,4.0,Medium,Card,True,FALSE,6.25,Online,9.6,15.4,True,20,2,19,29.94845361,July,Thursday,5.800000000000001
+ORD190,Marco's Pizza,"Seattle, WA",2024-07-05 13:00:00,2024-07-05 13:20:00,20,M,Non-Veg,3,3.5,High,UPI,False,FALSE,5.71,Online,8.4,11.6,True,6,3,13,30.28645833,July,Friday,3.1999999999999993
+ORD191,Domino's,"Denver, CO",2024-07-06 18:30:00,2024-07-06 18:50:00,20,L,Veg,4,4.5,Low,Cash,True,TRUE,4.44,Offline,10.8,9.2,False,12,1,18,30.25943396,July,Saturday,-1.6000000000000014
+ORD192,Papa John's,"Boston, MA",2024-07-07 20:15:00,2024-07-07 20:40:00,25,S,Vegan,2,2.0,High,Wallet,True,TRUE,12.5,Online,4.8,20.2,True,2,3,20,28.18627451,July,Sunday,15.399999999999999
+ORD193,Little Caesars,"Dallas, TX",2024-07-08 18:30:00,2024-07-08 18:50:00,20,M,Non-Veg,3,3.0,High,UPI,True,FALSE,6.67,Online,7.2,12.8,True,6,3,18,28.84422111,July,Monday,5.6000000000000005
+ORD202,Papa John's,"Los Angeles, CA",2024-07-17 19:00:00,2024-07-17 19:30:00,30,M,Non-Veg,4,3.5,Medium,UPI,True,FALSE,8.57,Online,8.4,21.6,True,8,2,19,28.18627451,July,Wednesday,13.200000000000001
+ORD195,Marco's Pizza,"Chicago, IL",2024-07-10 13:00:00,2024-07-10 13:20:00,20,M,Non-Veg,3,3.5,Medium,Wallet,False,FALSE,5.71,Online,8.4,11.6,True,6,2,13,30.28645833,July,Wednesday,3.1999999999999993
+ORD196,Domino's,"Miami, FL",2024-07-11 18:30:00,2024-07-11 18:50:00,20,L,Veg,4,4.0,High,Card,True,FALSE,5.0,Online,9.6,10.4,True,12,3,18,30.25943396,July,Thursday,0.8000000000000007
+ORD197,Papa John's,"Dallas, TX",2024-07-12 20:00:00,2024-07-12 20:25:00,25,M,Non-Veg,3,3.0,Low,UPI,True,FALSE,8.33,Online,7.2,17.8,True,6,1,20,28.18627451,July,Friday,10.600000000000001
+ORD198,Little Caesars,"Houston, TX",2024-07-13 19:15:00,2024-07-13 19:35:00,20,S,Vegan,2,2.5,Low,Cash,True,TRUE,8.0,Offline,6.0,14.0,True,2,1,19,28.84422111,July,Saturday,8.0
+ORD199,Pizza Hut,"Phoenix, AZ",2024-07-14 19:45:00,2024-07-14 20:10:00,25,XL,Cheese Burst,5,4.5,High,Wallet,True,TRUE,5.56,Online,10.8,14.2,True,20,3,19,29.94845361,July,Sunday,3.3999999999999986
+ORD207,Papa John's,"Denver, CO",2024-07-22 20:15:00,2024-07-22 20:40:00,25,S,Vegan,2,2.5,Medium,Cash,True,FALSE,10.0,Offline,6.0,19.0,True,2,2,20,28.18627451,July,Monday,13.0
+ORD208,Little Caesars,"Boston, MA",2024-07-23 18:30:00,2024-07-23 18:50:00,20,M,Non-Veg,3,3.5,Low,Wallet,True,FALSE,5.71,Online,8.4,11.6,True,6,1,18,28.84422111,July,Tuesday,3.1999999999999993
+ORD209,Pizza Hut,"Dallas, TX",2024-07-24 19:45:00,2024-07-24 20:10:00,25,XL,Cheese Burst,5,4.0,High,Card,True,FALSE,6.25,Online,9.6,15.4,True,20,3,19,29.94845361,July,Wednesday,5.800000000000001
+ORD210,Marco's Pizza,"Seattle, WA",2024-07-25 13:00:00,2024-07-25 13:20:00,20,M,Non-Veg,3,3.5,Low,UPI,False,FALSE,5.71,Online,8.4,11.6,True,6,1,13,30.28645833,July,Thursday,3.1999999999999993
+ORD200,Marco's Pizza,"Atlanta, GA",2024-07-15 13:00:00,2024-07-15 13:20:00,20,M,Non-Veg,3,3.0,Medium,Card,False,FALSE,6.67,Online,7.2,12.8,True,6,2,13,30.28645833,July,Monday,5.6000000000000005
+ORD216,Domino's,"Miami, FL",2024-07-31 18:30:00,2024-07-31 18:50:00,20,L,Veg,4,4.0,High,Card,True,FALSE,5.0,Online,9.6,10.4,True,12,3,18,30.25943396,July,Wednesday,0.8000000000000007
+ORD215,Marco's Pizza,"Chicago, IL",2024-07-30 13:00:00,2024-07-30 13:20:00,20,M,Non-Veg,3,3.5,Medium,Wallet,False,FALSE,5.71,Online,8.4,11.6,True,6,2,13,30.28645833,July,Tuesday,3.1999999999999993
+ORD201,Domino's,"New York, NY",2024-07-16 18:30:00,2024-07-16 18:55:00,25,L,Veg,3,5.0,High,Card,True,FALSE,5.0,Online,12.0,13.0,True,9,3,18,30.25943396,July,Tuesday,1.0
+ORD213,Little Caesars,"Dallas, TX",2024-07-28 18:30:00,2024-07-28 18:50:00,20,M,Non-Veg,3,3.0,High,UPI,True,TRUE,6.67,Online,7.2,12.8,True,6,3,18,28.84422111,July,Sunday,5.6000000000000005
+ORD212,Papa John's,"Boston, MA",2024-07-27 20:15:00,2024-07-27 20:40:00,25,S,Vegan,2,2.0,High,Wallet,True,TRUE,12.5,Online,4.8,20.2,True,2,3,20,28.18627451,July,Saturday,15.399999999999999
+ORD211,Domino's,"Denver, CO",2024-07-26 18:30:00,2024-07-26 18:50:00,20,L,Veg,4,4.5,Medium,Cash,True,FALSE,4.44,Offline,10.8,9.2,False,12,2,18,30.25943396,July,Friday,-1.6000000000000014
+ORD214,Pizza Hut,"Los Angeles, CA",2024-07-29 19:45:00,2024-07-29 20:10:00,25,XL,Cheese Burst,5,4.5,Low,Cash,True,FALSE,5.56,Offline,10.8,14.2,True,20,1,19,29.94845361,July,Monday,3.3999999999999986
+ORD236,Little Caesars,"Boston, MA",2024-08-20 18:30:00,2024-08-20 18:50:00,20,M,Non-Veg,3,3.5,Low,Wallet,True,FALSE,5.71,Online,8.4,11.6,True,6,1,18,28.84422111,August,Tuesday,3.1999999999999993
+ORD237,Pizza Hut,"Dallas, TX",2024-08-21 19:45:00,2024-08-21 20:15:00,30,XL,Cheese Burst,5,4.0,High,Card,True,FALSE,7.5,Online,9.6,20.4,True,20,3,19,29.94845361,August,Wednesday,10.799999999999999
+ORD238,Marco's Pizza,"Seattle, WA",2024-08-22 13:00:00,2024-08-22 13:25:00,25,M,Non-Veg,3,3.5,Low,UPI,False,FALSE,7.14,Online,8.4,16.6,True,6,1,13,30.28645833,August,Thursday,8.200000000000001
+ORD239,Domino's,"Denver, CO",2024-08-23 18:30:00,2024-08-23 18:50:00,20,L,Veg,4,4.5,Medium,Cash,True,FALSE,4.44,Offline,10.8,9.2,False,12,2,18,30.25943396,August,Friday,-1.6000000000000014
+ORD240,Papa John's,"Boston, MA",2024-08-24 20:15:00,2024-08-24 20:40:00,25,S,Vegan,2,2.0,High,Wallet,True,TRUE,12.5,Online,4.8,20.2,True,2,3,20,28.18627451,August,Saturday,15.399999999999999
+ORD241,Little Caesars,"Dallas, TX",2024-08-25 18:30:00,2024-08-25 18:50:00,20,M,Non-Veg,3,3.0,High,UPI,True,TRUE,6.67,Online,7.2,12.8,True,6,3,18,28.84422111,August,Sunday,5.6000000000000005
+ORD243,Marco's Pizza,"Chicago, IL",2024-08-27 13:00:00,2024-08-27 13:20:00,20,M,Non-Veg,3,3.5,Medium,Wallet,False,FALSE,5.71,Online,8.4,11.6,True,6,2,13,30.28645833,August,Tuesday,3.1999999999999993
+ORD244,Domino's,"Miami, FL",2024-08-28 18:30:00,2024-08-28 18:55:00,25,L,Veg,4,5.0,High,Card,True,FALSE,5.0,Online,12.0,13.0,True,12,3,18,30.25943396,August,Wednesday,1.0
+ORD246,Little Caesars,"Boston, MA",2024-08-30 18:30:00,2024-08-30 18:50:00,20,M,Non-Veg,3,3.5,Low,Wallet,True,FALSE,5.71,Online,8.4,11.6,True,6,1,18,28.84422111,August,Friday,3.1999999999999993
+ORD247,Pizza Hut,"Dallas, TX",2024-08-31 19:45:00,2024-08-31 20:10:00,25,XL,Cheese Burst,5,4.0,High,Card,True,TRUE,6.25,Online,9.6,15.4,True,20,3,19,29.94845361,August,Saturday,5.800000000000001
+ORD307,Domino's,"New York, NY",2024-08-26 18:00:00,2024-08-26 18:20:00,20,M,Veg,2,3.0,Low,Card,True,FALSE,6.67,Online,7.2,12.8,True,4,1,18,30.25943396,August,Monday,5.6000000000000005
+ORD308,Papa John's,"Chicago, IL",2024-08-27 19:15:00,2024-08-27 19:45:00,30,L,Non-Veg,4,6.0,Medium,UPI,True,FALSE,5.0,Online,14.4,15.6,True,12,2,19,28.18627451,August,Tuesday,1.1999999999999993
+ORD242,Pizza Hut,"Los Angeles, CA",2024-08-26 19:45:00,2024-08-26 20:10:00,25,XL,Cheese Burst,5,4.5,Low,Cash,True,FALSE,5.56,Offline,10.8,14.2,True,20,1,19,29.94845361,August,Monday,3.3999999999999986
+ORD245,Papa John's,"Denver, CO",2024-08-29 20:15:00,2024-08-29 20:40:00,25,S,Vegan,2,2.5,Medium,Cash,True,FALSE,10.0,Offline,6.0,19.0,True,2,2,20,28.18627451,August,Thursday,13.0
+ORD126,Domino's,"New York, NY",2024-08-01 18:00:00,2024-08-01 18:20:00,20,M,Veg,2,3.0,Low,Card,True,FALSE,6.67,Online,7.2,12.8,True,4,1,18,30.25943396,August,Thursday,5.6000000000000005
+ORD309,Pizza Hut,"Los Angeles, CA",2024-08-28 20:30:00,2024-08-28 21:10:00,40,XL,Cheese Burst,5,8.0,High,Hut Points,True,FALSE,5.0,Offline,19.2,20.8,True,20,3,20,29.94845361,August,Wednesday,1.6000000000000014
+ORD664,Little Caesars,"Mesa, AZ",2025-08-08 20:00:00,2025-08-08 20:40:00,40,XL,Cheese Burst,5,7.5,High,Card,True,FALSE,5.33,Online,18.0,22.0,True,20,3,20,28.84422111,August,Friday,4.0
+ORD665,Marco's Pizza,"Atlanta, GA",2025-08-09 18:15:00,2025-08-09 18:45:00,30,S,Vegan,1,2.5,Low,Cash,True,TRUE,12.0,Offline,6.0,24.0,True,1,1,18,30.28645833,August,Saturday,18.0
+ORD666,Domino's,"Omaha, NE",2025-08-10 19:30:00,2025-08-10 20:10:00,40,L,Non-Veg,4,6.5,High,Card,True,TRUE,6.15,Online,15.6,24.4,True,12,3,19,30.25943396,August,Sunday,8.799999999999999
+ORD667,Papa John's,"Raleigh, NC",2025-08-11 20:45:00,2025-08-11 21:15:00,30,M,Gluten-Free,3,5.0,Medium,Wallet,True,FALSE,6.0,Online,12.0,18.0,True,6,2,20,28.18627451,August,Monday,6.0
+ORD668,Pizza Hut,"Long Beach, CA",2025-08-12 18:00:00,2025-08-12 18:30:00,30,S,Vegan,2,3.0,Low,UPI,True,FALSE,10.0,Online,7.2,22.8,True,2,1,18,29.94845361,August,Tuesday,15.600000000000001
+ORD669,Little Caesars,"Virginia Beach, VA",2025-08-13 19:15:00,2025-08-13 19:55:00,40,XL,Cheese Burst,5,7.0,High,Card,True,FALSE,5.71,Online,16.8,23.2,True,20,3,19,28.84422111,August,Wednesday,6.399999999999999
+ORD670,Marco's Pizza,"Oakland, CA",2025-08-14 20:30:00,2025-08-14 21:00:00,30,M,Non-Veg,3,4.0,Medium,UPI,True,FALSE,7.5,Online,9.6,20.4,True,6,2,20,30.28645833,August,Thursday,10.799999999999999
+ORD671,Domino's,"San Jose, CA",2025-08-15 19:00:00,2025-08-15 19:35:00,35,L,Cheese Burst,4,5.0,Medium,Card,True,FALSE,7.0,Online,12.0,23.0,True,12,2,19,30.25943396,August,Friday,11.0
+ORD672,Pizza Hut,"Austin, TX",2025-08-16 18:30:00,2025-08-16 19:10:00,40,M,Veg,2,6.0,High,Wallet,True,TRUE,6.67,Online,14.4,25.6,True,4,3,18,29.94845361,August,Saturday,11.200000000000001
+ORD673,Papa John's,"Columbus, OH",2025-08-17 20:00:00,2025-08-17 20:25:00,25,M,Gluten-Free,3,3.5,Low,UPI,True,TRUE,7.14,Online,8.4,16.6,True,6,1,20,28.18627451,August,Sunday,8.200000000000001
+ORD674,Little Caesars,"Fort Worth, TX",2025-08-18 19:15:00,2025-08-18 19:55:00,40,XL,Non-Veg,5,7.0,High,Cash,True,FALSE,5.71,Offline,16.8,23.2,True,20,3,19,28.84422111,August,Monday,6.399999999999999
+ORD675,Marco's Pizza,"Jacksonville, FL",2025-08-19 18:45:00,2025-08-19 19:15:00,30,M,Thai Chicken,3,4.0,Medium,Card,True,FALSE,7.5,Online,9.6,20.4,True,6,2,18,30.28645833,August,Tuesday,10.799999999999999
+ORD676,Domino's,"Indianapolis, IN",2025-08-20 20:30:00,2025-08-20 21:00:00,30,L,Sicilian,4,5.5,Medium,UPI,True,FALSE,5.45,Online,13.2,16.8,True,12,2,20,30.25943396,August,Wednesday,3.6000000000000014
+ORD677,Pizza Hut,"Charlotte, NC",2025-08-21 19:00:00,2025-08-21 19:30:00,30,M,Veg,2,4.0,Low,Wallet,True,FALSE,7.5,Online,9.6,20.4,True,4,1,19,29.94845361,August,Thursday,10.799999999999999
+ORD678,Papa John's,"San Francisco, CA",2025-08-22 18:15:00,2025-08-22 18:50:00,35,M,Gluten-Free,3,5.0,Medium,Card,True,FALSE,7.0,Online,12.0,23.0,True,6,2,18,28.18627451,August,Friday,11.0
+ORD679,Little Caesars,"Denver, CO",2025-08-23 20:00:00,2025-08-23 20:45:00,45,XL,Cheese Burst,5,8.0,High,Cash,True,TRUE,5.62,Offline,19.2,25.8,True,20,3,20,28.84422111,August,Saturday,6.600000000000001
+ORD680,Marco's Pizza,"Seattle, WA",2025-08-24 19:30:00,2025-08-24 20:00:00,30,M,Thai Chicken,3,4.5,Medium,UPI,True,TRUE,6.67,Online,10.8,19.2,True,6,2,19,30.28645833,August,Sunday,8.399999999999999
+ORD681,Domino's,"Boston, MA",2025-08-25 18:00:00,2025-08-25 18:35:00,35,L,Non-Veg,4,6.0,Medium,Card,True,FALSE,5.83,Online,14.4,20.6,True,12,2,18,30.25943396,August,Monday,6.200000000000001
+ORD682,Pizza Hut,"Detroit, MI",2025-08-26 19:15:00,2025-08-26 19:45:00,30,M,Veg,2,4.0,Low,Wallet,True,FALSE,7.5,Online,9.6,20.4,True,4,1,19,29.94845361,August,Tuesday,10.799999999999999
+ORD683,Papa John's,"Memphis, TN",2025-08-27 20:30:00,2025-08-27 21:00:00,30,M,Gluten-Free,3,5.0,Medium,UPI,True,FALSE,6.0,Online,12.0,18.0,True,6,2,20,28.18627451,August,Wednesday,6.0
+ORD684,Little Caesars,"Baltimore, MD",2025-08-28 18:45:00,2025-08-28 19:25:00,40,XL,Cheese Burst,5,7.5,High,Card,True,FALSE,5.33,Online,18.0,22.0,True,20,3,18,28.84422111,August,Thursday,4.0
+ORD685,Marco's Pizza,"Nashville, TN",2025-08-29 19:00:00,2025-08-29 19:30:00,30,M,Thai Chicken,3,4.0,Medium,Cash,True,FALSE,7.5,Offline,9.6,20.4,True,6,2,19,30.28645833,August,Friday,10.799999999999999
+ORD686,Domino's,"Portland, OR",2025-08-30 20:15:00,2025-08-30 20:45:00,30,L,Sicilian,4,5.5,Medium,UPI,True,TRUE,5.45,Online,13.2,16.8,True,12,2,20,30.25943396,August,Saturday,3.6000000000000014
+ORD687,Pizza Hut,"Oklahoma City, OK",2025-08-31 18:30:00,2025-08-31 19:00:00,30,M,Veg,2,4.0,Low,Wallet,True,TRUE,7.5,Online,9.6,20.4,True,4,1,18,29.94845361,August,Sunday,10.799999999999999
+ORD312,Domino's,"Miami, FL",2024-08-31 20:00:00,2024-08-31 20:35:00,35,M,Veg,3,5.5,Medium,Wallet,True,TRUE,6.36,Online,13.2,21.8,True,6,2,20,30.25943396,August,Saturday,8.600000000000001
+ORD311,Marco's Pizza,"Phoenix, AZ",2024-08-30 19:00:00,2024-08-30 19:50:00,50,L,Non-Veg,4,10.0,High,Card,True,FALSE,5.0,Online,24.0,26.0,True,12,3,19,30.28645833,August,Friday,2.0
+ORD310,Little Caesars,"Houston, TX",2024-08-29 18:45:00,2024-08-29 19:05:00,20,S,Vegan,1,2.5,Low,Cash,True,FALSE,8.0,Offline,6.0,14.0,True,1,1,18,28.84422111,August,Thursday,8.0
+ORD235,Papa John's,"Denver, CO",2024-08-19 20:15:00,2024-08-19 20:35:00,20,S,Vegan,2,2.5,Medium,Cash,True,FALSE,8.0,Offline,6.0,14.0,True,2,2,20,28.18627451,August,Monday,8.0
+ORD234,Domino's,"Miami, FL",2024-08-18 18:30:00,2024-08-18 19:10:00,40,L,Veg,4,5.0,High,Card,True,TRUE,8.0,Online,12.0,28.0,True,12,3,18,30.25943396,August,Sunday,16.0
+ORD218,Little Caesars,"Houston, TX",2024-08-02 19:15:00,2024-08-02 19:35:00,20,S,Vegan,2,2.5,Low,Cash,True,FALSE,8.0,Offline,6.0,14.0,True,2,1,19,28.84422111,August,Friday,8.0
+ORD232,Little Caesars,"Houston, TX",2024-08-16 19:00:00,2024-08-16 19:20:00,20,S,Vegan,2,2.0,Low,Wallet,True,FALSE,10.0,Online,4.8,15.2,True,2,1,19,28.84422111,August,Friday,10.399999999999999
+ORD165,Marco's Pizza,"Chicago, IL",2024-08-15 13:15:00,2024-08-15 13:45:00,30,M,Non-Veg,4,5.0,High,Cash,False,FALSE,6.0,Offline,12.0,18.0,True,8,3,13,30.28645833,August,Thursday,6.0
+ORD164,Pizza Hut,"Los Angeles, CA",2024-08-14 19:20:00,2024-08-14 19:50:00,30,XL,Cheese Burst,5,6.5,Medium,Wallet,True,FALSE,4.62,Online,15.6,14.4,False,20,2,19,29.94845361,August,Wednesday,-1.1999999999999993
+ORD163,Little Caesars,"Dallas, TX",2024-08-13 18:10:00,2024-08-13 18:35:00,25,M,Non-Veg,3,3.0,High,UPI,True,FALSE,8.33,Online,7.2,17.8,True,6,3,18,28.84422111,August,Tuesday,10.600000000000001
+ORD162,Papa John's,"Boston, MA",2024-08-12 20:00:00,2024-08-12 20:30:00,30,S,Vegan,2,4.5,Low,Card,True,FALSE,6.67,Online,10.8,19.2,True,2,1,20,28.18627451,August,Monday,8.399999999999999
+ORD161,Domino's,"Denver, CO",2024-08-11 18:15:00,2024-08-11 18:45:00,30,L,Veg,3,6.0,Medium,Domino's Cash,True,TRUE,5.0,Offline,14.4,15.6,True,9,2,18,30.25943396,August,Sunday,1.1999999999999993
+ORD160,Marco's Pizza,"Seattle, WA",2024-08-10 12:45:00,2024-08-10 13:15:00,30,M,Non-Veg,4,5.5,High,Cash,False,TRUE,5.45,Offline,13.2,16.8,True,8,3,12,30.28645833,August,Saturday,3.6000000000000014
+ORD159,Pizza Hut,"Dallas, TX",2024-08-09 19:30:00,2024-08-09 20:00:00,30,XL,Cheese Burst,5,6.0,Medium,Wallet,True,FALSE,5.0,Online,14.4,15.6,True,20,2,19,29.94845361,August,Friday,1.1999999999999993
+ORD158,Little Caesars,"Boston, MA",2024-08-08 18:00:00,2024-08-08 18:25:00,25,M,Non-Veg,3,3.5,Low,UPI,True,FALSE,7.14,Online,8.4,16.6,True,6,1,18,28.84422111,August,Thursday,8.200000000000001
+ORD157,Papa John's,"Denver, CO",2024-08-07 20:10:00,2024-08-07 20:45:00,35,S,Vegan,2,4.0,High,Card,True,FALSE,8.75,Online,9.6,25.4,True,2,3,20,28.18627451,August,Wednesday,15.799999999999999
+ORD166,Domino's,"Miami, FL",2024-08-16 18:25:00,2024-08-16 18:55:00,30,L,Veg,3,6.0,Medium,Domino's Cash,True,FALSE,5.0,Offline,14.4,15.6,True,9,2,18,30.25943396,August,Friday,1.1999999999999993
+ORD156,Domino's,"Miami, FL",2024-08-06 18:20:00,2024-08-06 18:50:00,30,L,Veg,3,6.5,Medium,Domino's Cash,True,FALSE,4.62,Offline,15.6,14.4,False,9,2,18,30.25943396,August,Tuesday,-1.1999999999999993
+ORD154,Little Caesars,"Houston, TX",2024-08-04 17:45:00,2024-08-04 18:05:00,20,S,Vegan,2,3.0,Low,Wallet,False,TRUE,6.67,Online,7.2,12.8,True,2,1,17,28.84422111,August,Sunday,5.6000000000000005
+ORD153,Papa John's,"Chicago, IL",2024-08-03 20:00:00,2024-08-03 20:35:00,35,M,Non-Veg,3,7.2,Low,UPI,True,TRUE,4.86,Online,17.28,17.72,True,6,1,20,28.18627451,August,Saturday,0.4399999999999977
+ORD152,Pizza Hut,"Los Angeles, CA",2024-08-02 19:15:00,2024-08-02 19:45:00,30,XL,Cheese Burst,5,6.0,Medium,Card,True,FALSE,5.0,Online,14.4,15.6,True,20,2,19,29.94845361,August,Friday,1.1999999999999993
+ORD151,Domino's,"New York, NY",2024-08-01 18:00:00,2024-08-01 18:30:00,30,L,Veg,4,5.5,High,Domino's Cash,True,FALSE,5.45,Offline,13.2,16.8,True,12,3,18,30.25943396,August,Thursday,3.6000000000000014
+ORD150,Marco's Pizza,"Boston, MA",2024-08-25 19:00:00,2024-08-25 19:50:00,50,L,Non-Veg,4,10.0,High,Card,True,TRUE,5.0,Online,24.0,26.0,True,12,3,19,30.28645833,August,Sunday,2.0
+ORD149,Little Caesars,"Baltimore, MD",2024-08-24 18:45:00,2024-08-24 19:05:00,20,S,Vegan,1,2.5,Low,Cash,True,TRUE,8.0,Offline,6.0,14.0,True,1,1,18,28.84422111,August,Saturday,8.0
+ORD148,Pizza Hut,"Memphis, TN",2024-08-23 20:30:00,2024-08-23 21:10:00,40,XL,Cheese Burst,5,8.0,High,UPI,True,FALSE,5.0,Online,19.2,20.8,True,20,3,20,29.94845361,August,Friday,1.6000000000000014
+ORD147,Papa John's,"El Paso, TX",2024-08-22 19:15:00,2024-08-22 19:45:00,30,L,Non-Veg,4,6.0,Medium,Wallet,True,FALSE,5.0,Online,14.4,15.6,True,12,2,19,28.18627451,August,Thursday,1.1999999999999993
+ORD146,Domino's,"Detroit, MI",2024-08-21 18:00:00,2024-08-21 18:20:00,20,M,Veg,2,3.0,Low,Card,True,FALSE,6.67,Online,7.2,12.8,True,4,1,18,30.25943396,August,Wednesday,5.6000000000000005
+ORD155,Marco's Pizza,"Phoenix, AZ",2024-08-05 13:30:00,2024-08-05 14:00:00,30,M,Non-Veg,4,5.0,High,Cash,False,FALSE,6.0,Offline,12.0,18.0,True,8,3,13,30.28645833,August,Monday,6.0
+ORD233,Marco's Pizza,"Phoenix, AZ",2024-08-17 13:00:00,2024-08-17 13:30:00,30,M,Non-Veg,3,3.0,High,UPI,False,TRUE,10.0,Online,7.2,22.8,True,6,3,13,30.28645833,August,Saturday,15.600000000000001
+ORD167,Papa John's,"Denver, CO",2024-08-17 20:05:00,2024-08-17 20:35:00,30,S,Vegan,2,4.0,Low,Card,True,TRUE,7.5,Online,9.6,20.4,True,2,1,20,28.18627451,August,Saturday,10.799999999999999
+ORD169,Pizza Hut,"Dallas, TX",2024-08-19 19:30:00,2024-08-19 20:00:00,30,XL,Cheese Burst,5,6.0,Medium,Wallet,True,FALSE,5.0,Online,14.4,15.6,True,20,2,19,29.94845361,August,Monday,1.1999999999999993
+ORD231,Papa John's,"Chicago, IL",2024-08-15 20:15:00,2024-08-15 20:40:00,25,M,Non-Veg,4,3.5,Medium,Card,True,FALSE,7.14,Online,8.4,16.6,True,8,2,20,28.18627451,August,Thursday,8.200000000000001
+ORD230,Domino's,"New York, NY",2024-08-14 18:30:00,2024-08-14 19:05:00,35,L,Veg,3,5.0,High,UPI,True,FALSE,7.0,Online,12.0,23.0,True,9,3,18,30.25943396,August,Wednesday,11.0
+ORD229,Pizza Hut,"Los Angeles, CA",2024-08-13 19:45:00,2024-08-13 20:10:00,25,XL,Cheese Burst,5,4.5,Low,Cash,True,FALSE,5.56,Offline,10.8,14.2,True,20,1,19,29.94845361,August,Tuesday,3.3999999999999986
+ORD228,Little Caesars,"Boston, MA",2024-08-12 18:30:00,2024-08-12 18:50:00,20,M,Non-Veg,3,3.5,Low,Wallet,True,FALSE,5.71,Online,8.4,11.6,True,6,1,18,28.84422111,August,Monday,3.1999999999999993
+ORD227,Papa John's,"Denver, CO",2024-08-11 20:15:00,2024-08-11 20:40:00,25,S,Vegan,2,2.5,Medium,Cash,True,TRUE,10.0,Offline,6.0,19.0,True,2,2,20,28.18627451,August,Sunday,13.0
+ORD226,Domino's,"Miami, FL",2024-08-10 18:30:00,2024-08-10 18:55:00,25,L,Veg,4,5.0,High,UPI,True,TRUE,5.0,Online,12.0,13.0,True,12,3,18,30.25943396,August,Saturday,1.0
+ORD225,Marco's Pizza,"Phoenix, AZ",2024-08-09 13:00:00,2024-08-09 13:25:00,25,M,Non-Veg,3,3.0,Low,Card,False,FALSE,8.33,Online,7.2,17.8,True,6,1,13,30.28645833,August,Friday,10.600000000000001
+ORD224,Pizza Hut,"Houston, TX",2024-08-08 19:45:00,2024-08-08 20:10:00,25,XL,Cheese Burst,5,6.0,High,Wallet,True,FALSE,4.17,Online,14.4,10.6,False,20,3,19,29.94845361,August,Thursday,-3.8000000000000007
+ORD223,Little Caesars,"Chicago, IL",2024-08-07 20:15:00,2024-08-07 20:40:00,25,S,Vegan,2,4.0,Low,Cash,True,FALSE,6.25,Offline,9.6,15.4,True,2,1,20,28.84422111,August,Wednesday,5.800000000000001
+ORD168,Little Caesars,"Boston, MA",2024-08-18 18:00:00,2024-08-18 18:25:00,25,M,Non-Veg,3,3.5,High,UPI,True,TRUE,7.14,Online,8.4,16.6,True,6,3,18,28.84422111,August,Sunday,8.200000000000001
+ORD222,Papa John's,"Los Angeles, CA",2024-08-06 19:00:00,2024-08-06 19:30:00,30,M,Non-Veg,4,3.5,Medium,UPI,True,FALSE,8.57,Online,8.4,21.6,True,8,2,19,28.18627451,August,Tuesday,13.200000000000001
+ORD220,Marco's Pizza,"Atlanta, GA",2024-08-04 13:00:00,2024-08-04 13:20:00,20,M,Non-Veg,3,3.0,Medium,Card,False,TRUE,6.67,Online,7.2,12.8,True,6,2,13,30.28645833,August,Sunday,5.6000000000000005
+ORD219,Pizza Hut,"Phoenix, AZ",2024-08-03 19:45:00,2024-08-03 20:10:00,25,XL,Cheese Burst,5,4.5,High,Wallet,True,TRUE,5.56,Online,10.8,14.2,True,20,3,19,29.94845361,August,Saturday,3.3999999999999986
+ORD663,Pizza Hut,"Kansas City, MO",2025-08-07 18:45:00,2025-08-07 19:15:00,30,L,Non-Veg,4,5.5,Medium,Wallet,True,FALSE,5.45,Online,13.2,16.8,True,12,2,18,29.94845361,August,Thursday,3.6000000000000014
+ORD217,Papa John's,"Dallas, TX",2024-08-01 20:00:00,2024-08-01 20:25:00,25,M,Non-Veg,3,3.0,Low,UPI,True,FALSE,8.33,Online,7.2,17.8,True,6,1,20,28.18627451,August,Thursday,10.600000000000001
+ORD174,Pizza Hut,"Los Angeles, CA",2024-08-24 19:20:00,2024-08-24 19:50:00,30,XL,Cheese Burst,5,6.5,High,Wallet,True,TRUE,4.62,Online,15.6,14.4,False,20,3,19,29.94845361,August,Saturday,-1.1999999999999993
+ORD173,Little Caesars,"Dallas, TX",2024-08-23 18:10:00,2024-08-23 18:35:00,25,M,Non-Veg,3,3.0,Low,UPI,True,FALSE,8.33,Online,7.2,17.8,True,6,1,18,28.84422111,August,Friday,10.600000000000001
+ORD172,Papa John's,"Boston, MA",2024-08-22 20:00:00,2024-08-22 20:30:00,30,S,Vegan,2,4.5,Medium,Card,True,FALSE,6.67,Online,10.8,19.2,True,2,2,20,28.18627451,August,Thursday,8.399999999999999
+ORD171,Domino's,"Denver, CO",2024-08-21 18:15:00,2024-08-21 18:45:00,30,L,Veg,3,6.0,High,Domino's Cash,True,FALSE,5.0,Offline,14.4,15.6,True,9,3,18,30.25943396,August,Wednesday,1.1999999999999993
+ORD170,Marco's Pizza,"Seattle, WA",2024-08-20 13:00:00,2024-08-20 13:30:00,30,M,Non-Veg,4,5.5,Low,Cash,False,FALSE,5.45,Offline,13.2,16.8,True,8,1,13,30.28645833,August,Tuesday,3.6000000000000014
+ORD221,Domino's,"New York, NY",2024-08-05 18:30:00,2024-08-05 18:55:00,25,L,Veg,3,5.0,High,Card,True,FALSE,5.0,Online,12.0,13.0,True,9,3,18,30.25943396,August,Monday,1.0
+ORD662,Papa John's,"Sacramento, CA",2025-08-06 20:30:00,2025-08-06 21:00:00,30,M,Veg,2,3.5,Low,Card,True,FALSE,8.57,Online,8.4,21.6,True,4,1,20,28.18627451,August,Wednesday,13.200000000000001
+ORD145,Marco's Pizza,"Charlotte, NC",2024-08-20 20:15:00,2024-08-20 21:00:00,45,L,Veg,4,9.0,High,Cash,True,FALSE,5.0,Offline,21.6,23.4,True,12,3,20,30.28645833,August,Tuesday,1.7999999999999972
+ORD660,Marco's Pizza,"Tucson, AZ",2025-08-04 18:00:00,2025-08-04 18:30:00,30,M,Non-Veg,3,4.0,Medium,UPI,True,FALSE,7.5,Online,9.6,20.4,True,6,2,18,30.28645833,August,Monday,10.799999999999999
+ORD661,Domino's,"Fresno, CA",2025-08-05 19:15:00,2025-08-05 19:55:00,40,L,Veg,4,6.0,High,Cash,True,FALSE,6.67,Offline,14.4,25.6,True,12,3,19,30.25943396,August,Tuesday,11.200000000000001
+ORD144,Little Caesars,"San Francisco, CA",2024-08-19 18:00:00,2024-08-19 18:30:00,30,M,Non-Veg,3,4.0,Medium,UPI,True,FALSE,7.5,Online,9.6,20.4,True,6,2,18,28.84422111,August,Monday,10.799999999999999
+ORD143,Pizza Hut,"Indianapolis, IN",2024-08-18 19:45:00,2024-08-18 20:25:00,40,XL,Cheese Burst,5,7.5,High,Wallet,True,TRUE,5.33,Online,18.0,22.0,True,20,3,19,29.94845361,August,Sunday,4.0
+ORD141,Domino's,"Columbus, OH",2024-08-16 20:00:00,2024-08-16 20:35:00,35,M,Veg,3,5.5,Medium,Cash,True,FALSE,6.36,Offline,13.2,21.8,True,6,2,20,30.25943396,August,Friday,8.600000000000001
+ORD140,Marco's Pizza,"Fort Worth, TX",2024-08-15 19:00:00,2024-08-15 19:50:00,50,L,Non-Veg,4,10.0,High,UPI,True,FALSE,5.0,Online,24.0,26.0,True,12,3,19,30.28645833,August,Thursday,2.0
+ORD139,Little Caesars,"Jacksonville, FL",2024-08-14 18:45:00,2024-08-14 19:05:00,20,S,Vegan,1,2.5,Low,Wallet,True,FALSE,8.0,Online,6.0,14.0,True,1,1,18,28.84422111,August,Wednesday,8.0
+ORD138,Pizza Hut,"San Diego, CA",2024-08-13 20:30:00,2024-08-13 21:10:00,40,XL,Cheese Burst,5,8.0,High,Card,True,FALSE,5.0,Online,19.2,20.8,True,20,3,20,29.94845361,August,Tuesday,1.6000000000000014
+ORD137,Papa John's,"Austin, TX",2024-08-12 19:15:00,2024-08-12 19:45:00,30,L,Non-Veg,4,6.0,Medium,Cash,True,FALSE,5.0,Offline,14.4,15.6,True,12,2,19,28.18627451,August,Monday,1.1999999999999993
+ORD136,Domino's,"San Jose, CA",2024-08-11 18:00:00,2024-08-11 18:20:00,20,M,Veg,2,3.0,Low,UPI,True,TRUE,6.67,Online,7.2,12.8,True,4,1,18,30.25943396,August,Sunday,5.6000000000000005
+ORD135,Marco's Pizza,"Seattle, WA",2024-08-10 20:15:00,2024-08-10 21:00:00,45,L,Veg,4,9.0,High,Wallet,True,TRUE,5.0,Online,21.6,23.4,True,12,3,20,30.28645833,August,Saturday,1.7999999999999972
+ORD142,Papa John's,"Charlotte, NC",2024-08-17 18:30:00,2024-08-17 18:50:00,20,S,Vegan,2,2.0,Low,Card,True,TRUE,10.0,Online,4.8,15.2,True,2,1,18,28.18627451,August,Saturday,10.399999999999999
+ORD133,Pizza Hut,"Boston, MA",2024-08-08 19:45:00,2024-08-08 20:25:00,40,XL,Cheese Burst,5,7.5,High,Cash,True,FALSE,5.33,Offline,18.0,22.0,True,20,3,19,29.94845361,August,Thursday,4.0
+ORD134,Little Caesars,"Dallas, TX",2024-08-09 18:00:00,2024-08-09 18:30:00,30,M,Non-Veg,3,4.0,Medium,Card,True,FALSE,7.5,Online,9.6,20.4,True,6,2,18,28.84422111,August,Friday,10.799999999999999
+ORD659,Little Caesars,"Albuquerque, NM",2025-08-03 19:45:00,2025-08-03 20:25:00,40,XL,Stuffed Crust,5,8.0,High,Card,True,TRUE,5.0,Online,19.2,20.8,True,20,3,19,28.84422111,August,Sunday,1.6000000000000014
+ORD658,Pizza Hut,"Milwaukee, WI",2025-08-02 18:30:00,2025-08-02 19:00:00,30,S,Vegan,2,3.0,Low,UPI,True,TRUE,10.0,Online,7.2,22.8,True,2,1,18,29.94845361,August,Saturday,15.600000000000001
+ORD127,Papa John's,"Chicago, IL",2024-08-02 19:15:00,2024-08-02 19:45:00,30,L,Non-Veg,4,6.0,Medium,UPI,True,FALSE,5.0,Online,14.4,15.6,True,12,2,19,28.18627451,August,Friday,1.1999999999999993
+ORD657,Papa John's,"Baltimore, MD",2025-08-01 20:00:00,2025-08-01 20:30:00,30,M,Gluten-Free,3,5.0,Medium,Wallet,True,FALSE,6.0,Online,12.0,18.0,True,6,2,20,28.18627451,August,Friday,6.0
+ORD129,Little Caesars,"Houston, TX",2024-08-04 18:45:00,2024-08-04 19:05:00,20,S,Vegan,1,2.5,Low,Cash,True,TRUE,8.0,Offline,6.0,14.0,True,1,1,18,28.84422111,August,Sunday,8.0
+ORD130,Marco's Pizza,"Phoenix, AZ",2024-08-05 19:00:00,2024-08-05 19:50:00,50,L,Non-Veg,4,10.0,High,Card,True,FALSE,5.0,Online,24.0,26.0,True,12,3,19,30.28645833,August,Monday,2.0
+ORD131,Domino's,"Miami, FL",2024-08-06 20:00:00,2024-08-06 20:35:00,35,M,Veg,3,5.5,Medium,Wallet,True,FALSE,6.36,Online,13.2,21.8,True,6,2,20,30.25943396,August,Tuesday,8.600000000000001
+ORD132,Papa John's,"Denver, CO",2024-08-07 18:30:00,2024-08-07 18:50:00,20,S,Vegan,2,2.0,Low,UPI,True,FALSE,10.0,Online,4.8,15.2,True,2,1,18,28.18627451,August,Wednesday,10.399999999999999
+ORD128,Pizza Hut,"Los Angeles, CA",2024-08-03 20:30:00,2024-08-03 21:10:00,40,XL,Cheese Burst,5,8.0,High,Wallet,True,TRUE,5.0,Online,19.2,20.8,True,20,3,20,29.94845361,August,Saturday,1.6000000000000014
+ORD320,Little Caesars,"Jacksonville, FL",2024-09-08 18:45:00,2024-09-08 19:05:00,20,S,Vegan,1,2.5,Low,Wallet,True,TRUE,8.0,Online,6.0,14.0,True,1,1,18,28.84422111,September,Sunday,8.0
+ORD316,Marco's Pizza,"Seattle, WA",2024-09-04 20:15:00,2024-09-04 21:00:00,45,L,Veg,4,9.0,High,Wallet,True,FALSE,5.0,Online,21.6,23.4,True,12,3,20,30.28645833,September,Wednesday,1.7999999999999972
+ORD319,Pizza Hut,"San Diego, CA",2024-09-07 20:30:00,2024-09-07 21:10:00,40,XL,Cheese Burst,5,8.0,High,Hut Points,True,TRUE,5.0,Offline,19.2,20.8,True,20,3,20,29.94845361,September,Saturday,1.6000000000000014
+ORD318,Papa John's,"Austin, TX",2024-09-06 19:15:00,2024-09-06 19:45:00,30,L,Non-Veg,4,6.0,Medium,Cash,True,FALSE,5.0,Offline,14.4,15.6,True,12,2,19,28.18627451,September,Friday,1.1999999999999993
+ORD317,Domino's,"San Jose, CA",2024-09-05 18:00:00,2024-09-05 18:20:00,20,M,Veg,2,3.0,Low,Card,True,FALSE,6.67,Online,7.2,12.8,True,4,1,18,30.25943396,September,Thursday,5.6000000000000005
+ORD315,Little Caesars,"Dallas, TX",2024-09-03 18:00:00,2024-09-03 18:30:00,30,M,Non-Veg,3,4.0,Medium,Cash,True,FALSE,7.5,Offline,9.6,20.4,True,6,2,18,28.84422111,September,Tuesday,10.799999999999999
+ORD291,Little Caesars,"Houston, TX",2024-09-28 18:30:00,2024-09-28 18:50:00,20,S,Vegan,2,2.0,Low,Wallet,True,TRUE,10.0,Online,4.8,15.2,True,2,1,18,28.84422111,September,Saturday,10.399999999999999
+ORD313,Papa John's,"Denver, CO",2024-09-01 18:30:00,2024-09-01 18:50:00,20,S,Vegan,2,2.0,Low,UPI,True,TRUE,10.0,Online,4.8,15.2,True,2,1,18,28.18627451,September,Sunday,10.399999999999999
+ORD293,Domino's,"Miami, FL",2024-09-30 18:30:00,2024-09-30 18:55:00,25,L,Veg,4,5.0,High,Domino's Cash,True,FALSE,5.0,Offline,12.0,13.0,True,12,3,18,30.25943396,September,Monday,1.0
+ORD292,Marco's Pizza,"Phoenix, AZ",2024-09-29 13:00:00,2024-09-29 13:20:00,20,M,Non-Veg,3,3.0,Low,UPI,False,TRUE,6.67,Online,7.2,12.8,True,6,1,13,30.28645833,September,Sunday,5.6000000000000005
+ORD290,Papa John's,"Chicago, IL",2024-09-27 20:15:00,2024-09-27 20:40:00,25,M,Non-Veg,4,3.5,Medium,Card,True,FALSE,7.14,Online,8.4,16.6,True,8,2,20,28.18627451,September,Friday,8.200000000000001
+ORD289,Pizza Hut,"Los Angeles, CA",2024-09-26 19:45:00,2024-09-26 20:10:00,25,XL,Cheese Burst,5,4.5,Low,Cash,True,FALSE,5.56,Offline,10.8,14.2,True,20,1,19,29.94845361,September,Thursday,3.3999999999999986
+ORD288,Domino's,"New York, NY",2024-09-25 18:30:00,2024-09-25 19:00:00,30,L,Veg,4,5.5,High,Domino's Cash,True,FALSE,5.45,Offline,13.2,16.8,True,12,3,18,30.25943396,September,Wednesday,3.6000000000000014
+ORD321,Marco's Pizza,"Fort Worth, TX",2024-09-09 19:00:00,2024-09-09 19:50:00,50,L,Non-Veg,4,10.0,High,Card,True,FALSE,5.0,Online,24.0,26.0,True,12,3,19,30.28645833,September,Monday,2.0
+ORD314,Pizza Hut,"Boston, MA",2024-09-02 19:45:00,2024-09-02 20:25:00,40,XL,Cheese Burst,5,7.5,High,Hut Points,True,FALSE,5.33,Offline,18.0,22.0,True,20,3,19,29.94845361,September,Monday,4.0
+ORD322,Domino's,"Columbus, OH",2024-09-10 20:00:00,2024-09-10 20:35:00,35,M,Veg,3,5.5,Medium,Wallet,True,FALSE,6.36,Online,13.2,21.8,True,6,2,20,30.25943396,September,Tuesday,8.600000000000001
+ORD334,Pizza Hut,"Los Angeles, CA",2024-09-22 20:30:00,2024-09-22 21:10:00,40,XL,Cheese Burst,5,8.0,High,Hut Points,True,TRUE,5.0,Offline,19.2,20.8,True,20,3,20,29.94845361,September,Sunday,1.6000000000000014
+ORD324,Pizza Hut,"Indianapolis, IN",2024-09-12 19:45:00,2024-09-12 20:25:00,40,XL,Cheese Burst,5,7.5,High,Hut Points,True,FALSE,5.33,Offline,18.0,22.0,True,20,3,19,29.94845361,September,Thursday,4.0
+ORD340,Little Caesars,"Houston, TX",2024-09-28 18:45:00,2024-09-28 19:05:00,20,S,Vegan,1,2.5,Low,Cash,True,TRUE,8.0,Offline,6.0,14.0,True,1,1,18,28.84422111,September,Saturday,8.0
+ORD339,Pizza Hut,"Los Angeles, CA",2024-09-27 20:30:00,2024-09-27 21:10:00,40,XL,Cheese Burst,5,8.0,High,Hut Points,True,FALSE,5.0,Offline,19.2,20.8,True,20,3,20,29.94845361,September,Friday,1.6000000000000014
+ORD338,Papa John's,"Chicago, IL",2024-09-26 19:15:00,2024-09-26 19:45:00,30,L,Non-Veg,4,6.0,Medium,UPI,True,FALSE,5.0,Online,14.4,15.6,True,12,2,19,28.18627451,September,Thursday,1.1999999999999993
+ORD337,Domino's,"Miami, FL",2024-09-25 20:00:00,2024-09-25 20:20:00,20,M,Veg,2,3.0,Low,Card,True,FALSE,6.67,Online,7.2,12.8,True,4,1,20,30.25943396,September,Wednesday,5.6000000000000005
+ORD336,Marco's Pizza,"Phoenix, AZ",2024-09-24 19:00:00,2024-09-24 19:50:00,50,L,Non-Veg,4,10.0,High,Card,True,FALSE,5.0,Online,24.0,26.0,True,12,3,19,30.28645833,September,Tuesday,2.0
+ORD335,Little Caesars,"Houston, TX",2024-09-23 18:45:00,2024-09-23 19:05:00,20,S,Vegan,1,2.5,Low,Cash,True,FALSE,8.0,Offline,6.0,14.0,True,1,1,18,28.84422111,September,Monday,8.0
+ORD287,Marco's Pizza,"Seattle, WA",2024-09-24 13:15:00,2024-09-24 13:45:00,30,M,Non-Veg,3,6.0,High,UPI,False,FALSE,5.0,Online,14.4,15.6,True,6,3,13,30.28645833,September,Tuesday,1.1999999999999993
+ORD333,Papa John's,"Chicago, IL",2024-09-21 19:15:00,2024-09-21 19:45:00,30,L,Non-Veg,4,6.0,Medium,UPI,True,TRUE,5.0,Online,14.4,15.6,True,12,2,19,28.18627451,September,Saturday,1.1999999999999993
+ORD332,Domino's,"New York, NY",2024-09-20 18:00:00,2024-09-20 18:20:00,20,M,Veg,2,3.0,Low,Domino's Cash,True,FALSE,6.67,Offline,7.2,12.8,True,4,1,18,30.25943396,September,Friday,5.6000000000000005
+ORD331,Marco's Pizza,"Boston, MA",2024-09-19 19:00:00,2024-09-19 19:50:00,50,L,Non-Veg,4,10.0,High,Card,True,FALSE,5.0,Online,24.0,26.0,True,12,3,19,30.28645833,September,Thursday,2.0
+ORD330,Little Caesars,"Baltimore, MD",2024-09-18 18:45:00,2024-09-18 19:05:00,20,S,Vegan,1,2.5,Low,Wallet,True,FALSE,8.0,Online,6.0,14.0,True,1,1,18,28.84422111,September,Wednesday,8.0
+ORD329,Pizza Hut,"Memphis, TN",2024-09-17 20:30:00,2024-09-17 21:10:00,40,XL,Cheese Burst,5,8.0,High,Hut Points,True,FALSE,5.0,Offline,19.2,20.8,True,20,3,20,29.94845361,September,Tuesday,1.6000000000000014
+ORD328,Papa John's,"El Paso, TX",2024-09-16 19:15:00,2024-09-16 19:45:00,30,L,Non-Veg,4,6.0,Medium,Cash,True,FALSE,5.0,Offline,14.4,15.6,True,12,2,19,28.18627451,September,Monday,1.1999999999999993
+ORD326,Marco's Pizza,"Charlotte, NC",2024-09-14 20:15:00,2024-09-14 21:00:00,45,L,Veg,4,9.0,High,Wallet,True,TRUE,5.0,Online,21.6,23.4,True,12,3,20,30.28645833,September,Saturday,1.7999999999999972
+ORD325,Little Caesars,"San Francisco, CA",2024-09-13 18:00:00,2024-09-13 18:30:00,30,M,Non-Veg,3,4.0,Medium,Cash,True,FALSE,7.5,Offline,9.6,20.4,True,6,2,18,28.84422111,September,Friday,10.799999999999999
+ORD323,Papa John's,"Charlotte, NC",2024-09-11 18:30:00,2024-09-11 18:50:00,20,S,Vegan,2,2.0,Low,UPI,True,FALSE,10.0,Online,4.8,15.2,True,2,1,18,28.18627451,September,Wednesday,10.399999999999999
+ORD286,Little Caesars,"Dallas, TX",2024-09-23 18:00:00,2024-09-23 18:20:00,20,M,Non-Veg,3,3.0,Medium,Card,True,FALSE,6.67,Online,7.2,12.8,True,6,2,18,28.84422111,September,Monday,5.6000000000000005
+ORD274,Pizza Hut,"Dallas, TX",2024-09-17 19:45:00,2024-09-17 20:25:00,40,XL,Cheese Burst,5,7.5,High,UPI,True,FALSE,5.33,Online,18.0,22.0,True,20,3,19,29.94845361,September,Tuesday,4.0
+ORD284,Pizza Hut,"Denver, CO",2024-09-21 20:15:00,2024-09-21 20:40:00,25,XL,Cheese Burst,5,5.0,Low,UPI,True,TRUE,5.0,Online,12.0,13.0,True,20,1,20,29.94845361,September,Saturday,1.0
+ORD262,Domino's,"Denver, CO",2024-09-15 20:00:00,2024-09-15 20:25:00,25,L,Veg,4,5.0,High,Card,True,TRUE,5.0,Online,12.0,13.0,True,12,3,20,30.25943396,September,Sunday,1.0
+ORD261,Domino's,"Miami, FL",2024-09-14 19:00:00,2024-09-14 19:20:00,20,M,Non-Veg,3,3.0,Medium,Cash,True,TRUE,6.67,Offline,7.2,12.8,True,6,2,19,30.25943396,September,Saturday,5.6000000000000005
+ORD260,Domino's,"Chicago, IL",2024-09-13 18:45:00,2024-09-13 19:10:00,25,XL,Cheese Burst,5,4.5,High,UPI,True,FALSE,5.56,Online,10.8,14.2,True,20,3,18,30.25943396,September,Friday,3.3999999999999986
+ORD259,Domino's,"Seattle, WA",2024-09-12 20:30:00,2024-09-12 20:50:00,20,S,Vegan,1,2.5,Low,Wallet,True,FALSE,8.0,Online,6.0,14.0,True,1,1,20,30.25943396,September,Thursday,8.0
+ORD258,Domino's,"Austin, TX",2024-09-11 19:15:00,2024-09-11 19:35:00,20,M,Non-Veg,2,3.5,Medium,Card,True,FALSE,5.71,Online,8.4,11.6,True,4,2,19,30.25943396,September,Wednesday,3.1999999999999993
+ORD257,Domino's,"San Francisco, CA",2024-09-10 18:00:00,2024-09-10 18:25:00,25,L,Veg,3,5.0,High,Cash,True,FALSE,5.0,Offline,12.0,13.0,True,9,3,18,30.25943396,September,Tuesday,1.0
+ORD256,Little Caesars,"Boston, MA",2024-09-09 18:30:00,2024-09-09 18:50:00,20,M,Non-Veg,3,3.5,Low,Wallet,True,FALSE,5.71,Online,8.4,11.6,True,6,1,18,28.84422111,September,Monday,3.1999999999999993
+ORD255,Papa John's,"Denver, CO",2024-09-08 20:15:00,2024-09-08 20:40:00,25,S,Vegan,2,2.5,Medium,Cash,True,TRUE,10.0,Offline,6.0,19.0,True,2,2,20,28.18627451,September,Sunday,13.0
+ORD254,Domino's,"Miami, FL",2024-09-07 18:30:00,2024-09-07 18:55:00,25,L,Veg,4,5.0,High,Card,True,TRUE,5.0,Online,12.0,13.0,True,12,3,18,30.25943396,September,Saturday,1.0
+ORD253,Marco's Pizza,"Chicago, IL",2024-09-06 13:00:00,2024-09-06 13:20:00,20,M,Non-Veg,3,3.5,Medium,Wallet,False,FALSE,5.71,Online,8.4,11.6,True,6,2,13,30.28645833,September,Friday,3.1999999999999993
+ORD252,Pizza Hut,"Los Angeles, CA",2024-09-05 19:45:00,2024-09-05 20:10:00,25,XL,Cheese Burst,5,4.5,Low,Cash,True,FALSE,5.56,Offline,10.8,14.2,True,20,1,19,29.94845361,September,Thursday,3.3999999999999986
+ORD251,Little Caesars,"Dallas, TX",2024-09-04 18:30:00,2024-09-04 18:50:00,20,M,Non-Veg,3,3.0,High,UPI,True,FALSE,6.67,Online,7.2,12.8,True,6,3,18,28.84422111,September,Wednesday,5.6000000000000005
+ORD250,Papa John's,"Boston, MA",2024-09-03 20:15:00,2024-09-03 20:40:00,25,S,Vegan,2,2.0,High,Wallet,True,FALSE,12.5,Online,4.8,20.2,True,2,3,20,28.18627451,September,Tuesday,15.399999999999999
+ORD249,Domino's,"Denver, CO",2024-09-02 18:30:00,2024-09-02 18:50:00,20,L,Veg,4,4.5,Medium,Cash,True,FALSE,4.44,Offline,10.8,9.2,False,12,2,18,30.25943396,September,Monday,-1.6000000000000014
+ORD248,Marco's Pizza,"Seattle, WA",2024-09-01 13:00:00,2024-09-01 13:20:00,20,M,Non-Veg,3,3.5,Low,UPI,False,TRUE,5.71,Online,8.4,11.6,True,6,1,13,30.28645833,September,Sunday,3.1999999999999993
+ORD263,Domino's,"Boston, MA",2024-09-16 18:30:00,2024-09-16 18:50:00,20,S,Vegan,2,2.0,Low,Wallet,True,FALSE,10.0,Online,4.8,15.2,True,2,1,18,30.25943396,September,Monday,10.399999999999999
+ORD264,Domino's,"Dallas, TX",2024-09-17 19:45:00,2024-09-17 20:10:00,25,XL,Cheese Burst,5,4.5,Medium,UPI,True,FALSE,5.56,Online,10.8,14.2,True,20,2,19,30.25943396,September,Tuesday,3.3999999999999986
+ORD265,Domino's,"Los Angeles, CA",2024-09-18 18:00:00,2024-09-18 18:20:00,20,M,Non-Veg,3,3.5,High,Cash,True,FALSE,5.71,Offline,8.4,11.6,True,6,3,18,30.25943396,September,Wednesday,3.1999999999999993
+ORD266,Domino's,"New York, NY",2024-09-19 20:15:00,2024-09-19 20:40:00,25,L,Veg,4,5.0,High,Card,True,FALSE,5.0,Online,12.0,13.0,True,12,3,20,30.25943396,September,Thursday,1.0
+ORD283,Domino's,"Miami, FL",2024-09-20 18:45:00,2024-09-20 19:15:00,30,L,Veg,4,6.0,Medium,Domino's Cash,True,FALSE,5.0,Offline,14.4,15.6,True,12,2,18,30.25943396,September,Friday,1.1999999999999993
+ORD282,Marco's Pizza,"Phoenix, AZ",2024-09-19 13:00:00,2024-09-19 13:20:00,20,M,Non-Veg,3,3.5,Low,Card,False,FALSE,5.71,Online,8.4,11.6,True,6,1,13,30.28645833,September,Thursday,3.1999999999999993
+ORD281,Little Caesars,"Houston, TX",2024-09-18 18:30:00,2024-09-18 19:05:00,35,S,Vegan,2,7.5,High,Wallet,True,FALSE,4.67,Online,18.0,17.0,False,2,3,18,28.84422111,September,Wednesday,-1.0
+ORD280,Papa John's,"Chicago, IL",2024-09-17 19:15:00,2024-09-17 19:35:00,20,M,Non-Veg,4,4.0,Low,UPI,True,FALSE,5.0,Online,9.6,10.4,True,8,1,19,28.18627451,September,Tuesday,0.8000000000000007
+ORD279,Pizza Hut,"Los Angeles, CA",2024-09-16 20:00:00,2024-09-16 20:30:00,30,XL,Cheese Burst,5,6.5,Medium,Card,True,FALSE,4.62,Online,15.6,14.4,False,20,2,20,29.94845361,September,Monday,-1.1999999999999993
+ORD278,Domino's,"New York, NY",2024-09-15 18:45:00,2024-09-15 19:10:00,25,L,Veg,3,5.0,High,Domino's Cash,True,TRUE,5.0,Offline,12.0,13.0,True,9,3,18,30.25943396,September,Sunday,1.0
+ORD276,Marco's Pizza,"New York, NY",2024-09-19 20:15:00,2024-09-19 21:00:00,45,L,Veg,4,9.0,High,Card,True,FALSE,5.0,Online,21.6,23.4,True,12,3,20,30.28645833,September,Thursday,1.7999999999999972
+ORD285,Papa John's,"Boston, MA",2024-09-22 19:30:00,2024-09-22 19:55:00,25,S,Vegan,2,4.0,High,Wallet,True,TRUE,6.25,Online,9.6,15.4,True,2,3,19,28.18627451,September,Sunday,5.800000000000001
+ORD275,Little Caesars,"Los Angeles, CA",2024-09-18 18:00:00,2024-09-18 18:30:00,30,M,Non-Veg,3,4.0,Medium,Cash,True,FALSE,7.5,Offline,9.6,20.4,True,6,2,18,28.84422111,September,Wednesday,10.799999999999999
+ORD273,Papa John's,"Boston, MA",2024-09-16 18:30:00,2024-09-16 18:50:00,20,S,Vegan,2,2.0,Low,Wallet,True,FALSE,10.0,Online,4.8,15.2,True,2,1,18,28.18627451,September,Monday,10.399999999999999
+ORD272,Domino's,"Denver, CO",2024-09-15 20:00:00,2024-09-15 20:35:00,35,M,Veg,3,5.5,Medium,Card,True,TRUE,6.36,Online,13.2,21.8,True,6,2,20,30.25943396,September,Sunday,8.600000000000001
+ORD271,Marco's Pizza,"Miami, FL",2024-09-14 19:00:00,2024-09-14 19:50:00,50,L,Non-Veg,4,10.0,High,Cash,True,TRUE,5.0,Offline,24.0,26.0,True,12,3,19,30.28645833,September,Saturday,2.0
+ORD270,Little Caesars,"Chicago, IL",2024-09-13 18:45:00,2024-09-13 19:05:00,20,S,Vegan,1,2.5,Low,UPI,True,FALSE,8.0,Online,6.0,14.0,True,1,1,18,28.84422111,September,Friday,8.0
+ORD269,Pizza Hut,"Seattle, WA",2024-09-12 20:30:00,2024-09-12 21:10:00,40,XL,Cheese Burst,5,8.0,High,Wallet,True,FALSE,5.0,Online,19.2,20.8,True,20,3,20,29.94845361,September,Thursday,1.6000000000000014
+ORD268,Papa John's,"Austin, TX",2024-09-11 19:15:00,2024-09-11 19:45:00,30,L,Non-Veg,4,6.0,Medium,Card,True,FALSE,5.0,Online,14.4,15.6,True,12,2,19,28.18627451,September,Wednesday,1.1999999999999993
+ORD267,Domino's,"San Jose, CA",2024-09-10 18:00:00,2024-09-10 18:20:00,20,M,Veg,2,3.0,Low,Cash,True,FALSE,6.67,Offline,7.2,12.8,True,4,1,18,30.25943396,September,Tuesday,5.6000000000000005
+ORD341,Marco's Pizza,"Phoenix, AZ",2024-09-29 19:00:00,2024-09-29 19:50:00,50,L,Non-Veg,4,10.0,High,Card,True,TRUE,5.0,Online,24.0,26.0,True,12,3,19,30.28645833,September,Sunday,2.0
+ORD342,Domino's,"Miami, FL",2024-09-30 20:00:00,2024-09-30 20:35:00,35,M,Veg,3,5.5,Medium,Wallet,True,FALSE,6.36,Online,13.2,21.8,True,6,2,20,30.25943396,September,Monday,8.600000000000001
+ORD327,Domino's,"Detroit, MI",2024-09-15 18:00:00,2024-09-15 18:20:00,20,M,Veg,2,3.0,Low,Card,True,TRUE,6.67,Online,7.2,12.8,True,4,1,18,30.25943396,September,Sunday,5.6000000000000005
+ORD714,Little Caesars,"Louisville, KY",2025-09-27 19:15:00,2025-09-27 19:45:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,TRUE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,September,Saturday,1.1999999999999993
+ORD690,Marco's Pizza,"Milwaukee, WI",2025-09-03 18:15:00,2025-09-03 18:45:00,30,M,Thai Chicken,3,4.0,Medium,Card,True,FALSE,7.5,Online,9.6,20.4,True,6,2,18,30.28645833,September,Wednesday,10.799999999999999
+ORD691,Domino's,"Albuquerque, NM",2025-09-04 19:30:00,2025-09-04 20:00:00,30,L,Non-Veg,4,6.0,Medium,Cash,True,FALSE,5.0,Offline,14.4,15.6,True,12,2,19,30.25943396,September,Thursday,1.1999999999999993
+ORD692,Pizza Hut,"Tucson, AZ",2025-09-05 20:45:00,2025-09-05 21:15:00,30,M,Veg,2,4.0,Low,Wallet,True,FALSE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,September,Friday,10.799999999999999
+ORD693,Papa John's,"Fresno, CA",2025-09-06 18:00:00,2025-09-06 18:30:00,30,M,Gluten-Free,3,5.0,Medium,UPI,True,TRUE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,September,Saturday,6.0
+ORD694,Little Caesars,"Sacramento, CA",2025-09-07 19:15:00,2025-09-07 19:55:00,40,XL,Cheese Burst,5,7.0,High,Card,True,TRUE,5.71,Online,16.8,23.2,True,20,3,19,28.84422111,September,Sunday,6.399999999999999
+ORD695,Marco's Pizza,"Kansas City, MO",2025-09-08 20:30:00,2025-09-08 21:00:00,30,M,Thai Chicken,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,September,Monday,8.399999999999999
+ORD696,Domino's,"Mesa, AZ",2025-09-09 18:45:00,2025-09-09 19:15:00,30,L,Sicilian,4,5.5,Medium,UPI,True,FALSE,5.45,Online,13.2,16.8,True,12,2,18,30.25943396,September,Tuesday,3.6000000000000014
+ORD697,Pizza Hut,"Atlanta, GA",2025-09-10 19:00:00,2025-09-10 19:30:00,30,M,Veg,2,4.0,Low,Wallet,True,FALSE,7.5,Online,9.6,20.4,True,4,1,19,29.94845361,September,Wednesday,10.799999999999999
+ORD698,Papa John's,"Omaha, NE",2025-09-11 20:15:00,2025-09-11 20:45:00,30,M,Gluten-Free,3,5.0,Medium,UPI,True,FALSE,6.0,Online,12.0,18.0,True,6,2,20,28.18627451,September,Thursday,6.0
+ORD703,Papa John's,"Omaha, NE",2025-09-16 20:30:00,2025-09-16 21:00:00,30,M,Gluten-Free,3,5.0,Medium,Card,True,FALSE,6.0,Online,12.0,18.0,True,6,2,20,28.18627451,September,Tuesday,6.0
+ORD700,Marco's Pizza,"Milwaukee, WI",2025-09-13 18:45:00,2025-09-13 19:15:00,30,M,Thai Chicken,3,4.5,Medium,Cash,True,TRUE,6.67,Offline,10.8,19.2,True,6,2,18,30.28645833,September,Saturday,8.399999999999999
+ORD717,Pizza Hut,"Atlanta, GA",2025-09-30 20:15:00,2025-09-30 20:45:00,30,M,Veg,2,4.0,Low,Wallet,True,FALSE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,September,Tuesday,10.799999999999999
+ORD716,Domino's,"Albuquerque, NM",2025-09-29 19:00:00,2025-09-29 19:30:00,30,L,Sicilian,4,5.5,Medium,UPI,True,FALSE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,September,Monday,3.6000000000000014
+ORD715,Marco's Pizza,"Milwaukee, WI",2025-09-28 20:30:00,2025-09-28 21:00:00,30,M,Thai Chicken,3,4.5,Medium,Cash,True,TRUE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,September,Sunday,8.399999999999999
+ORD701,Domino's,"Albuquerque, NM",2025-09-14 20:00:00,2025-09-14 20:30:00,30,L,Sicilian,4,5.5,Medium,UPI,True,TRUE,5.45,Online,13.2,16.8,True,12,2,20,30.25943396,September,Sunday,3.6000000000000014
+ORD713,Papa John's,"Omaha, NE",2025-09-26 18:00:00,2025-09-26 18:30:00,30,M,Gluten-Free,3,5.0,Medium,Card,True,FALSE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,September,Friday,6.0
+ORD712,Pizza Hut,"Atlanta, GA",2025-09-25 20:45:00,2025-09-25 21:15:00,30,M,Veg,2,4.0,Low,Wallet,True,FALSE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,September,Thursday,10.799999999999999
+ORD711,Domino's,"Albuquerque, NM",2025-09-24 19:30:00,2025-09-24 20:00:00,30,L,Sicilian,4,5.5,Medium,UPI,True,FALSE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,September,Wednesday,3.6000000000000014
+ORD710,Marco's Pizza,"Milwaukee, WI",2025-09-23 18:15:00,2025-09-23 18:45:00,30,M,Thai Chicken,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,18,30.28645833,September,Tuesday,8.399999999999999
+ORD709,Little Caesars,"Louisville, KY",2025-09-22 19:00:00,2025-09-22 19:30:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,September,Monday,1.1999999999999993
+ORD708,Papa John's,"Omaha, NE",2025-09-21 20:45:00,2025-09-21 21:15:00,30,M,Gluten-Free,3,5.0,Medium,Card,True,TRUE,6.0,Online,12.0,18.0,True,6,2,20,28.18627451,September,Sunday,6.0
+ORD707,Pizza Hut,"Atlanta, GA",2025-09-20 19:30:00,2025-09-20 20:00:00,30,M,Veg,2,4.0,Low,Wallet,True,TRUE,7.5,Online,9.6,20.4,True,4,1,19,29.94845361,September,Saturday,10.799999999999999
+ORD706,Domino's,"Albuquerque, NM",2025-09-19 20:15:00,2025-09-19 20:45:00,30,L,Sicilian,4,5.5,Medium,UPI,True,FALSE,5.45,Online,13.2,16.8,True,12,2,20,30.25943396,September,Friday,3.6000000000000014
+ORD705,Marco's Pizza,"Milwaukee, WI",2025-09-18 18:00:00,2025-09-18 18:30:00,30,M,Thai Chicken,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,18,30.28645833,September,Thursday,8.399999999999999
+ORD704,Little Caesars,"Louisville, KY",2025-09-17 19:45:00,2025-09-17 20:15:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,September,Wednesday,1.1999999999999993
+ORD689,Little Caesars,"Louisville, KY",2025-09-02 20:00:00,2025-09-02 20:40:00,40,XL,Cheese Burst,5,8.0,High,UPI,True,FALSE,5.0,Online,19.2,20.8,True,20,3,20,28.84422111,September,Tuesday,1.6000000000000014
+ORD688,Papa John's,"Las Vegas, NV",2025-09-01 19:45:00,2025-09-01 20:15:00,30,M,Gluten-Free,3,5.0,Medium,Card,True,FALSE,6.0,Online,12.0,18.0,True,6,2,19,28.18627451,September,Monday,6.0
+ORD699,Little Caesars,"Louisville, KY",2025-09-12 19:30:00,2025-09-12 20:00:00,30,XL,Cheese Burst,5,6.0,High,Card,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,September,Friday,1.1999999999999993
+ORD702,Pizza Hut,"Atlanta, GA",2025-09-15 19:15:00,2025-09-15 19:45:00,30,M,Veg,2,4.0,Low,Wallet,True,FALSE,7.5,Online,9.6,20.4,True,4,1,19,29.94845361,September,Monday,10.799999999999999
+ORD295,Papa John's,"Boston, MA",2024-10-02 20:15:00,2024-10-02 20:40:00,25,S,Vegan,2,2.5,Medium,Wallet,True,FALSE,10.0,Online,6.0,19.0,True,2,2,20,28.18627451,October,Wednesday,13.0
+ORD296,Little Caesars,"Dallas, TX",2024-10-03 18:30:00,2024-10-03 18:50:00,20,M,Non-Veg,3,3.5,Low,UPI,True,FALSE,5.71,Online,8.4,11.6,True,6,1,18,28.84422111,October,Thursday,3.1999999999999993
+ORD297,Marco's Pizza,"Seattle, WA",2024-10-04 13:00:00,2024-10-04 13:20:00,20,M,Non-Veg,3,3.5,Low,Card,False,FALSE,5.71,Online,8.4,11.6,True,6,1,13,30.28645833,October,Friday,3.1999999999999993
+ORD298,Domino's,"New York, NY",2024-10-05 18:30:00,2024-10-05 18:55:00,25,L,Veg,4,5.0,High,Domino's Cash,True,TRUE,5.0,Offline,12.0,13.0,True,12,3,18,30.25943396,October,Saturday,1.0
+ORD299,Pizza Hut,"Los Angeles, CA",2024-10-06 19:45:00,2024-10-06 20:10:00,25,XL,Cheese Burst,5,4.5,Low,Cash,True,TRUE,5.56,Offline,10.8,14.2,True,20,1,19,29.94845361,October,Sunday,3.3999999999999986
+ORD300,Papa John's,"Chicago, IL",2024-10-07 20:15:00,2024-10-07 20:40:00,25,M,Non-Veg,4,3.5,Medium,Card,True,FALSE,7.14,Online,8.4,16.6,True,8,2,20,28.18627451,October,Monday,8.200000000000001
+ORD301,Little Caesars,"Houston, TX",2024-10-08 18:30:00,2024-10-08 18:50:00,20,S,Vegan,2,2.0,Low,Wallet,True,FALSE,10.0,Online,4.8,15.2,True,2,1,18,28.84422111,October,Tuesday,10.399999999999999
+ORD302,Marco's Pizza,"Phoenix, AZ",2024-10-09 13:00:00,2024-10-09 13:20:00,20,M,Non-Veg,3,3.0,Low,UPI,False,FALSE,6.67,Online,7.2,12.8,True,6,1,13,30.28645833,October,Wednesday,5.6000000000000005
+ORD303,Domino's,"Miami, FL",2024-10-10 18:30:00,2024-10-10 18:55:00,25,L,Veg,4,5.0,High,Domino's Cash,True,FALSE,5.0,Offline,12.0,13.0,True,12,3,18,30.25943396,October,Thursday,1.0
+ORD304,Pizza Hut,"Denver, CO",2024-10-11 19:45:00,2024-10-11 20:10:00,25,XL,Cheese Burst,5,4.5,Low,Card,True,FALSE,5.56,Online,10.8,14.2,True,20,1,19,29.94845361,October,Friday,3.3999999999999986
+ORD294,Pizza Hut,"Denver, CO",2024-10-01 19:45:00,2024-10-01 20:10:00,25,XL,Cheese Burst,5,4.0,High,Card,True,FALSE,6.25,Online,9.6,15.4,True,20,3,19,29.94845361,October,Tuesday,5.800000000000001
+ORD305,Papa John's,"Boston, MA",2024-10-12 20:15:00,2024-10-12 20:40:00,25,S,Vegan,2,2.5,Medium,Wallet,True,TRUE,10.0,Online,6.0,19.0,True,2,2,20,28.18627451,October,Saturday,13.0
+ORD371,Little Caesars,"Dallas, TX",2024-10-29 18:00:00,2024-10-29 18:30:00,30,M,Non-Veg,3,4.0,Medium,Card,True,FALSE,7.5,Online,9.6,20.4,True,6,2,18,28.84422111,October,Tuesday,10.799999999999999
+ORD370,Pizza Hut,"Boston, MA",2024-10-28 19:45:00,2024-10-28 20:25:00,40,XL,Cheese Burst,5,7.5,High,Hut Points,True,FALSE,5.33,Offline,18.0,22.0,True,20,3,19,29.94845361,October,Monday,4.0
+ORD369,Papa John's,"Denver, CO",2024-10-27 18:30:00,2024-10-27 18:50:00,20,S,Vegan,2,2.0,Low,UPI,True,TRUE,10.0,Online,4.8,15.2,True,2,1,18,28.18627451,October,Sunday,10.399999999999999
+ORD368,Domino's,"Miami, FL",2024-10-26 20:00:00,2024-10-26 20:35:00,35,M,Veg,3,5.5,Medium,Wallet,True,TRUE,6.36,Online,13.2,21.8,True,6,2,20,30.25943396,October,Saturday,8.600000000000001
+ORD367,Marco's Pizza,"Phoenix, AZ",2024-10-25 19:00:00,2024-10-25 19:50:00,50,L,Non-Veg,4,10.0,High,Card,True,FALSE,5.0,Online,24.0,26.0,True,12,3,19,30.28645833,October,Friday,2.0
+ORD366,Little Caesars,"Houston, TX",2024-10-24 18:45:00,2024-10-24 19:05:00,20,S,Vegan,1,2.5,Low,Cash,True,FALSE,8.0,Offline,6.0,14.0,True,1,1,18,28.84422111,October,Thursday,8.0
+ORD730,Pizza Hut,"Atlanta, GA",2025-10-13 20:30:00,2025-10-13 21:00:00,30,M,Veg,2,4.0,Low,Wallet,True,FALSE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,October,Monday,10.799999999999999
+ORD731,Papa John's,"Omaha, NE",2025-10-14 18:45:00,2025-10-14 19:15:00,30,M,Gluten-Free,3,5.0,Medium,Card,True,FALSE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,October,Tuesday,6.0
+ORD732,Little Caesars,"Louisville, KY",2025-10-15 19:00:00,2025-10-15 19:30:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,October,Wednesday,1.1999999999999993
+ORD733,Marco's Pizza,"Milwaukee, WI",2025-10-16 20:15:00,2025-10-16 20:45:00,30,M,Thai Chicken,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,October,Thursday,8.399999999999999
+ORD306,Little Caesars,"Dallas, TX",2024-10-13 18:30:00,2024-10-13 18:50:00,20,M,Non-Veg,3,3.5,Low,UPI,True,TRUE,5.71,Online,8.4,11.6,True,6,1,18,28.84422111,October,Sunday,3.1999999999999993
+ORD729,Domino's,"Albuquerque, NM",2025-10-12 19:15:00,2025-10-12 19:45:00,30,L,Sicilian,4,5.5,Medium,UPI,True,TRUE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,October,Sunday,3.6000000000000014
+ORD728,Marco's Pizza,"Milwaukee, WI",2025-10-11 18:00:00,2025-10-11 18:30:00,30,M,Thai Chicken,3,4.5,Medium,Cash,True,TRUE,6.67,Offline,10.8,19.2,True,6,2,18,30.28645833,October,Saturday,8.399999999999999
+ORD727,Little Caesars,"Louisville, KY",2025-10-10 19:45:00,2025-10-10 20:15:00,30,XL,Cheese Burst,5,6.0,High,Card,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,October,Friday,1.1999999999999993
+ORD344,Pizza Hut,"Boston, MA",2024-10-02 19:45:00,2024-10-02 20:25:00,40,XL,Cheese Burst,5,7.5,High,Hut Points,True,FALSE,5.33,Offline,18.0,22.0,True,20,3,19,29.94845361,October,Wednesday,4.0
+ORD345,Little Caesars,"Dallas, TX",2024-10-03 18:00:00,2024-10-03 18:30:00,30,M,Non-Veg,3,4.0,Medium,Cash,True,FALSE,7.5,Offline,9.6,20.4,True,6,2,18,28.84422111,October,Thursday,10.799999999999999
+ORD346,Marco's Pizza,"Seattle, WA",2024-10-04 20:15:00,2024-10-04 21:00:00,45,L,Veg,4,9.0,High,Wallet,True,FALSE,5.0,Online,21.6,23.4,True,12,3,20,30.28645833,October,Friday,1.7999999999999972
+ORD347,Domino's,"San Jose, CA",2024-10-05 18:00:00,2024-10-05 18:20:00,20,M,Veg,2,3.0,Low,Card,True,TRUE,6.67,Online,7.2,12.8,True,4,1,18,30.25943396,October,Saturday,5.6000000000000005
+ORD348,Papa John's,"Austin, TX",2024-10-06 19:15:00,2024-10-06 19:45:00,30,L,Non-Veg,4,6.0,Medium,Cash,True,TRUE,5.0,Offline,14.4,15.6,True,12,2,19,28.18627451,October,Sunday,1.1999999999999993
+ORD349,Pizza Hut,"San Diego, CA",2024-10-07 20:30:00,2024-10-07 21:10:00,40,XL,Cheese Burst,5,8.0,High,Hut Points,True,FALSE,5.0,Offline,19.2,20.8,True,20,3,20,29.94845361,October,Monday,1.6000000000000014
+ORD350,Little Caesars,"Jacksonville, FL",2024-10-08 18:45:00,2024-10-08 19:05:00,20,S,Vegan,1,2.5,Low,Wallet,True,FALSE,8.0,Online,6.0,14.0,True,1,1,18,28.84422111,October,Tuesday,8.0
+ORD351,Marco's Pizza,"Fort Worth, TX",2024-10-09 19:00:00,2024-10-09 19:50:00,50,L,Non-Veg,4,10.0,High,Card,True,FALSE,5.0,Online,24.0,26.0,True,12,3,19,30.28645833,October,Wednesday,2.0
+ORD352,Domino's,"Columbus, OH",2024-10-10 20:00:00,2024-10-10 20:35:00,35,M,Veg,3,5.5,Medium,Wallet,True,FALSE,6.36,Online,13.2,21.8,True,6,2,20,30.25943396,October,Thursday,8.600000000000001
+ORD365,Pizza Hut,"Los Angeles, CA",2024-10-23 20:30:00,2024-10-23 21:10:00,40,XL,Cheese Burst,5,8.0,High,Hut Points,True,FALSE,5.0,Offline,19.2,20.8,True,20,3,20,29.94845361,October,Wednesday,1.6000000000000014
+ORD353,Papa John's,"Charlotte, NC",2024-10-11 18:30:00,2024-10-11 18:50:00,20,S,Vegan,2,2.0,Low,UPI,True,FALSE,10.0,Online,4.8,15.2,True,2,1,18,28.18627451,October,Friday,10.399999999999999
+ORD354,Pizza Hut,"Indianapolis, IN",2024-10-12 19:45:00,2024-10-12 20:25:00,40,XL,Cheese Burst,5,7.5,High,Hut Points,True,TRUE,5.33,Offline,18.0,22.0,True,20,3,19,29.94845361,October,Saturday,4.0
+ORD355,Little Caesars,"San Francisco, CA",2024-10-13 18:00:00,2024-10-13 18:30:00,30,M,Non-Veg,3,4.0,Medium,Cash,True,TRUE,7.5,Offline,9.6,20.4,True,6,2,18,28.84422111,October,Sunday,10.799999999999999
+ORD356,Marco's Pizza,"Charlotte, NC",2024-10-14 20:15:00,2024-10-14 21:00:00,45,L,Veg,4,9.0,High,Wallet,True,FALSE,5.0,Online,21.6,23.4,True,12,3,20,30.28645833,October,Monday,1.7999999999999972
+ORD718,Papa John's,"Omaha, NE",2025-10-01 18:30:00,2025-10-01 19:00:00,30,M,Gluten-Free,3,5.0,Medium,Card,True,FALSE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,October,Wednesday,6.0
+ORD719,Little Caesars,"Louisville, KY",2025-10-02 19:45:00,2025-10-02 20:15:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,October,Thursday,1.1999999999999993
+ORD720,Marco's Pizza,"Milwaukee, WI",2025-10-03 18:00:00,2025-10-03 18:30:00,30,M,Thai Chicken,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,18,30.28645833,October,Friday,8.399999999999999
+ORD721,Domino's,"Albuquerque, NM",2025-10-04 19:15:00,2025-10-04 19:45:00,30,L,Sicilian,4,5.5,Medium,UPI,True,TRUE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,October,Saturday,3.6000000000000014
+ORD722,Pizza Hut,"Atlanta, GA",2025-10-05 20:30:00,2025-10-05 21:00:00,30,M,Veg,2,4.0,Low,Wallet,True,TRUE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,October,Sunday,10.799999999999999
+ORD723,Papa John's,"Omaha, NE",2025-10-06 18:45:00,2025-10-06 19:15:00,30,M,Gluten-Free,3,5.0,Medium,Card,True,FALSE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,October,Monday,6.0
+ORD724,Little Caesars,"Louisville, KY",2025-10-07 19:00:00,2025-10-07 19:30:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,October,Tuesday,1.1999999999999993
+ORD725,Marco's Pizza,"Milwaukee, WI",2025-10-08 20:15:00,2025-10-08 20:45:00,30,M,Thai Chicken,3,4.5,Medium,UPI,True,FALSE,6.67,Online,10.8,19.2,True,6,2,20,30.28645833,October,Wednesday,8.399999999999999
+ORD726,Papa John's,"Omaha, NE",2025-10-09 20:30:00,2025-10-09 21:00:00,30,M,Gluten-Free,3,5.0,Medium,UPI,True,FALSE,6.0,Online,12.0,18.0,True,6,2,20,28.18627451,October,Thursday,6.0
+ORD734,Domino's,"Albuquerque, NM",2025-10-17 19:30:00,2025-10-17 20:00:00,30,L,Sicilian,4,5.5,Medium,UPI,True,FALSE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,October,Friday,3.6000000000000014
+ORD735,Pizza Hut,"Atlanta, GA",2025-10-18 20:45:00,2025-10-18 21:15:00,30,M,Veg,2,4.0,Low,Wallet,True,TRUE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,October,Saturday,10.799999999999999
+ORD736,Papa John's,"Omaha, NE",2025-10-19 18:00:00,2025-10-19 18:30:00,30,M,Gluten-Free,3,5.0,Medium,Card,True,TRUE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,October,Sunday,6.0
+ORD737,Little Caesars,"Louisville, KY",2025-10-20 19:15:00,2025-10-20 19:45:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,October,Monday,1.1999999999999993
+ORD373,Domino's,"San Jose, CA",2024-10-31 18:00:00,2024-10-31 18:20:00,20,M,Veg,2,3.0,Low,Card,True,FALSE,6.67,Online,7.2,12.8,True,4,1,18,30.25943396,October,Thursday,5.6000000000000005
+ORD372,Marco's Pizza,"Seattle, WA",2024-10-30 20:15:00,2024-10-30 21:00:00,45,L,Veg,4,9.0,High,Wallet,True,FALSE,5.0,Online,21.6,23.4,True,12,3,20,30.28645833,October,Wednesday,1.7999999999999972
+ORD362,Domino's,"New York, NY",2024-10-20 18:00:00,2024-10-20 18:20:00,20,M,Veg,2,3.0,Low,Domino's Cash,True,TRUE,6.67,Offline,7.2,12.8,True,4,1,18,30.25943396,October,Sunday,5.6000000000000005
+ORD363,Domino's,"Miami, FL",2024-10-21 20:00:00,2024-10-21 20:20:00,20,M,Veg,2,3.0,Low,Card,True,FALSE,6.67,Online,7.2,12.8,True,4,1,20,30.25943396,October,Monday,5.6000000000000005
+ORD343,Papa John's,"Denver, CO",2024-10-01 18:30:00,2024-10-01 18:50:00,20,S,Vegan,2,2.0,Low,UPI,True,FALSE,10.0,Online,4.8,15.2,True,2,1,18,28.18627451,October,Tuesday,10.399999999999999
+ORD361,Marco's Pizza,"Boston, MA",2024-10-19 19:00:00,2024-10-19 19:50:00,50,L,Non-Veg,4,10.0,High,Card,True,TRUE,5.0,Online,24.0,26.0,True,12,3,19,30.28645833,October,Saturday,2.0
+ORD360,Little Caesars,"Baltimore, MD",2024-10-18 18:45:00,2024-10-18 19:05:00,20,S,Vegan,1,2.5,Low,Cash,True,FALSE,8.0,Offline,6.0,14.0,True,1,1,18,28.84422111,October,Friday,8.0
+ORD359,Pizza Hut,"Memphis, TN",2024-10-17 20:30:00,2024-10-17 21:10:00,40,XL,Cheese Burst,5,8.0,High,Hut Points,True,FALSE,5.0,Offline,19.2,20.8,True,20,3,20,29.94845361,October,Thursday,1.6000000000000014
+ORD358,Papa John's,"El Paso, TX",2024-10-16 19:15:00,2024-10-16 19:45:00,30,L,Non-Veg,4,6.0,Medium,Wallet,True,FALSE,5.0,Online,14.4,15.6,True,12,2,19,28.18627451,October,Wednesday,1.1999999999999993
+ORD357,Domino's,"Detroit, MI",2024-10-15 18:00:00,2024-10-15 18:20:00,20,M,Veg,2,3.0,Low,Card,True,FALSE,6.67,Online,7.2,12.8,True,4,1,18,30.25943396,October,Tuesday,5.6000000000000005
+ORD364,Papa John's,"Chicago, IL",2024-10-22 19:15:00,2024-10-22 19:45:00,30,L,Non-Veg,4,6.0,Medium,UPI,True,FALSE,5.0,Online,14.4,15.6,True,12,2,19,28.18627451,October,Tuesday,1.1999999999999993
+ORD747,Little Caesars,"Louisville, KY",2025-10-30 19:00:00,2025-10-30 19:30:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,October,Thursday,1.1999999999999993
+ORD746,Papa John's,"Omaha, NE",2025-10-29 18:45:00,2025-10-29 19:15:00,30,M,Gluten-Free,3,5.0,Medium,Card,True,FALSE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,October,Wednesday,6.0
+ORD745,Pizza Hut,"Atlanta, GA",2025-10-28 20:30:00,2025-10-28 21:00:00,30,M,Veg,2,4.0,Low,Wallet,True,FALSE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,October,Tuesday,10.799999999999999
+ORD744,Domino's,"Albuquerque, NM",2025-10-27 19:15:00,2025-10-27 19:45:00,30,L,Sicilian,4,5.5,Medium,UPI,True,FALSE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,October,Monday,3.6000000000000014
+ORD743,Marco's Pizza,"Milwaukee, WI",2025-10-26 18:00:00,2025-10-26 18:30:00,30,M,Thai Chicken,3,4.5,Medium,Cash,True,TRUE,6.67,Offline,10.8,19.2,True,6,2,18,30.28645833,October,Sunday,8.399999999999999
+ORD748,Marco's Pizza,"Milwaukee, WI",2025-10-31 20:15:00,2025-10-31 20:45:00,30,M,Thai Chicken,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,October,Friday,8.399999999999999
+ORD738,Marco's Pizza,"Milwaukee, WI",2025-10-21 20:30:00,2025-10-21 21:00:00,30,M,Thai Chicken,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,October,Tuesday,8.399999999999999
+ORD739,Domino's,"Albuquerque, NM",2025-10-22 19:00:00,2025-10-22 19:30:00,30,L,Sicilian,4,5.5,Medium,UPI,True,FALSE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,October,Wednesday,3.6000000000000014
+ORD742,Little Caesars,"Louisville, KY",2025-10-25 19:45:00,2025-10-25 20:15:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,TRUE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,October,Saturday,1.1999999999999993
+ORD740,Pizza Hut,"Atlanta, GA",2025-10-23 20:15:00,2025-10-23 20:45:00,30,M,Veg,2,4.0,Low,Wallet,True,FALSE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,October,Thursday,10.799999999999999
+ORD741,Papa John's,"Omaha, NE",2025-10-24 18:30:00,2025-10-24 19:00:00,30,M,Gluten-Free,3,5.0,Medium,Card,True,FALSE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,October,Friday,6.0
+ORD382,Marco's Pizza,"Charlotte, NC",2024-11-09 20:15:00,2024-11-09 21:00:00,45,L,Veg,4,9.0,High,Cash,True,TRUE,5.0,Offline,21.6,23.4,True,12,3,20,30.28645833,November,Saturday,1.7999999999999972
+ORD383,Domino's,"Detroit, MI",2024-11-10 18:00:00,2024-11-10 18:20:00,20,M,Veg,2,3.0,Low,Card,True,TRUE,6.67,Online,7.2,12.8,True,4,1,18,30.25943396,November,Sunday,5.6000000000000005
+ORD384,Papa John's,"El Paso, TX",2024-11-11 19:15:00,2024-11-11 19:45:00,30,L,Non-Veg,4,6.0,Medium,Wallet,True,FALSE,5.0,Online,14.4,15.6,True,12,2,19,28.18627451,November,Monday,1.1999999999999993
+ORD387,Marco's Pizza,"Boston, MA",2024-11-14 19:00:00,2024-11-14 19:50:00,50,L,Non-Veg,4,10.0,High,Card,True,FALSE,5.0,Online,24.0,26.0,True,12,3,19,30.28645833,November,Thursday,2.0
+ORD386,Little Caesars,"Baltimore, MD",2024-11-13 18:45:00,2024-11-13 19:05:00,20,S,Vegan,1,2.5,Low,Cash,True,FALSE,8.0,Offline,6.0,14.0,True,1,1,18,28.84422111,November,Wednesday,8.0
+ORD381,Little Caesars,"San Francisco, CA",2024-11-08 18:00:00,2024-11-08 18:30:00,30,M,Non-Veg,3,4.0,Medium,UPI,True,FALSE,7.5,Online,9.6,20.4,True,6,2,18,28.84422111,November,Friday,10.799999999999999
+ORD388,Domino's,"New York, NY",2024-11-15 18:00:00,2024-11-15 18:20:00,20,M,Veg,2,3.0,Low,Domino's Cash,True,FALSE,6.67,Offline,7.2,12.8,True,4,1,18,30.25943396,November,Friday,5.6000000000000005
+ORD389,Domino's,"Miami, FL",2024-11-16 20:00:00,2024-11-16 20:20:00,20,M,Veg,2,3.0,Low,Card,True,TRUE,6.67,Online,7.2,12.8,True,4,1,20,30.25943396,November,Saturday,5.6000000000000005
+ORD390,Papa John's,"Chicago, IL",2024-11-17 19:15:00,2024-11-17 19:45:00,30,L,Non-Veg,4,6.0,Medium,UPI,True,TRUE,5.0,Online,14.4,15.6,True,12,2,19,28.18627451,November,Sunday,1.1999999999999993
+ORD391,Pizza Hut,"Los Angeles, CA",2024-11-18 20:30:00,2024-11-18 21:10:00,40,XL,Cheese Burst,5,8.0,High,Hut Points,True,FALSE,5.0,Offline,19.2,20.8,True,20,3,20,29.94845361,November,Monday,1.6000000000000014
+ORD392,Little Caesars,"Houston, TX",2024-11-19 18:45:00,2024-11-19 19:05:00,20,S,Vegan,1,2.5,Low,Cash,True,FALSE,8.0,Offline,6.0,14.0,True,1,1,18,28.84422111,November,Tuesday,8.0
+ORD393,Marco's Pizza,"Phoenix, AZ",2024-11-20 19:00:00,2024-11-20 19:50:00,50,L,Non-Veg,4,10.0,High,Card,True,FALSE,5.0,Online,24.0,26.0,True,12,3,19,30.28645833,November,Wednesday,2.0
+ORD385,Pizza Hut,"Memphis, TN",2024-11-12 20:30:00,2024-11-12 21:10:00,40,XL,Cheese Burst,5,8.0,High,Hut Points,True,FALSE,5.0,Offline,19.2,20.8,True,20,3,20,29.94845361,November,Tuesday,1.6000000000000014
+ORD380,Pizza Hut,"Indianapolis, IN",2024-11-07 19:45:00,2024-11-07 20:25:00,40,XL,Cheese Burst,5,7.5,High,Hut Points,True,FALSE,5.33,Offline,18.0,22.0,True,20,3,19,29.94845361,November,Thursday,4.0
+ORD375,Pizza Hut,"San Diego, CA",2024-11-02 20:30:00,2024-11-02 21:10:00,40,XL,Cheese Burst,5,8.0,High,Hut Points,True,TRUE,5.0,Offline,19.2,20.8,True,20,3,20,29.94845361,November,Saturday,1.6000000000000014
+ORD378,Domino's,"Columbus, OH",2024-11-05 20:00:00,2024-11-05 20:35:00,35,M,Veg,3,5.5,Medium,Wallet,True,FALSE,6.36,Online,13.2,21.8,True,6,2,20,30.25943396,November,Tuesday,8.600000000000001
+ORD377,Marco's Pizza,"Fort Worth, TX",2024-11-04 19:00:00,2024-11-04 19:50:00,50,L,Non-Veg,4,10.0,High,Card,True,FALSE,5.0,Online,24.0,26.0,True,12,3,19,30.28645833,November,Monday,2.0
+ORD376,Little Caesars,"Jacksonville, FL",2024-11-03 18:45:00,2024-11-03 19:05:00,20,S,Vegan,1,2.5,Low,Wallet,True,TRUE,8.0,Online,6.0,14.0,True,1,1,18,28.84422111,November,Sunday,8.0
+ORD374,Papa John's,"Austin, TX",2024-11-01 19:15:00,2024-11-01 19:45:00,30,L,Non-Veg,4,6.0,Medium,Cash,True,FALSE,5.0,Offline,14.4,15.6,True,12,2,19,28.18627451,November,Friday,1.1999999999999993
+ORD395,Papa John's,"Denver, CO",2024-11-22 18:30:00,2024-11-22 18:50:00,20,S,Vegan,2,2.0,Low,UPI,True,FALSE,10.0,Online,4.8,15.2,True,2,1,18,28.18627451,November,Friday,10.399999999999999
+ORD396,Pizza Hut,"Boston, MA",2024-11-23 19:45:00,2024-11-23 20:25:00,40,XL,Stuffed Crust,5,7.5,High,Hut Points,True,TRUE,5.33,Offline,18.0,22.0,True,20,3,19,29.94845361,November,Saturday,4.0
+ORD397,Little Caesars,"Dallas, TX",2024-11-24 18:00:00,2024-11-24 18:30:00,30,M,Non-Veg,3,4.0,Medium,Card,True,TRUE,7.5,Online,9.6,20.4,True,6,2,18,28.84422111,November,Sunday,10.799999999999999
+ORD398,Marco's Pizza,"Seattle, WA",2024-11-25 20:15:00,2024-11-25 21:00:00,45,L,Veg,4,9.0,High,Wallet,True,FALSE,5.0,Online,21.6,23.4,True,12,3,20,30.28645833,November,Monday,1.7999999999999972
+ORD399,Domino's,"San Jose, CA",2024-11-26 18:00:00,2024-11-26 18:20:00,20,M,Veg,2,3.0,Low,Card,True,FALSE,6.67,Online,7.2,12.8,True,4,1,18,30.25943396,November,Tuesday,5.6000000000000005
+ORD400,Papa John's,"Austin, TX",2024-11-27 19:15:00,2024-11-27 19:45:00,30,L,Non-Veg,4,6.0,Medium,Cash,True,FALSE,5.0,Offline,14.4,15.6,True,12,2,19,28.18627451,November,Wednesday,1.1999999999999993
+ORD401,Pizza Hut,"San Diego, CA",2024-11-28 20:30:00,2024-11-28 21:10:00,40,XL,Cheese Burst,5,8.0,High,Hut Points,True,FALSE,5.0,Offline,19.2,20.8,True,20,3,20,29.94845361,November,Thursday,1.6000000000000014
+ORD402,Little Caesars,"Jacksonville, FL",2024-11-29 18:45:00,2024-11-29 19:05:00,20,S,Vegan,1,2.5,Low,Wallet,True,FALSE,8.0,Online,6.0,14.0,True,1,1,18,28.84422111,November,Friday,8.0
+ORD403,Marco's Pizza,"Fort Worth, TX",2024-11-30 19:00:00,2024-11-30 19:50:00,50,L,Non-Veg,4,10.0,High,Card,True,TRUE,5.0,Online,24.0,26.0,True,12,3,19,30.28645833,November,Saturday,2.0
+ORD379,Papa John's,"Charlotte, NC",2024-11-06 18:30:00,2024-11-06 18:50:00,20,S,Vegan,2,2.0,Low,UPI,True,FALSE,10.0,Online,4.8,15.2,True,2,1,18,28.18627451,November,Wednesday,10.399999999999999
+ORD394,Domino's,"Miami, FL",2024-11-21 20:00:00,2024-11-21 20:35:00,35,M,Gluten-Free,3,5.5,Medium,Wallet,True,FALSE,6.36,Online,13.2,21.8,True,6,2,20,30.25943396,November,Thursday,8.600000000000001
+ORD761,Marco's Pizza,"Milwaukee, WI",2025-11-13 20:30:00,2025-11-13 21:00:00,30,M,Margarita,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,November,Thursday,8.399999999999999
+ORD749,Domino's,"Albuquerque, NM",2025-11-01 19:30:00,2025-11-01 20:00:00,30,L,Sicilian,4,5.5,Medium,UPI,True,TRUE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,November,Saturday,3.6000000000000014
+ORD777,Domino's,"Albuquerque, NM",2025-11-29 19:00:00,2025-11-29 19:30:00,30,L,Sicilian,4,5.5,Medium,UPI,True,TRUE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,November,Saturday,3.6000000000000014
+ORD776,Marco's Pizza,"Milwaukee, WI",2025-11-28 20:30:00,2025-11-28 21:00:00,30,M,Margarita,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,November,Friday,8.399999999999999
+ORD775,Little Caesars,"Louisville, KY",2025-11-27 19:15:00,2025-11-27 19:45:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,November,Thursday,1.1999999999999993
+ORD774,Papa John's,"Omaha, NE",2025-11-26 18:00:00,2025-11-26 18:30:00,30,M,BBQ Chicken,3,5.0,Medium,Card,True,FALSE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,November,Wednesday,6.0
+ORD773,Pizza Hut,"Atlanta, GA",2025-11-25 20:45:00,2025-11-25 21:15:00,30,M,Veg,2,4.0,Low,Wallet,True,FALSE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,November,Tuesday,10.799999999999999
+ORD772,Domino's,"Albuquerque, NM",2025-11-24 19:30:00,2025-11-24 20:00:00,30,L,Sicilian,4,5.5,Medium,UPI,True,FALSE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,November,Monday,3.6000000000000014
+ORD770,Little Caesars,"Louisville, KY",2025-11-22 19:00:00,2025-11-22 19:30:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,TRUE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,November,Saturday,1.1999999999999993
+ORD769,Papa John's,"Omaha, NE",2025-11-21 18:45:00,2025-11-21 19:15:00,30,M,BBQ Chicken,3,5.0,Medium,Card,True,FALSE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,November,Friday,6.0
+ORD768,Pizza Hut,"Atlanta, GA",2025-11-20 20:30:00,2025-11-20 21:00:00,30,M,Veg,2,4.0,Low,Wallet,True,FALSE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,November,Thursday,10.799999999999999
+ORD767,Domino's,"Albuquerque, NM",2025-11-19 19:15:00,2025-11-19 19:45:00,30,L,Sicilian,4,5.5,Medium,UPI,True,FALSE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,November,Wednesday,3.6000000000000014
+ORD766,Marco's Pizza,"Milwaukee, WI",2025-11-18 20:00:00,2025-11-18 20:30:00,30,M,Margarita,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,November,Tuesday,8.399999999999999
+ORD765,Little Caesars,"Louisville, KY",2025-11-17 19:45:00,2025-11-17 20:15:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,November,Monday,1.1999999999999993
+ORD764,Papa John's,"Omaha, NE",2025-11-16 18:30:00,2025-11-16 19:00:00,30,M,BBQ Chicken,3,5.0,Medium,Card,True,TRUE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,November,Sunday,6.0
+ORD763,Pizza Hut,"Atlanta, GA",2025-11-15 20:15:00,2025-11-15 20:45:00,30,M,Veg,2,4.0,Low,Wallet,True,TRUE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,November,Saturday,10.799999999999999
+ORD762,Domino's,"Albuquerque, NM",2025-11-14 19:00:00,2025-11-14 19:30:00,30,L,Sicilian,4,5.5,Medium,UPI,True,FALSE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,November,Friday,3.6000000000000014
+ORD778,Pizza Hut,"Atlanta, GA",2025-11-30 20:15:00,2025-11-30 20:45:00,30,M,Veg,2,4.0,Low,Wallet,True,TRUE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,November,Sunday,10.799999999999999
+ORD760,Little Caesars,"Louisville, KY",2025-11-12 19:15:00,2025-11-12 19:45:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,November,Wednesday,1.1999999999999993
+ORD771,Marco's Pizza,"Milwaukee, WI",2025-11-23 20:15:00,2025-11-23 20:45:00,30,M,Margarita,3,4.5,Medium,Cash,True,TRUE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,November,Sunday,8.399999999999999
+ORD757,Domino's,"Albuquerque, NM",2025-11-09 19:30:00,2025-11-09 20:00:00,30,L,Sicilian,4,5.5,Medium,UPI,True,TRUE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,November,Sunday,3.6000000000000014
+ORD750,Pizza Hut,"Atlanta, GA",2025-11-02 20:45:00,2025-11-02 21:15:00,30,M,Veg,2,4.0,Low,Wallet,True,TRUE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,November,Sunday,10.799999999999999
+ORD751,Papa John's,"Omaha, NE",2025-11-03 18:00:00,2025-11-03 18:30:00,30,M,Gluten-Free,3,5.0,Medium,Card,True,FALSE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,November,Monday,6.0
+ORD752,Little Caesars,"Louisville, KY",2025-11-04 19:15:00,2025-11-04 19:45:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,November,Tuesday,1.1999999999999993
+ORD753,Marco's Pizza,"Milwaukee, WI",2025-11-05 20:30:00,2025-11-05 21:00:00,30,M,Thai Chicken,3,4.5,Medium,UPI,True,FALSE,6.67,Online,10.8,19.2,True,6,2,20,30.28645833,November,Wednesday,8.399999999999999
+ORD754,Papa John's,"Omaha, NE",2025-11-06 18:45:00,2025-11-06 19:15:00,30,M,BBQ Chicken,3,5.0,Medium,UPI,True,FALSE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,November,Thursday,6.0
+ORD755,Little Caesars,"Louisville, KY",2025-11-07 19:00:00,2025-11-07 19:30:00,30,XL,Cheese Burst,5,6.0,High,Card,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,November,Friday,1.1999999999999993
+ORD756,Marco's Pizza,"Milwaukee, WI",2025-11-08 20:15:00,2025-11-08 20:45:00,30,M,Margarita,3,4.5,Medium,Cash,True,TRUE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,November,Saturday,8.399999999999999
+ORD758,Pizza Hut,"Atlanta, GA",2025-11-10 20:45:00,2025-11-10 21:15:00,30,M,Veg,2,4.0,Low,Wallet,True,FALSE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,November,Monday,10.799999999999999
+ORD759,Papa John's,"Omaha, NE",2025-11-11 18:00:00,2025-11-11 18:30:00,30,M,BBQ Chicken,3,5.0,Medium,Card,True,FALSE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,November,Tuesday,6.0
+ORD430,Domino's,"Miami, FL",2024-12-17 20:00:00,2024-12-17 20:35:00,35,M,Gluten-Free,3,5.5,Medium,Wallet,True,FALSE,6.36,Online,13.2,21.8,True,6,2,20,30.25943396,December,Tuesday,8.600000000000001
+ORD431,Papa John's,"Denver, CO",2024-12-18 18:30:00,2024-12-18 18:50:00,20,S,Vegan,2,2.0,Low,UPI,True,FALSE,10.0,Online,4.8,15.2,True,2,1,18,28.18627451,December,Wednesday,10.399999999999999
+ORD809,Marco's Pizza,"Milwaukee, WI",2025-12-31 20:15:00,2025-12-31 20:45:00,30,M,Margarita,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,December,Wednesday,8.399999999999999
+ORD433,Little Caesars,"Dallas, TX",2024-12-20 18:00:00,2024-12-20 18:30:00,30,M,Non-Veg,3,4.0,Medium,Card,True,FALSE,7.5,Online,9.6,20.4,True,6,2,18,28.84422111,December,Friday,10.799999999999999
+ORD429,Marco's Pizza,"Phoenix, AZ",2024-12-16 19:00:00,2024-12-16 19:50:00,50,L,Non-Veg,4,10.0,High,Card,True,FALSE,5.0,Online,24.0,26.0,True,12,3,19,30.28645833,December,Monday,2.0
+ORD432,Pizza Hut,"Boston, MA",2024-12-19 19:45:00,2024-12-19 20:25:00,40,XL,Stuffed Crust,5,7.5,High,Card,True,FALSE,5.33,Online,18.0,22.0,True,20,3,19,29.94845361,December,Thursday,4.0
+ORD428,Little Caesars,"Houston, TX",2024-12-15 18:45:00,2024-12-15 19:05:00,20,S,Vegan,1,2.5,Low,Cash,True,TRUE,8.0,Offline,6.0,14.0,True,1,1,18,28.84422111,December,Sunday,8.0
+ORD423,Little Caesars,"Dallas, TX",2024-12-20 18:00:00,2024-12-20 18:30:00,30,M,Non-Veg,3,4.0,Medium,Card,True,FALSE,7.5,Online,9.6,20.4,True,6,2,18,28.84422111,December,Friday,10.799999999999999
+ORD426,Papa John's,"Chicago, IL",2024-12-13 19:15:00,2024-12-13 19:45:00,30,L,Deep Dish,4,6.0,Medium,UPI,True,FALSE,5.0,Online,14.4,15.6,True,12,2,19,28.18627451,December,Friday,1.1999999999999993
+ORD425,Domino's,"Miami, FL",2024-12-12 20:00:00,2024-12-12 20:20:00,20,M,Thin Crust,2,3.0,Low,Card,True,FALSE,6.67,Online,7.2,12.8,True,4,1,20,30.25943396,December,Thursday,5.6000000000000005
+ORD780,Little Caesars,"Louisville, KY",2025-12-02 19:45:00,2025-12-02 20:15:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,December,Tuesday,1.1999999999999993
+ORD424,Marco's Pizza,"Seattle, WA",2024-12-21 20:15:00,2024-12-21 21:00:00,45,L,Veg,4,9.0,High,Wallet,True,TRUE,5.0,Online,21.6,23.4,True,12,3,20,30.28645833,December,Saturday,1.7999999999999972
+ORD434,Marco's Pizza,"Seattle, WA",2024-12-21 20:15:00,2024-12-21 21:00:00,45,L,Veg,4,9.0,High,Wallet,True,TRUE,5.0,Online,21.6,23.4,True,12,3,20,30.28645833,December,Saturday,1.7999999999999972
+ORD422,Pizza Hut,"Boston, MA",2024-12-19 19:45:00,2024-12-19 20:25:00,40,XL,Stuffed Crust,5,7.5,High,Card,True,FALSE,5.33,Online,18.0,22.0,True,20,3,19,29.94845361,December,Thursday,4.0
+ORD427,Pizza Hut,"Los Angeles, CA",2024-12-14 20:30:00,2024-12-14 21:10:00,40,XL,Cheese Burst,5,8.0,High,Hut Points,True,TRUE,5.0,Offline,19.2,20.8,True,20,3,20,29.94845361,December,Saturday,1.6000000000000014
+ORD435,Domino's,"San Jose, CA",2024-12-22 18:00:00,2024-12-22 18:20:00,20,M,Veg,2,3.0,Low,Card,True,TRUE,6.67,Online,7.2,12.8,True,4,1,18,30.25943396,December,Sunday,5.6000000000000005
+ORD441,Papa John's,"Charlotte, NC",2024-12-28 18:30:00,2024-12-28 18:50:00,20,S,Vegan,2,2.0,Low,UPI,True,TRUE,10.0,Online,4.8,15.2,True,2,1,18,28.18627451,December,Saturday,10.399999999999999
+ORD437,Pizza Hut,"San Diego, CA",2024-12-24 20:30:00,2024-12-24 21:10:00,40,XL,Cheese Burst,5,8.0,High,Card,True,FALSE,5.0,Online,19.2,20.8,True,20,3,20,29.94845361,December,Tuesday,1.6000000000000014
+ORD817,Marco's Pizza,"Milwaukee, WI",2025-12-31 20:15:00,2025-12-31 20:45:00,30,M,Margarita,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,December,Wednesday,8.399999999999999
+ORD816,Little Caesars,"Louisville, KY",2025-12-30 19:00:00,2025-12-30 19:30:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,December,Tuesday,1.1999999999999993
+ORD815,Papa John's,"Omaha, NE",2025-12-29 18:45:00,2025-12-29 19:15:00,30,M,BBQ Chicken,3,5.0,Medium,Card,True,FALSE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,December,Monday,6.0
+ORD814,Pizza Hut,"Atlanta, GA",2025-12-28 20:30:00,2025-12-28 21:00:00,30,M,Veg,2,4.0,Low,Wallet,True,TRUE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,December,Sunday,10.799999999999999
+ORD813,Domino's,"Albuquerque, NM",2025-12-27 19:15:00,2025-12-27 19:45:00,30,L,Sicilian,4,5.5,Medium,UPI,True,TRUE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,December,Saturday,3.6000000000000014
+ORD812,Marco's Pizza,"Milwaukee, WI",2025-12-26 20:00:00,2025-12-26 20:30:00,30,M,Margarita,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,December,Friday,8.399999999999999
+ORD436,Papa John's,"Austin, TX",2024-12-23 19:15:00,2024-12-23 19:45:00,30,L,Non-Veg,4,6.0,Medium,Cash,True,FALSE,5.0,Offline,14.4,15.6,True,12,2,19,28.18627451,December,Monday,1.1999999999999993
+ORD779,Papa John's,"Omaha, NE",2025-12-01 18:30:00,2025-12-01 19:00:00,30,M,BBQ Chicken,3,5.0,Medium,Card,True,FALSE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,December,Monday,6.0
+ORD443,Little Caesars,"San Francisco, CA",2024-12-30 18:00:00,2024-12-30 18:30:00,30,M,Non-Veg,3,4.0,Medium,UPI,True,FALSE,7.5,Online,9.6,20.4,True,6,2,18,28.84422111,December,Monday,10.799999999999999
+ORD442,Pizza Hut,"Indianapolis, IN",2024-12-29 19:45:00,2024-12-29 20:25:00,40,XL,Stuffed Crust,5,7.5,High,Card,True,TRUE,5.33,Online,18.0,22.0,True,20,3,19,29.94845361,December,Sunday,4.0
+ORD421,Papa John's,"Denver, CO",2024-12-18 18:30:00,2024-12-18 18:50:00,20,S,Vegan,2,2.0,Low,UPI,True,FALSE,10.0,Online,4.8,15.2,True,2,1,18,28.18627451,December,Wednesday,10.399999999999999
+ORD440,Domino's,"Columbus, OH",2024-12-27 20:00:00,2024-12-27 20:35:00,35,M,Veg,3,5.5,Medium,Wallet,True,FALSE,6.36,Online,13.2,21.8,True,6,2,20,30.25943396,December,Friday,8.600000000000001
+ORD439,Marco's Pizza,"Fort Worth, TX",2024-12-26 19:00:00,2024-12-26 19:50:00,50,L,Non-Veg,4,10.0,High,Card,True,FALSE,5.0,Online,24.0,26.0,True,12,3,19,30.28645833,December,Thursday,2.0
+ORD438,Little Caesars,"Jacksonville, FL",2024-12-25 18:45:00,2024-12-25 19:05:00,20,S,Vegan,1,2.5,Low,Wallet,True,FALSE,8.0,Online,6.0,14.0,True,1,1,18,28.84422111,December,Wednesday,8.0
+ORD444,Marco's Pizza,"Charlotte, NC",2024-12-31 20:15:00,2024-12-31 21:00:00,45,L,Veg,4,9.0,High,Cash,True,FALSE,5.0,Offline,21.6,23.4,True,12,3,20,30.28645833,December,Tuesday,1.7999999999999972
+ORD420,Domino's,"Miami, FL",2024-12-17 20:00:00,2024-12-17 20:35:00,35,M,Gluten-Free,3,5.5,Medium,Wallet,True,FALSE,6.36,Online,13.2,21.8,True,6,2,20,30.25943396,December,Tuesday,8.600000000000001
+ORD419,Marco's Pizza,"Phoenix, AZ",2024-12-16 19:00:00,2024-12-16 19:50:00,50,L,Non-Veg,4,10.0,High,Card,True,FALSE,5.0,Online,24.0,26.0,True,12,3,19,30.28645833,December,Monday,2.0
+ORD418,Little Caesars,"Houston, TX",2024-12-15 18:45:00,2024-12-15 19:05:00,20,S,Vegan,1,2.5,Low,Cash,True,TRUE,8.0,Offline,6.0,14.0,True,1,1,18,28.84422111,December,Sunday,8.0
+ORD790,Domino's,"Albuquerque, NM",2025-12-12 19:15:00,2025-12-12 19:45:00,30,L,Sicilian,4,5.5,Medium,UPI,True,FALSE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,December,Friday,3.6000000000000014
+ORD791,Pizza Hut,"Atlanta, GA",2025-12-13 20:30:00,2025-12-13 21:00:00,30,M,Veg,2,4.0,Low,Wallet,True,TRUE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,December,Saturday,10.799999999999999
+ORD792,Papa John's,"Omaha, NE",2025-12-14 18:45:00,2025-12-14 19:15:00,30,M,BBQ Chicken,3,5.0,Medium,Card,True,TRUE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,December,Sunday,6.0
+ORD793,Little Caesars,"Louisville, KY",2025-12-15 19:00:00,2025-12-15 19:30:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,December,Monday,1.1999999999999993
+ORD794,Marco's Pizza,"Milwaukee, WI",2025-12-16 20:15:00,2025-12-16 20:45:00,30,M,Margarita,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,December,Tuesday,8.399999999999999
+ORD795,Domino's,"Albuquerque, NM",2025-12-17 19:30:00,2025-12-17 20:00:00,30,L,Sicilian,4,5.5,Medium,UPI,True,FALSE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,December,Wednesday,3.6000000000000014
+ORD796,Pizza Hut,"Atlanta, GA",2025-12-18 20:45:00,2025-12-18 21:15:00,30,M,Veg,2,4.0,Low,Wallet,True,FALSE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,December,Thursday,10.799999999999999
+ORD797,Papa John's,"Omaha, NE",2025-12-19 18:00:00,2025-12-19 18:30:00,30,M,BBQ Chicken,3,5.0,Medium,Card,True,FALSE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,December,Friday,6.0
+ORD798,Little Caesars,"Louisville, KY",2025-12-20 19:15:00,2025-12-20 19:45:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,TRUE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,December,Saturday,1.1999999999999993
+ORD799,Marco's Pizza,"Milwaukee, WI",2025-12-21 20:30:00,2025-12-21 21:00:00,30,M,Margarita,3,4.5,Medium,Cash,True,TRUE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,December,Sunday,8.399999999999999
+ORD800,Domino's,"Albuquerque, NM",2025-12-22 19:00:00,2025-12-22 19:30:00,30,L,Sicilian,4,5.5,Medium,UPI,True,FALSE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,December,Monday,3.6000000000000014
+ORD801,Pizza Hut,"Atlanta, GA",2025-12-23 20:15:00,2025-12-23 20:45:00,30,M,Veg,2,4.0,Low,Wallet,True,FALSE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,December,Tuesday,10.799999999999999
+ORD802,Papa John's,"Omaha, NE",2025-12-24 18:30:00,2025-12-24 19:00:00,30,M,BBQ Chicken,3,5.0,Medium,Card,True,FALSE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,December,Wednesday,6.0
+ORD803,Little Caesars,"Louisville, KY",2025-12-25 19:45:00,2025-12-25 20:15:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,December,Thursday,1.1999999999999993
+ORD804,Marco's Pizza,"Milwaukee, WI",2025-12-26 20:00:00,2025-12-26 20:30:00,30,M,Margarita,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,December,Friday,8.399999999999999
+ORD805,Domino's,"Albuquerque, NM",2025-12-27 19:15:00,2025-12-27 19:45:00,30,L,Sicilian,4,5.5,Medium,UPI,True,TRUE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,December,Saturday,3.6000000000000014
+ORD806,Pizza Hut,"Atlanta, GA",2025-12-28 20:30:00,2025-12-28 21:00:00,30,M,Veg,2,4.0,Low,Wallet,True,TRUE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,December,Sunday,10.799999999999999
+ORD807,Papa John's,"Omaha, NE",2025-12-29 18:45:00,2025-12-29 19:15:00,30,M,BBQ Chicken,3,5.0,Medium,Card,True,FALSE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,December,Monday,6.0
+ORD808,Little Caesars,"Louisville, KY",2025-12-30 19:00:00,2025-12-30 19:30:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,December,Tuesday,1.1999999999999993
+ORD789,Marco's Pizza,"Milwaukee, WI",2025-12-11 20:00:00,2025-12-11 20:30:00,30,M,Margarita,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,December,Thursday,8.399999999999999
+ORD810,Papa John's,"Omaha, NE",2025-12-24 18:30:00,2025-12-24 19:00:00,30,M,BBQ Chicken,3,5.0,Medium,UPI,True,FALSE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,December,Wednesday,6.0
+ORD788,Little Caesars,"Louisville, KY",2025-12-10 19:45:00,2025-12-10 20:15:00,30,XL,Cheese Burst,5,6.0,High,UPI,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,December,Wednesday,1.1999999999999993
+ORD786,Pizza Hut,"Atlanta, GA",2025-12-08 20:15:00,2025-12-08 20:45:00,30,M,Veg,2,4.0,Low,Wallet,True,FALSE,7.5,Online,9.6,20.4,True,4,1,20,29.94845361,December,Monday,10.799999999999999
+ORD417,Pizza Hut,"Los Angeles, CA",2024-12-14 20:30:00,2024-12-14 21:10:00,40,XL,Cheese Burst,5,8.0,High,Hut Points,True,TRUE,5.0,Offline,19.2,20.8,True,20,3,20,29.94845361,December,Saturday,1.6000000000000014
+ORD416,Papa John's,"Chicago, IL",2024-12-13 19:15:00,2024-12-13 19:45:00,30,L,Deep Dish,4,6.0,Medium,UPI,True,FALSE,5.0,Online,14.4,15.6,True,12,2,19,28.18627451,December,Friday,1.1999999999999993
+ORD415,Domino's,"Miami, FL",2024-12-12 20:00:00,2024-12-12 20:20:00,20,M,Thin Crust,2,3.0,Low,Card,True,FALSE,6.67,Online,7.2,12.8,True,4,1,20,30.25943396,December,Thursday,5.6000000000000005
+ORD414,Domino's,"New York, NY",2024-12-11 18:00:00,2024-12-11 18:20:00,20,M,Veg,2,3.0,Low,Domino's Cash,True,FALSE,6.67,Offline,7.2,12.8,True,4,1,18,30.25943396,December,Wednesday,5.6000000000000005
+ORD413,Marco's Pizza,"Boston, MA",2024-12-10 19:00:00,2024-12-10 19:50:00,50,L,Non-Veg,4,10.0,High,Card,True,FALSE,5.0,Online,24.0,26.0,True,12,3,19,30.28645833,December,Tuesday,2.0
+ORD412,Little Caesars,"Baltimore, MD",2024-12-09 18:45:00,2024-12-09 19:05:00,20,S,Vegan,1,2.5,Low,Cash,True,FALSE,8.0,Offline,6.0,14.0,True,1,1,18,28.84422111,December,Monday,8.0
+ORD411,Pizza Hut,"Memphis, TN",2024-12-08 20:30:00,2024-12-08 21:10:00,40,XL,Cheese Burst,5,8.0,High,Hut Points,True,TRUE,5.0,Offline,19.2,20.8,True,20,3,20,29.94845361,December,Sunday,1.6000000000000014
+ORD811,Little Caesars,"Louisville, KY",2025-12-25 19:45:00,2025-12-25 20:15:00,30,XL,Cheese Burst,5,6.0,High,Card,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,December,Thursday,1.1999999999999993
+ORD409,Domino's,"Detroit, MI",2024-12-06 18:00:00,2024-12-06 18:20:00,20,M,Veg,2,3.0,Low,Card,True,FALSE,6.67,Online,7.2,12.8,True,4,1,18,30.25943396,December,Friday,5.6000000000000005
+ORD408,Marco's Pizza,"Charlotte, NC",2024-12-05 20:15:00,2024-12-05 21:00:00,45,L,Veg,4,9.0,High,Cash,True,FALSE,5.0,Offline,21.6,23.4,True,12,3,20,30.28645833,December,Thursday,1.7999999999999972
+ORD407,Little Caesars,"San Francisco, CA",2024-12-04 18:00:00,2024-12-04 18:30:00,30,M,Non-Veg,3,4.0,Medium,UPI,True,FALSE,7.5,Online,9.6,20.4,True,6,2,18,28.84422111,December,Wednesday,10.799999999999999
+ORD406,Pizza Hut,"Indianapolis, IN",2024-12-03 19:45:00,2024-12-03 20:25:00,40,XL,Stuffed Crust,5,7.5,High,Hut Points,True,FALSE,5.33,Offline,18.0,22.0,True,20,3,19,29.94845361,December,Tuesday,4.0
+ORD405,Papa John's,"Charlotte, NC",2024-12-02 18:30:00,2024-12-02 18:50:00,20,S,Vegan,2,2.0,Low,UPI,True,FALSE,10.0,Online,4.8,15.2,True,2,1,18,28.18627451,December,Monday,10.399999999999999
+ORD404,Domino's,"Columbus, OH",2024-12-01 20:00:00,2024-12-01 20:35:00,35,M,Veg,3,5.5,Medium,Wallet,True,TRUE,6.36,Online,13.2,21.8,True,6,2,20,30.25943396,December,Sunday,8.600000000000001
+ORD781,Marco's Pizza,"Milwaukee, WI",2025-12-03 20:00:00,2025-12-03 20:30:00,30,M,Margarita,3,4.5,Medium,Cash,True,FALSE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,December,Wednesday,8.399999999999999
+ORD782,Papa John's,"Omaha, NE",2025-12-04 18:15:00,2025-12-04 18:45:00,30,M,BBQ Chicken,3,5.0,Medium,UPI,True,FALSE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,December,Thursday,6.0
+ORD783,Little Caesars,"Louisville, KY",2025-12-05 19:30:00,2025-12-05 20:00:00,30,XL,Cheese Burst,5,6.0,High,Card,True,FALSE,5.0,Online,14.4,15.6,True,20,3,19,28.84422111,December,Friday,1.1999999999999993
+ORD784,Marco's Pizza,"Milwaukee, WI",2025-12-06 20:45:00,2025-12-06 21:15:00,30,M,Margarita,3,4.5,Medium,Cash,True,TRUE,6.67,Offline,10.8,19.2,True,6,2,20,30.28645833,December,Saturday,8.399999999999999
+ORD785,Domino's,"Albuquerque, NM",2025-12-07 19:00:00,2025-12-07 19:30:00,30,L,Sicilian,4,5.5,Medium,UPI,True,TRUE,5.45,Online,13.2,16.8,True,12,2,19,30.25943396,December,Sunday,3.6000000000000014
+ORD787,Papa John's,"Omaha, NE",2025-12-09 18:30:00,2025-12-09 19:00:00,30,M,BBQ Chicken,3,5.0,Medium,Card,True,FALSE,6.0,Online,12.0,18.0,True,6,2,18,28.18627451,December,Tuesday,6.0
+ORD410,Papa John's,"El Paso, TX",2024-12-07 19:15:00,2024-12-07 19:45:00,30,L,Non-Veg,4,6.0,Medium,Wallet,True,TRUE,5.0,Online,14.4,15.6,True,12,2,19,28.18627451,December,Saturday,1.1999999999999993
